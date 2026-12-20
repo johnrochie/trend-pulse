@@ -5,6 +5,7 @@ import PageTemplate from '@/components/PageTemplate';
 export const metadata: Metadata = {
   title: 'About Trend Pulse',
   description: 'Learn about our mission to deliver real-time news and analysis',
+  alternates: { canonical: '/about' },
 };
 
 import { getPage } from '@/lib/api';

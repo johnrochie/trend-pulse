@@ -2,29 +2,35 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
-
-const CONSENT_KEY = 'trendpulse-cookie-consent';
-
-type ConsentState = 'pending' | 'accepted' | 'rejected' | null;
+import {
+  clearAnalyticsCookies,
+  readConsent,
+  writeConsent,
+  type ConsentState,
+} from '@/lib/consent';
 
 export default function CookieConsentBanner() {
-  const [consent, setConsent] = useState<ConsentState>(null);
+  const [consent, setConsent] = useState<ConsentState | null>(null);
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
-    const stored = localStorage.getItem(CONSENT_KEY) as ConsentState | null;
-    setConsent(stored === 'accepted' || stored === 'rejected' ? stored : 'pending');
+    setConsent(readConsent() ?? 'pending');
     setMounted(true);
+
+    const sync = () => setConsent(readConsent() ?? 'pending');
+    window.addEventListener('cookieConsentUpdated', sync);
+    return () => window.removeEventListener('cookieConsentUpdated', sync);
   }, []);
 
   function handleAccept() {
-    localStorage.setItem(CONSENT_KEY, 'accepted');
+    writeConsent('accepted');
     setConsent('accepted');
     window.dispatchEvent(new CustomEvent('cookieConsentUpdated'));
   }
 
   function handleReject() {
-    localStorage.setItem(CONSENT_KEY, 'rejected');
+    writeConsent('rejected');
+    clearAnalyticsCookies();
     setConsent('rejected');
     window.dispatchEvent(new CustomEvent('cookieConsentUpdated'));
   }

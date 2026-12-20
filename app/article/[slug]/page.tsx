@@ -7,7 +7,7 @@ import { fetchArticles } from '@/lib/articles-api';
 import { getImageAltText, getArticleFallbackImage } from '@/lib/images';
 import { cleanTitle } from '@/lib/text';
 import ArticleImage from '@/components/ArticleImage';
-import { generateCanonicalUrl, generateOpenGraphTags, generateTwitterCardTags, generateNewsArticleSchemaWithUrl, generateBreadcrumbSchemaFromItems } from '@/lib/seo';
+import { generateOpenGraphTags, generateTwitterCardTags, generateNewsArticleSchemaWithUrl, generateBreadcrumbSchemaFromItems, normalizeCanonicalUrl } from '@/lib/seo';
 import { generateAiArticleSchema, generateAiFaqSchema, generateAiOptimizedContent } from '@/lib/ai-search';
 import { config } from '@/lib/config';
 import RelatedArticles from '@/components/RelatedArticles';
@@ -75,7 +75,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const cleanedTitle = cleanTitle(article.title, article.sourceName);
   const title = article.seoTitle || `${cleanedTitle} | ${article.category} News - Trend Pulse`;
   const description = article.metaDescription || article.excerpt || `Read our latest ${article.category} news: ${article.title}. Stay informed with Trend Pulse.`;
-  const canonicalUrl = article.canonicalUrl || generateCanonicalUrl(`/article/${article.slug}`);
+  const canonicalUrl = normalizeCanonicalUrl(article.canonicalUrl, `/article/${article.slug}`);
   const imageUrl = article.ogImage && article.ogImage.startsWith('http')
     ? article.ogImage
     : getArticleFallbackImage(article);
@@ -89,7 +89,6 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     description: description.substring(0, 160), // Keep within meta description limits
     keywords: article.tags?.join(', ') || article.category,
     authors: [{ name: 'Trend Pulse' }],
-    metadataBase: new URL(config.site.url),
     alternates: {
       canonical: canonicalUrl,
     },

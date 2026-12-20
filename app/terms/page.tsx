@@ -6,6 +6,7 @@ import { getPage } from '@/lib/api';
 export const metadata: Metadata = {
   title: 'Terms of Service',
   description: 'Terms governing your use of Trend Pulse',
+  alternates: { canonical: '/terms' },
 };
 
 async function getPageContent() {

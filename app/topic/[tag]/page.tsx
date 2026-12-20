@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${tagName} News & Articles | Trend Pulse`,
     description: `Browse all Trend Pulse articles tagged with "${tagName}". Stay informed with the latest news and analysis.`,
-    alternates: { canonical: `/topic/${tag}` },
+    alternates: { canonical: `/topic/${encodeURIComponent(decodeURIComponent(tag))}` },
   };
 }
 

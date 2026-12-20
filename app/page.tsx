@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Hero from '@/components/Hero';
 import TrendingArticles from '@/components/TrendingArticles';
 import DailyDigestSection from '@/components/DailyDigestSection';
@@ -6,6 +7,10 @@ import NewsletterSignup from '@/components/NewsletterSignup';
 import { config } from '@/lib/config';
 import { generateAiFaqSchema } from '@/lib/ai-search';
 import { fetchArticles } from '@/lib/articles-api';
+
+export const metadata: Metadata = {
+  alternates: { canonical: '/' },
+};
 
 // Regenerate every 5 minutes so new articles appear promptly after each automation run
 export const revalidate = 300;

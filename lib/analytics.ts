@@ -15,17 +15,27 @@ declare global {
   }
 }
 
-// Google Analytics 4 Configuration
-export const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || 'G-HPV3Y7R9VX';
+// Google Analytics 4 Configuration — env only, never a hardcoded measurement ID
+export const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || '';
 
 // Check if GA is enabled
 export const isGAEnabled = GA_MEASUREMENT_ID.length > 0;
 
+function canSendToGa(): boolean {
+  return (
+    typeof window !== 'undefined' &&
+    isGAEnabled &&
+    typeof window.gtag === 'function' &&
+    localStorage.getItem('trendpulse-cookie-consent') === 'accepted'
+  );
+}
+
 // Page view tracking
 export const pageview = (url: string) => {
-  if (typeof window !== 'undefined' && isGAEnabled) {
-    window.gtag('config', GA_MEASUREMENT_ID, {
+  if (canSendToGa()) {
+    window.gtag('event', 'page_view', {
       page_path: url,
+      send_to: GA_MEASUREMENT_ID,
     });
   }
 };
@@ -42,7 +52,7 @@ export const event = ({
   label?: string;
   value?: number;
 }) => {
-  if (typeof window !== 'undefined' && isGAEnabled) {
+  if (canSendToGa()) {
     window.gtag('event', action, {
       event_category: category,
       event_label: label,
@@ -151,14 +161,14 @@ export const trackPageLoad = (pageUrl: string, loadTime: number) => {
 
 // Custom dimensions (for enhanced tracking)
 export const setCustomDimensions = (dimensions: Record<string, any>) => {
-  if (typeof window !== 'undefined' && isGAEnabled) {
+  if (canSendToGa()) {
     window.gtag('set', dimensions);
   }
 };
 
 // User properties
 export const setUserProperties = (properties: Record<string, any>) => {
-  if (typeof window !== 'undefined' && isGAEnabled) {
+  if (canSendToGa()) {
     window.gtag('set', 'user_properties', properties);
   }
 };

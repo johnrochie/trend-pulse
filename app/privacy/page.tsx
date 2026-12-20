@@ -1,11 +1,13 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import CookiePreferencesLink from '@/components/CookiePreferencesLink';
 
 export const metadata: Metadata = {
   title: 'Privacy Policy | Trend Pulse',
   description:
     'How Trend Pulse collects, uses, and protects your personal data. GDPR-compliant privacy policy.',
+  alternates: { canonical: '/privacy' },
 };
 
 export default function PrivacyPage() {
@@ -145,9 +147,7 @@ export default function PrivacyPage() {
               Vercel Web Analytics and Google Analytics. We use anonymised
               data for aggregate insights. You can accept or reject this via our
               cookie banner, and change your choice anytime via{' '}
-              <Link href="/privacy#cookies" className="text-blue-400 hover:text-blue-300 underline">
-                Cookie preferences
-              </Link>
+              <CookiePreferencesLink className="text-blue-400 hover:text-blue-300 underline" />
               .
             </p>
           </section>
