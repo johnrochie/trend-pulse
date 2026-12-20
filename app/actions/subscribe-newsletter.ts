@@ -2,6 +2,7 @@
 
 import { Resend } from 'resend';
 import { getClientIp, checkRateLimit } from '@/lib/rate-limit';
+import { escapeHtml, stripHeaderNewlines } from '@/lib/text';
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 
@@ -13,12 +14,17 @@ export async function subscribeNewsletter(email: string, honeypot?: string) {
   if (!checkRateLimit(ip, 'newsletter').ok) {
     return { ok: false, error: 'Too many signup attempts. Please try again later.' };
   }
-  const to = process.env.RESEND_TO;
-  const from = process.env.RESEND_FROM ?? 'Trend Pulse <onboarding@resend.dev>';
+  const safeEmail = stripHeaderNewlines(typeof email === 'string' ? email.trim() : '');
+  const to = stripHeaderNewlines(process.env.RESEND_TO || '');
+  const from = stripHeaderNewlines(process.env.RESEND_FROM ?? 'Trend Pulse <onboarding@resend.dev>');
   const audienceId = process.env.RESEND_AUDIENCE_ID;
 
   if (!process.env.RESEND_API_KEY || !to) {
     return { ok: false, error: 'Newsletter not configured.' };
+  }
+
+  if (!safeEmail) {
+    return { ok: false, error: 'Please enter a valid email address.' };
   }
 
   // Add contact to Resend audience for daily digest broadcasts
@@ -32,7 +38,7 @@ export async function subscribeNewsletter(email: string, honeypot?: string) {
             'Content-Type': 'application/json',
             Authorization: `Bearer ${process.env.RESEND_API_KEY}`,
           },
-          body: JSON.stringify({ email }),
+          body: JSON.stringify({ email: safeEmail }),
         }
       );
       if (!addRes.ok) {
@@ -51,8 +57,8 @@ export async function subscribeNewsletter(email: string, honeypot?: string) {
   const { error } = await resend.emails.send({
     from,
     to: [to],
-    subject: `Newsletter signup: ${email}`,
-    html: `<p>New newsletter subscriber: <strong>${email}</strong></p>`,
+    subject: `Newsletter signup: ${safeEmail}`,
+    html: `<p>New newsletter subscriber: <strong>${escapeHtml(safeEmail)}</strong></p>`,
   });
 
   if (error) {

@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { readFileSync, writeFileSync } from 'fs';
 import { join } from 'path';
 import webpush from 'web-push';
+import { authorizeBearerSecret } from '@/lib/secure-compare';
 
 export const dynamic = 'force-dynamic';
 
@@ -20,44 +21,57 @@ function saveSubs(subs: any[]) {
 }
 
 export async function POST(req: NextRequest) {
-  // Verify secret
-  const auth = req.headers.get('authorization') ?? '';
-  if (auth !== `Bearer ${process.env.PUSH_API_SECRET}`) {
+  const authResult = authorizeBearerSecret(
+    req.headers.get('authorization'),
+    process.env.PUSH_API_SECRET
+  );
+
+  if (authResult === 'missing-secret') {
+    console.error('Push send is not configured');
+    return NextResponse.json({ error: 'Service unavailable' }, { status: 503 });
+  }
+
+  if (authResult !== 'ok') {
     return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
   }
 
-  // Set VAPID details at request time so missing env vars don't break the build
-  webpush.setVapidDetails(
-    process.env.VAPID_SUBJECT!,
-    process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY!,
-    process.env.VAPID_PRIVATE_KEY!,
-  );
+  try {
+    // Set VAPID details at request time so missing env vars don't break the build
+    webpush.setVapidDetails(
+      process.env.VAPID_SUBJECT!,
+      process.env.NEXT_PUBLIC_VAPID_PUBLIC_KEY!,
+      process.env.VAPID_PRIVATE_KEY!,
+    );
 
-  const { title, body, url } = await req.json();
-  const payload = JSON.stringify({ title, body, url, tag: 'trend-pulse-news' });
+    const { title, body, url } = await req.json();
+    const payload = JSON.stringify({ title, body, url, tag: 'trend-pulse-news' });
 
-  const subs = loadSubs();
-  let sent = 0;
-  const dead: string[] = [];
+    const subs = loadSubs();
+    let sent = 0;
+    const dead: string[] = [];
 
-  await Promise.allSettled(
-    subs.map(async (sub) => {
-      try {
-        await webpush.sendNotification(sub, payload);
-        sent++;
-      } catch (err: any) {
-        // 404 / 410 = subscription expired — remove it
-        if (err.statusCode === 404 || err.statusCode === 410) {
-          dead.push(sub.endpoint);
+    await Promise.allSettled(
+      subs.map(async (sub) => {
+        try {
+          await webpush.sendNotification(sub, payload);
+          sent++;
+        } catch (err: any) {
+          // 404 / 410 = subscription expired — remove it
+          if (err.statusCode === 404 || err.statusCode === 410) {
+            dead.push(sub.endpoint);
+          }
         }
-      }
-    }),
-  );
+      }),
+    );
 
-  // Clean up dead subscriptions
-  if (dead.length > 0) {
-    saveSubs(subs.filter((s) => !dead.includes(s.endpoint)));
+    // Clean up dead subscriptions
+    if (dead.length > 0) {
+      saveSubs(subs.filter((s) => !dead.includes(s.endpoint)));
+    }
+
+    return NextResponse.json({ ok: true, sent, failed: dead.length, total: subs.length });
+  } catch (error) {
+    console.error('Push send failed:', error);
+    return NextResponse.json({ error: 'Internal server error' }, { status: 500 });
   }
-
-  return NextResponse.json({ ok: true, sent, failed: dead.length, total: subs.length });
 }

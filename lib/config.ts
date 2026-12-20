@@ -24,12 +24,6 @@ export const config = {
     gaMeasurementId: process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || '',
   },
   
-  // Newsletter
-  newsletter: {
-    apiKey: process.env.NEXT_PUBLIC_NEWSLETTER_API_KEY || '',
-    formId: process.env.NEXT_PUBLIC_NEWSLETTER_FORM_ID || '',
-  },
-
   // Amazon Associates
   amazon: {
     affiliateTag: process.env.NEXT_PUBLIC_AMAZON_AFFILIATE_TAG || 'evomedia-20',

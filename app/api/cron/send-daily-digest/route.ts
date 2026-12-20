@@ -5,55 +5,61 @@
  */
 import { NextRequest, NextResponse } from 'next/server';
 import { config } from '@/lib/config';
+import { authorizeBearerSecret } from '@/lib/secure-compare';
 
 export const dynamic = 'force-dynamic';
 
 export async function GET(request: NextRequest) {
-  const auth = request.headers.get('authorization');
   const cronSecret = process.env.CRON_SECRET;
-  if (cronSecret && auth !== `Bearer ${cronSecret}`) {
+  const authResult = authorizeBearerSecret(request.headers.get('authorization'), cronSecret);
+
+  if (authResult === 'missing-secret') {
+    console.error('Daily digest cron is not configured');
+    return NextResponse.json({ error: 'Service unavailable' }, { status: 503 });
+  }
+
+  if (authResult !== 'ok') {
     return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
   }
 
-  const apiKey = process.env.RESEND_API_KEY;
-  const segmentId = process.env.RESEND_SEGMENT_ID;
-  const from = process.env.RESEND_FROM || 'Trend Pulse <onboarding@resend.dev>';
+  try {
+    const apiKey = process.env.RESEND_API_KEY;
+    const segmentId = process.env.RESEND_SEGMENT_ID;
+    const from = process.env.RESEND_FROM || 'Trend Pulse <onboarding@resend.dev>';
 
-  if (!apiKey || !segmentId) {
-    return NextResponse.json(
-      { error: 'Newsletter not configured: RESEND_API_KEY and RESEND_SEGMENT_ID required' },
-      { status: 500 }
-    );
-  }
+    if (!apiKey || !segmentId) {
+      console.error('Daily digest cron is missing Resend configuration');
+      return NextResponse.json({ error: 'Internal server error' }, { status: 500 });
+    }
 
-  const baseUrl = config.site.url;
-  const apiUrl = `${baseUrl}/api/articles?type=daily-digest&limit=1`;
-  const res = await fetch(apiUrl, { next: { revalidate: 0 } });
-  const data = await res.json();
+    const baseUrl = config.site.url;
+    const apiUrl = `${baseUrl}/api/articles?type=daily-digest&limit=1`;
+    const res = await fetch(apiUrl, { next: { revalidate: 0 } });
+    const data = await res.json();
 
-  if (!data.success || !data.data?.length) {
-    return NextResponse.json(
-      { error: 'No daily digest found to send', skipped: true },
-      { status: 200 }
-    );
-  }
+    if (!data.success || !data.data?.length) {
+      return NextResponse.json(
+        { error: 'No daily digest found to send', skipped: true },
+        { status: 200 }
+      );
+    }
 
-  const digest = data.data[0];
-  const dateSlug = (digest.slug || '').replace('daily-digest-', '');
-  const digestUrl = `${baseUrl}/daily-digest/${dateSlug}`;
+    const digest = data.data[0];
+    const dateSlug = (digest.slug || '').replace('daily-digest-', '');
+    const digestUrl = `${baseUrl}/daily-digest/${dateSlug}`;
 
-  // Pre-filled share URLs (no API cost; recipients click to share)
-  const shareTwitter = `https://twitter.com/intent/tweet?text=${encodeURIComponent(
-    digest.title
-  )}&url=${encodeURIComponent(digestUrl)}`;
-  const shareFacebook = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(
-    digestUrl
-  )}`;
-  const shareLinkedIn = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(
-    digestUrl
-  )}`;
+    // Pre-filled share URLs (no API cost; recipients click to share)
+    const shareTwitter = `https://twitter.com/intent/tweet?text=${encodeURIComponent(
+      digest.title
+    )}&url=${encodeURIComponent(digestUrl)}`;
+    const shareFacebook = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(
+      digestUrl
+    )}`;
+    const shareLinkedIn = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(
+      digestUrl
+    )}`;
 
-  const html = `
+    const html = `
 <!DOCTYPE html>
 <html>
 <head><meta charset="utf-8"></head>
@@ -73,40 +79,41 @@ export async function GET(request: NextRequest) {
 </body>
 </html>`;
 
-  const text = `${digest.title}\n\n${digest.excerpt || ''}\n\nRead full digest: ${digestUrl}`;
+    const text = `${digest.title}\n\n${digest.excerpt || ''}\n\nRead full digest: ${digestUrl}`;
 
-  const broadcastRes = await fetch('https://api.resend.com/broadcasts', {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      Authorization: `Bearer ${apiKey}`,
-    },
-    body: JSON.stringify({
-      segment_id: segmentId,
-      from,
-      subject: digest.title || 'Trend Pulse Daily Digest',
-      html,
-      text,
-      send: true,
-    }),
-  });
+    const broadcastRes = await fetch('https://api.resend.com/broadcasts', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Authorization: `Bearer ${apiKey}`,
+      },
+      body: JSON.stringify({
+        segment_id: segmentId,
+        from,
+        subject: digest.title || 'Trend Pulse Daily Digest',
+        html,
+        text,
+        send: true,
+      }),
+    });
 
-  if (!broadcastRes.ok) {
-    const err = await broadcastRes.text();
-    console.error('Resend broadcast error:', err);
-    return NextResponse.json(
-      { error: `Failed to send broadcast: ${err}` },
-      { status: 500 }
-    );
+    if (!broadcastRes.ok) {
+      const err = await broadcastRes.text();
+      console.error('Resend broadcast error:', err);
+      return NextResponse.json({ error: 'Internal server error' }, { status: 500 });
+    }
+
+    const result = await broadcastRes.json();
+    return NextResponse.json({
+      ok: true,
+      broadcastId: result.id,
+      digestUrl,
+      subject: digest.title,
+    });
+  } catch (error) {
+    console.error('Daily digest cron failed:', error);
+    return NextResponse.json({ error: 'Internal server error' }, { status: 500 });
   }
-
-  const result = await broadcastRes.json();
-  return NextResponse.json({
-    ok: true,
-    broadcastId: result.id,
-    digestUrl,
-    subject: digest.title,
-  });
 }
 
 function escapeHtml(s: string): string {
