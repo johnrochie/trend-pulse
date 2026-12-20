@@ -1,11 +1,10 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
-import { notFound } from 'next/navigation';
 import { fetchArticles, Article } from '@/lib/articles-api';
 import { tagToSlug, slugToTag } from '@/lib/tag-utils';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleImage from '@/components/ArticleImage';
-import { cleanTitle } from '@/lib/text';
+import { capTitle, cleanTitle, stripMarkdown } from '@/lib/text';
 import { Hash, TrendingUp, Clock } from 'lucide-react';
 import { format, parseISO } from 'date-fns';
 
@@ -15,21 +14,7 @@ interface Props {
   params: Promise<{ tag: string }>;
 }
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { tag } = await params;
-  const tagName = slugToTag(decodeURIComponent(tag));
-  return {
-    title: `${tagName} News & Articles | Trend Pulse`,
-    description: `Browse all Trend Pulse articles tagged with "${tagName}". Stay informed with the latest news and analysis.`,
-    alternates: { canonical: `/topic/${encodeURIComponent(decodeURIComponent(tag))}` },
-  };
-}
-
-export default async function TagPage({ params }: Props) {
-  const { tag } = await params;
-  const tagSlug = decodeURIComponent(tag);
-  const tagName = slugToTag(tagSlug);
-
+async function getTopicArticles(tagSlug: string) {
   const response = await fetchArticles({ limit: 200 });
   const allArticles =
     response.success && response.data
@@ -39,17 +24,34 @@ export default async function TagPage({ params }: Props) {
         )
       : [];
 
-  // Filter articles whose tags include any tag that slugifies to the param
-  const articles: Article[] = allArticles.filter((article) =>
+  return allArticles.filter((article) =>
     Array.isArray(article.tags) &&
     article.tags.some((t) => tagToSlug(t) === tagSlug)
   );
+}
 
-  // If no articles and the slug looks bogus (no hyphens, very long, etc.) → 404
-  if (articles.length === 0 && allArticles.length > 0) {
-    // Still render a helpful page — don't 404 so search engines can index the tag.
-    // (notFound() left as an option if you prefer strict 404 behaviour.)
-  }
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { tag } = await params;
+  const tagSlug = decodeURIComponent(tag);
+  const tagName = slugToTag(tagSlug);
+  const articles = await getTopicArticles(tagSlug);
+  const thinTopic = articles.length < 5;
+
+  return {
+    title: capTitle(`${tagName} News & Articles | Trend Pulse`),
+    description: stripMarkdown(
+      `Browse all Trend Pulse articles tagged with "${tagName}". Stay informed with the latest news and analysis.`
+    ),
+    alternates: { canonical: `/topic/${encodeURIComponent(tagSlug)}` },
+    robots: thinTopic ? { index: false, follow: true } : { index: true, follow: true },
+  };
+}
+
+export default async function TagPage({ params }: Props) {
+  const { tag } = await params;
+  const tagSlug = decodeURIComponent(tag);
+  const tagName = slugToTag(tagSlug);
+  const articles: Article[] = await getTopicArticles(tagSlug);
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-black to-gray-900 py-12">
@@ -120,7 +122,7 @@ export default async function TagPage({ params }: Props) {
                       <Link href={`/article/${article.slug}`}>{cleanTitle(article.title, article.sourceName)}</Link>
                     </h2>
 
-                    <p className="text-gray-400 text-sm mb-4 line-clamp-2">{article.excerpt}</p>
+                    <p className="text-gray-400 text-sm mb-4 line-clamp-2">{stripMarkdown(article.excerpt)}</p>
 
                     {/* Tags */}
                     {Array.isArray(article.tags) && article.tags.length > 0 && (

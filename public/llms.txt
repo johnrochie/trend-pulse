@@ -1,0 +1,34 @@
+# Trend Pulse
+
+> Trend Pulse (https://www.trendpulse.life/) publishes AI-assisted news analysis and daily briefings based on reporting from established news sources. Each article links back to the original story.
+
+Trend Pulse is an independent site at https://www.trendpulse.life/. It is not a traditional newsroom of staff reporters. Coverage currently focuses on technology, business, science, health, entertainment, and related trend analysis.
+
+## Primary sections
+
+- Home: https://www.trendpulse.life/
+- Articles archive: https://www.trendpulse.life/articles
+- Daily digest archive: https://www.trendpulse.life/daily-digest
+- Topic index: https://www.trendpulse.life/topic
+- Weekly quiz: https://www.trendpulse.life/quiz
+- About: https://www.trendpulse.life/about
+- Contact: https://www.trendpulse.life/contact
+
+## Content types
+
+- `/article/[slug]`: AI-assisted analysis of a single source story, with source attribution.
+- `/daily-digest/[date]`: Multi-story daily briefings that summarise and interpret the day's top articles.
+- `/topic/[tag]`: Topic hubs. Hubs with fewer than 5 articles are marked noindex.
+
+## Feeds and discovery
+
+- RSS: https://www.trendpulse.life/feed.xml
+- Daily digest RSS: https://www.trendpulse.life/feed/daily-digest.xml
+- Sitemap: https://www.trendpulse.life/sitemap.xml
+- Robots: https://www.trendpulse.life/robots.txt
+
+## Editorial notes
+
+- Articles are generated with AI assistance from third-party reporting and should be checked against the linked original source.
+- Utility pages such as search, analytics, and legal policies are omitted from the sitemap.
+- Contact is available through https://www.trendpulse.life/contact.

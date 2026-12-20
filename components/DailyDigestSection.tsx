@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { Calendar, Eye, TrendingUp, Newspaper, Zap, ArrowRight } from 'lucide-react';
 import { format, parseISO } from 'date-fns';
 import ArticleImage from '@/components/ArticleImage';
+import { stripMarkdown } from '@/lib/text';
 
 interface DailyDigest {
   id: string;
@@ -145,7 +146,7 @@ export default function DailyDigestSection() {
               </h3>
 
               <p className="text-gray-300 mb-6">
-                {digest.excerpt}
+                {stripMarkdown(digest.excerpt)}
               </p>
 
               {/* Key Points (extracted from content) */}

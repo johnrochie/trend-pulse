@@ -6,6 +6,40 @@
  */
 
 import { config } from './config';
+import { capTitle, stripMarkdown } from './text';
+
+const SCHEMA_TEXT_KEYS = new Set([
+  'name',
+  'headline',
+  'description',
+  'articleBody',
+  'text',
+  'alternateName',
+]);
+
+/**
+ * Serialize JSON-LD and keep `<` escaped so schema cannot break out of the script tag.
+ */
+export function serializeJsonLd(data: unknown): string {
+  return JSON.stringify(sanitizeSchemaText(data)).replace(/</g, '\\u003c');
+}
+
+function sanitizeSchemaText(value: unknown, key?: string): unknown {
+  if (typeof value === 'string') {
+    return key && SCHEMA_TEXT_KEYS.has(key) ? stripMarkdown(value) : value;
+  }
+  if (Array.isArray(value)) {
+    return value.map((item) => sanitizeSchemaText(item, key));
+  }
+  if (value && typeof value === 'object') {
+    const output: Record<string, unknown> = {};
+    for (const [childKey, childValue] of Object.entries(value as Record<string, unknown>)) {
+      output[childKey] = sanitizeSchemaText(childValue, childKey);
+    }
+    return output;
+  }
+  return value;
+}
 
 /**
  * Generate a unique, SEO-optimized meta description for an article
@@ -16,7 +50,7 @@ export function generateArticleMetaDescription(
   category: string
 ): string {
   // Clean and truncate summary for meta description
-  const cleanSummary = summary
+  const cleanSummary = stripMarkdown(summary)
     .replace(/[^\w\s.,!?-]/g, ' ') // Remove special characters
     .replace(/\s+/g, ' ') // Collapse multiple spaces
     .trim()
@@ -57,7 +91,7 @@ export function generateArticleTitle(
   category: string
 ): string {
   const categoryFormatted = category.charAt(0).toUpperCase() + category.slice(1);
-  return `${baseTitle} | ${categoryFormatted} News & Analysis - Trend Pulse`;
+  return capTitle(`${baseTitle} | ${categoryFormatted} News & Analysis - Trend Pulse`);
 }
 
 /** Production origin used for canonical tags and metadataBase. */
@@ -265,8 +299,8 @@ export function generateNewsArticleSchema(
   return {
     '@context': 'https://schema.org',
     '@type': 'NewsArticle',
-    'headline': headline,
-    'description': description,
+    'headline': stripMarkdown(headline),
+    'description': stripMarkdown(description),
     'image': imageUrl,
     'datePublished': datePublished,
     'dateModified': dateModified,
@@ -303,8 +337,8 @@ export function generateNewsArticleSchemaWithUrl(
   return {
     '@context': 'https://schema.org',
     '@type': 'NewsArticle',
-    headline,
-    description,
+    headline: stripMarkdown(headline),
+    description: stripMarkdown(description),
     image: imageUrl,
     datePublished,
     dateModified,

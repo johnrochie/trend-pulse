@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { TrendingUp, Zap, ArrowRight, Calendar } from 'lucide-react';
 import { format, parseISO } from 'date-fns';
 import ArticleImage from '@/components/ArticleImage';
-import { cleanTitle } from '@/lib/text';
+import { cleanTitle, stripMarkdown } from '@/lib/text';
 
 interface Article {
   id: number | string;
@@ -157,7 +157,7 @@ export default function Hero({ articleCount, featuredArticles = [] }: HeroProps)
                     </h2>
                     {featured.excerpt && (
                       <p className="text-gray-300 text-sm line-clamp-2 mb-3 hidden sm:block">
-                        {featured.excerpt}
+                        {stripMarkdown(featured.excerpt)}
                       </p>
                     )}
                     <div className="flex items-center gap-3 text-xs text-gray-400">

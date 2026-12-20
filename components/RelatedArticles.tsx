@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { Calendar, Eye, TrendingUp, ArrowRight } from 'lucide-react';
 import { format, parseISO } from 'date-fns';
 import ArticleImage from '@/components/ArticleImage';
-import { cleanTitle } from '@/lib/text';
+import { cleanTitle, stripMarkdown } from '@/lib/text';
 
 export interface RelatedArticle {
   id: number;
@@ -72,7 +72,7 @@ export default function RelatedArticles({ articles, currentCategory }: RelatedAr
               </h4>
 
               <p className="text-sm text-gray-400 mb-4 line-clamp-2">
-                {article.excerpt}
+                {stripMarkdown(article.excerpt)}
               </p>
 
               <div className="flex items-center justify-between text-xs text-gray-500">

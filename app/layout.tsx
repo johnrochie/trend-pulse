@@ -9,7 +9,8 @@ import AnalyticsGate from "@/components/AnalyticsGate";
 import SwRegister from "@/components/SwRegister";
 import PushPrompt from "@/components/PushPrompt";
 import { config } from "@/lib/config";
-import { generateOrganizationSchema, generateWebsiteSchema } from "@/lib/seo";
+import { generateOrganizationSchema, serializeJsonLd } from "@/lib/seo";
+import { capTitle } from "@/lib/text";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -22,7 +23,7 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: `${config.site.name} | Real-Time News & Trend Analysis`,
+  title: capTitle(`${config.site.name} | Real-Time News & Trend Analysis`),
   description: config.site.description,
   keywords: ["news", "trends", "trend analysis", "real-time news", "tech trends", "business news", "market trends"],
   authors: [{ name: config.site.name }],
@@ -105,13 +106,7 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(generateOrganizationSchema()),
-          }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(generateWebsiteSchema()),
+            __html: serializeJsonLd(generateOrganizationSchema()),
           }}
         />
         

@@ -6,6 +6,7 @@
 import { NextResponse } from 'next/server';
 import { fetchArticles } from '@/lib/articles-api';
 import { config } from '@/lib/config';
+import { stripMarkdown } from '@/lib/text';
 
 export const dynamic = 'force-dynamic';
 
@@ -29,9 +30,9 @@ export async function GET() {
         const link = `${baseUrl}/daily-digest/${dateSlug}`;
         return `
     <item>
-      <title>${escapeXml(d.title || '')}</title>
+      <title>${escapeXml(stripMarkdown(d.title || ''))}</title>
       <link>${link}</link>
-      <description>${escapeXml(d.excerpt || '')}</description>
+      <description>${escapeXml(stripMarkdown(d.excerpt || ''))}</description>
       <pubDate>${new Date(d.publishedAt).toUTCString()}</pubDate>
       <guid isPermaLink="true">${link}</guid>
     </item>`;
