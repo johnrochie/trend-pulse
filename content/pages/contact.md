@@ -141,7 +141,7 @@ Please report them immediately to **issues@trendpulse.ai** with:
 Curious about how we deliver real-time news? While much of our technology is proprietary, we're happy to discuss:
 - Our automation systems
 - Data processing capabilities
-- AI-assisted content generation
+- RSS and Atom feed aggregation
 - Real-time monitoring infrastructure
 
 Email **tech@trendpulse.ai** for technology-related inquiries.

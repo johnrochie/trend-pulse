@@ -1,8 +1,8 @@
 {
   "site": {
     "title": "Trend Pulse",
-    "description": "Trend Pulse — Real-time news, daily digests, and trend analysis across technology, business, science, health, and entertainment.",
-    "tagline": "Automated news aggregation and summaries",
+    "description": "Trend Pulse — Curated news from publisher RSS and Atom feeds across technology, business, finance, science, health, entertainment, and lifestyle.",
+    "tagline": "Curated news from publisher feeds",
     "url": "https://www.trendpulse.life",
     "language": "en",
     "timezone": "UTC"

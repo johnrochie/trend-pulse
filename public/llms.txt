@@ -1,13 +1,13 @@
 # Trend Pulse
 
-> Trend Pulse (https://www.trendpulse.life/) publishes AI-assisted news analysis and daily briefings based on reporting from established news sources. Each article links back to the original story.
+> Trend Pulse (https://www.trendpulse.life/) is a curated news aggregator. It collects headlines and short excerpts from established publishers' RSS and Atom feeds and links each current story to the original publisher URL.
 
-Trend Pulse is an independent site at https://www.trendpulse.life/. It is not a traditional newsroom of staff reporters. Coverage currently focuses on technology, business, science, health, entertainment, and related trend analysis.
+Trend Pulse is an independent site at https://www.trendpulse.life/. It is not a traditional newsroom of staff reporters. Coverage currently focuses on technology, business, finance, science, health, entertainment, and lifestyle.
 
 ## Primary sections
 
 - Home: https://www.trendpulse.life/
-- Articles archive: https://www.trendpulse.life/articles
+- Stories: https://www.trendpulse.life/articles
 - Daily digest archive: https://www.trendpulse.life/daily-digest
 - Topic index: https://www.trendpulse.life/topic
 - Weekly quiz: https://www.trendpulse.life/quiz
@@ -16,9 +16,10 @@ Trend Pulse is an independent site at https://www.trendpulse.life/. It is not a 
 
 ## Content types
 
-- `/article/[slug]`: AI-assisted analysis of a single source story, with source attribution.
-- `/daily-digest/[date]`: Multi-story daily briefings that summarise and interpret the day's top articles.
-- `/topic/[tag]`: Topic hubs. Hubs with fewer than 5 articles are marked noindex.
+- Homepage, category filters, and `/articles`: curated RSS/Atom headlines that open the original publisher.
+- `/article/[slug]`: archived pages kept so previously indexed URLs continue to resolve.
+- `/daily-digest/[date]`: archived daily briefings.
+- `/topic/[tag]`: topic hubs for archived articles. Hubs with fewer than 5 articles are marked noindex.
 
 ## Feeds and discovery
 
@@ -29,6 +30,6 @@ Trend Pulse is an independent site at https://www.trendpulse.life/. It is not a 
 
 ## Editorial notes
 
-- Articles are generated with AI assistance from third-party reporting and should be checked against the linked original source.
+- Current homepage stories are aggregated from publisher feeds and should be read at the linked original source.
 - Utility pages such as search, analytics, and legal policies are omitted from the sitemap.
 - Contact is available through https://www.trendpulse.life/contact.

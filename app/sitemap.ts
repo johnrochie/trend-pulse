@@ -1,7 +1,10 @@
 import { MetadataRoute } from 'next'
 import { fetchArticles } from '@/lib/articles-api'
+import { getRssFeed } from '@/lib/rss-feed'
 import { tagToSlug } from '@/lib/tag-utils'
 import { config } from '@/lib/config'
+
+export const dynamic = 'force-static'
 
 const MIN_TOPIC_ARTICLES = 5
 
@@ -29,11 +32,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   let articlePages: MetadataRoute.Sitemap = []
   let digestPages: MetadataRoute.Sitemap = []
   let topicPages: MetadataRoute.Sitemap = []
-  let latestContent: Date | undefined
+  let latestContent: Date | undefined = parseTimestamp(getRssFeed().updatedAt)
   let latestArticle: Date | undefined
   let latestDigest: Date | undefined
 
   try {
+    const rssUpdated = parseTimestamp(getRssFeed().updatedAt)
     const res = await fetchArticles({ limit: 500 })
     if (res.success && res.data?.length) {
       const articles = res.data.filter((article) => !isDigest(article))
@@ -46,6 +50,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         digests.flatMap((article) => [article.updatedAt, article.publishedAt])
       )
       latestContent = latestTimestamp([
+        rssUpdated?.toISOString(),
         latestArticle?.toISOString(),
         latestDigest?.toISOString(),
       ])

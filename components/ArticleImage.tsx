@@ -1,7 +1,6 @@
 'use client';
 
-import Image from 'next/image';
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { getImageAltText, getPreferredArticleImage } from '@/lib/images';
 import { titleCaseCategory } from '@/lib/text';
 import { categoryBadgeStyle } from '@/lib/categories';
@@ -19,7 +18,6 @@ interface ArticleImageProps {
 function GeometricFallback({
   category,
   fill,
-  width,
   height,
   className,
 }: {
@@ -48,16 +46,19 @@ function GeometricFallback({
             <line key={`h-${i}`} x1="0" y1={i * 40} x2="400" y2={i * 40} />
           ))}
         </g>
-        <rect x="28" y="28" width="72" height="72" rx="16" fill={tint.bg} stroke={tint.text} strokeOpacity="0.45" />
-        <path
-          d="M44 78 L58 58 L70 68 L86 46 L96 58"
-          stroke={tint.text}
-          strokeWidth="4"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          fill="none"
-        />
       </svg>
+      <div className="absolute inset-0 flex items-center justify-center">
+        <svg width="72" height="72" viewBox="0 0 72 72" fill="none" aria-hidden="true">
+          <rect x="0" y="0" width="72" height="72" rx="16" fill={tint.bg} stroke={tint.text} strokeOpacity="0.45" />
+          <path
+            d="M16 50 L30 30 L42 40 L58 18 L68 30"
+            stroke={tint.text}
+            strokeWidth="4"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        </svg>
+      </div>
       <span className="absolute bottom-3 left-3 text-[11px] font-semibold" style={{ color: tint.text }}>
         {label}
       </span>
@@ -66,8 +67,10 @@ function GeometricFallback({
 }
 
 /**
- * Prefer the article's own og:image / imageUrl. When missing or blocked,
- * render a dark geometric category fallback instead of stock photography.
+ * Render publisher thumbnails with a plain img tag so Vercel Image
+ * Optimization is never invoked. Failed or missing images fall back to
+ * the centered geometric placeholder. The complete/naturalWidth check
+ * covers images that fail before React hydrates and attaches onError.
  */
 export default function ArticleImage({
   article,
@@ -76,11 +79,23 @@ export default function ArticleImage({
   height,
   className,
   priority,
-  sizes,
 }: ArticleImageProps) {
   const preferred = getPreferredArticleImage(article);
   const [failed, setFailed] = useState(!preferred);
+  const imgRef = useRef<HTMLImageElement>(null);
   const alt = getImageAltText(article);
+
+  useEffect(() => {
+    setFailed(!preferred);
+  }, [preferred]);
+
+  useEffect(() => {
+    const node = imgRef.current;
+    if (!node || !preferred) return;
+    if (node.complete && node.naturalWidth === 0) {
+      setFailed(true);
+    }
+  }, [preferred]);
 
   if (failed || !preferred) {
     return (
@@ -94,32 +109,22 @@ export default function ArticleImage({
     );
   }
 
-  if (fill) {
-    return (
-      <Image
-        src={preferred}
-        alt={alt}
-        fill
-        className={className}
-        priority={priority}
-        sizes={sizes}
-        onError={() => setFailed(true)}
-        unoptimized
-      />
-    );
-  }
+  const imageClass = fill
+    ? `absolute inset-0 w-full h-full ${className ?? ''}`
+    : className;
 
   return (
-    <Image
+    <img
+      ref={imgRef}
       src={preferred}
       alt={alt}
-      width={width || 800}
-      height={height || 450}
-      className={className}
-      priority={priority}
-      sizes={sizes}
+      width={fill ? undefined : width || 800}
+      height={fill ? undefined : height || 450}
+      className={imageClass}
+      loading={priority ? 'eager' : 'lazy'}
+      decoding="async"
+      referrerPolicy="no-referrer"
       onError={() => setFailed(true)}
-      unoptimized
     />
   );
 }

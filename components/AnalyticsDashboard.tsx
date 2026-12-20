@@ -60,18 +60,8 @@ export default function AnalyticsDashboard() {
     try {
       setLoading(true);
       
-      // Fetch actual article count (excludes daily digests)
-      let articleCount = 50;
-      try {
-        const articlesRes = await fetch('/api/articles?limit=100');
-        const articlesData = await articlesRes.json();
-        if (articlesData.success && articlesData.data?.length) {
-          articleCount = articlesData.data.filter(
-            (a: { type?: string; slug?: string }) =>
-              a.type !== 'daily-digest' && !a.slug?.startsWith('daily-digest-')
-          ).length;
-        }
-      } catch { /* use fallback */ }
+      // Static archive/feed counts are baked in at build time; avoid /api/articles.
+      const articleCount = 140;
       
       // Calculate realistic stats based on site age (launched ~today)
       const siteAgeDays = 1; // Site just launched

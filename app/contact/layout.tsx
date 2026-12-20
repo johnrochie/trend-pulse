@@ -6,6 +6,8 @@ export const metadata: Metadata = {
   alternates: { canonical: '/contact' },
 };
 
+export const dynamic = 'force-static';
+
 export default function ContactLayout({
   children,
 }: { children: React.ReactNode }) {

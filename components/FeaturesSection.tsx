@@ -7,7 +7,7 @@ const features = [
   {
     icon: Zap,
     title: 'Fresh Content',
-    description: 'Engaging articles updated multiple times daily with the latest developments.',
+    description: 'Publisher headlines refreshed from RSS and Atom feeds throughout the day.',
     color: 'from-blue-500 to-cyan-500',
   },
   {
@@ -25,7 +25,7 @@ const features = [
   {
     icon: Shield,
     title: 'Quality Assurance',
-    description: 'Summaries are generated automatically from source reporting and link back to the original outlet.',
+    description: 'Each current story credits the original outlet and opens the publisher URL.',
     color: 'from-orange-500 to-red-500',
   },
   {
@@ -50,18 +50,18 @@ const howItWorks = [
   },
   {
     step: '2',
-    title: 'Automated summaries',
-    description: 'Automated systems turn source reporting into structured summaries of what happened and why it matters.',
+    title: 'Feed excerpts',
+    description: 'Each listing keeps the publisher headline and a short plain-text excerpt from the feed.',
   },
   {
     step: '3',
     title: 'Source attribution',
-    description: 'Each summary credits the original outlet so readers can verify the reporting themselves.',
+    description: 'Each story credits the original outlet so readers can verify the reporting themselves.',
   },
   {
     step: '4',
-    title: 'Rapid Publishing',
-    description: 'Articles are published to the site quickly, keeping readers informed in real-time.',
+    title: 'Rapid publishing',
+    description: 'New headlines appear on the site after the feed ingest runs, keeping readers close to the original reporting.',
   },
 ];
 

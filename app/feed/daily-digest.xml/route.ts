@@ -8,7 +8,7 @@ import { fetchArticles } from '@/lib/articles-api';
 import { config } from '@/lib/config';
 import { stripMarkdown } from '@/lib/text';
 
-export const dynamic = 'force-dynamic';
+export const dynamic = 'force-static';
 
 export async function GET() {
   const baseUrl = config.site.url;
@@ -20,9 +20,9 @@ export async function GET() {
   <channel>
     <title>${escapeXml(config.site.name)} - Daily Digest</title>
     <link>${baseUrl}/daily-digest</link>
-    <description>${escapeXml(config.site.description)} - AI-powered daily news summaries</description>
+    <description>${escapeXml(config.site.description)} - archived daily news summaries</description>
     <language>en</language>
-    <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
+    <lastBuildDate>${digests[0]?.publishedAt ? new Date(digests[0].publishedAt).toUTCString() : new Date().toUTCString()}</lastBuildDate>
     <atom:link href="${baseUrl}/feed/daily-digest.xml" rel="self" type="application/rss+xml" />
     ${digests
       .map((d) => {

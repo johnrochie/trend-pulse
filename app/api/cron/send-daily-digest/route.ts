@@ -34,7 +34,7 @@ export async function GET(request: NextRequest) {
 
     const baseUrl = config.site.url;
     const apiUrl = `${baseUrl}/api/articles?type=daily-digest&limit=1`;
-    const res = await fetch(apiUrl, { next: { revalidate: 0 } });
+    const res = await fetch(apiUrl, { next: { revalidate: 1800 } });
     const data = await res.json();
 
     if (!data.success || !data.data?.length) {

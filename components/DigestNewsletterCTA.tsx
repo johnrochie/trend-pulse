@@ -12,7 +12,7 @@ interface DigestNewsletterCTAProps {
 
 export default function DigestNewsletterCTA({
   title = 'Never Miss a Digest',
-  description = 'Subscribe to get daily AI-powered news summaries delivered to your inbox. Stay informed with the top stories across technology, business, finance, and more.',
+  description = 'Subscribe to get Trend Pulse updates delivered to your inbox. Stay informed with the top stories across technology, business, finance, and more.',
   compact = false,
 }: DigestNewsletterCTAProps) {
   const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');

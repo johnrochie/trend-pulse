@@ -20,9 +20,9 @@ export function generateAiFaqSchema() {
         'name': 'What is Trend Pulse and how does it work?',
         'acceptedAnswer': {
           '@type': 'Answer',
-          'text': `Trend Pulse is an automated news aggregator and summary service. It monitors publicly reported stories from established news sources, then publishes structured summaries that explain what happened, why it matters, and where to read the original reporting.
+          'text': `Trend Pulse is a curated news aggregator. It reads public RSS and Atom feeds from established publishers, then lists headlines and short excerpts that link to the original reporting.
 
-The site does not operate a traditional newsroom of staff reporters. Articles are generated automatically from source material and link back to the original outlet whenever possible.`
+The site does not operate a traditional newsroom of staff reporters. Current homepage stories are aggregated from publisher feeds and open the original outlet.`
         }
       },
       {
@@ -30,7 +30,7 @@ The site does not operate a traditional newsroom of staff reporters. Articles ar
         'name': 'How often is Trend Pulse updated with new content?',
         'acceptedAnswer': {
           '@type': 'Answer',
-          'text': `Trend Pulse publishes new automated summaries on a recurring schedule throughout the day, and a Daily Digest is generated once per day. Coverage depends on the upstream news feeds and the automation pipeline. If a feed is delayed, the homepage shows the latest available update time rather than a live indicator.`
+          'text': `Trend Pulse refreshes its curated feed on a recurring schedule. Coverage depends on the upstream publisher RSS and Atom feeds. If a feed is delayed, the homepage shows the latest available update time.`
         }
       },
       {
@@ -38,7 +38,7 @@ The site does not operate a traditional newsroom of staff reporters. Articles ar
         'name': 'What topics does Trend Pulse cover?',
         'acceptedAnswer': {
           '@type': 'Answer',
-          'text': `Trend Pulse aggregates and summarizes news across technology, business, finance, science, health, entertainment, and lifestyle. Each story is categorized automatically and linked to its original source.`
+          'text': `Trend Pulse aggregates news across technology, business, finance, science, health, entertainment, and lifestyle. Each current story is categorized by feed and linked to its original source.`
         }
       },
       {
@@ -46,9 +46,9 @@ The site does not operate a traditional newsroom of staff reporters. Articles ar
         'name': 'How does Trend Pulse ensure content accuracy and quality?',
         'acceptedAnswer': {
           '@type': 'Answer',
-          'text': `Trend Pulse summaries are produced automatically from third-party reporting. The system is prompted to stay close to the source material, and every article attributes and links to the original outlet so readers can verify details themselves.
+          'text': `Trend Pulse lists publisher headlines and feed excerpts, then links to the original outlet so readers can verify details themselves.
 
-Automated summaries can still contain errors, missing context, or outdated information. Trend Pulse does not claim human editorial review, independent fact-checking against external databases, or plagiarism screening before publication. If you spot a mistake, contact the site so the item can be corrected or removed.`
+Feed excerpts can still be incomplete or outdated. Trend Pulse does not claim human editorial review or independent fact-checking before publication. If you spot a listing problem, contact the site so the item can be corrected or removed.`
         }
       },
       {
@@ -56,7 +56,7 @@ Automated summaries can still contain errors, missing context, or outdated infor
         'name': 'Is Trend Pulse content written by AI or humans?',
         'acceptedAnswer': {
           '@type': 'Answer',
-          'text': `Trend Pulse articles and daily digests are written by automated systems using publicly reported news as source material. The site does not present this coverage as original human reporting or as copy reviewed by an editorial team before publication.`
+          'text': `Current Trend Pulse stories are aggregated from publisher RSS and Atom feeds. The site does not present this coverage as original human reporting. Archived pages from the previous summary pipeline remain available at their original URLs.`
         }
       },
       {

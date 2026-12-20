@@ -5,8 +5,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Menu, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { format, parseISO } from 'date-fns';
-import { isFeedFresh } from '@/lib/text';
+import { formatUtcDateTime } from '@/lib/datetime';
 
 const navItems = [
   { label: 'Home', href: '/' },
@@ -16,41 +15,12 @@ const navItems = [
   { label: 'About', href: '/about' },
 ];
 
-function formatStamp(iso: string, withTime: boolean) {
-  try {
-    return format(parseISO(iso), withTime ? 'MMM d, yyyy, h:mm a' : 'MMM d, yyyy');
-  } catch {
-    return '';
-  }
-}
-
-export default function Navbar() {
+export default function Navbar({ updatedAt }: { updatedAt?: string }) {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [latestPublishedAt, setLatestPublishedAt] = useState<string | null>(null);
   const pathname = usePathname();
   const menuRef = useRef<HTMLDivElement>(null);
+  const updatedLabel = updatedAt ? formatUtcDateTime(updatedAt) : '';
 
-  useEffect(() => {
-    let mounted = true;
-    fetch('/api/articles?limit=20')
-      .then((res) => res.json())
-      .then((data) => {
-        if (!mounted || !data?.success || !Array.isArray(data.data)) return;
-        const latest = data.data.find(
-          (article: { type?: string; slug?: string; publishedAt?: string }) =>
-            article.type !== 'daily-digest' && !article.slug?.startsWith('daily-digest-')
-        );
-        if (latest?.publishedAt) setLatestPublishedAt(latest.publishedAt);
-      })
-      .catch(() => {
-        /* status pill stays hidden until a timestamp is available */
-      });
-    return () => {
-      mounted = false;
-    };
-  }, []);
-
-  // Focus trap and Escape to close mobile menu
   useEffect(() => {
     if (!isMenuOpen) return;
     const el = menuRef.current;
@@ -84,21 +54,13 @@ export default function Navbar() {
     return () => document.removeEventListener('keydown', handleKeyDown);
   }, [isMenuOpen]);
 
-  const fresh = isFeedFresh(latestPublishedAt ?? undefined);
-  const dateLabel = latestPublishedAt ? formatStamp(latestPublishedAt, false) : '';
-  const dateTimeLabel = latestPublishedAt ? formatStamp(latestPublishedAt, true) : '';
-
-  const statusPill = latestPublishedAt ? (
-    fresh ? (
-      <span className="inline-flex items-center gap-1.5 h-6 px-2 rounded-full text-[12px] font-medium text-[#22C55E] bg-[rgba(34,197,94,0.12)] border border-[rgba(34,197,94,0.28)] tabular-nums">
-        <span className="w-1.5 h-1.5 rounded-full bg-[#22C55E]" aria-hidden="true" />
-        LIVE
-      </span>
-    ) : (
-      <span className="inline-flex items-center h-6 px-2 rounded-full text-[12px] font-medium text-[#6B7888] bg-[#19222C] border border-[rgba(255,255,255,0.08)] tabular-nums">
-        Updated {dateLabel}
-      </span>
-    )
+  const statusPill = updatedLabel ? (
+    <time
+      dateTime={updatedAt}
+      className="inline-flex items-center h-6 px-2 rounded-full text-[12px] font-medium text-[#6B7888] bg-[#19222C] border border-[rgba(255,255,255,0.08)] tabular-nums"
+    >
+      Updated {updatedLabel}
+    </time>
   ) : null;
 
   return (
@@ -142,17 +104,7 @@ export default function Navbar() {
             </nav>
 
             <div className="flex items-center gap-3">
-              <div className="hidden md:flex items-center gap-3">
-                {statusPill}
-                {dateTimeLabel && (
-                  <time
-                    dateTime={latestPublishedAt ?? undefined}
-                    className="text-[12px] font-medium text-[#6B7888] tabular-nums"
-                  >
-                    Updated {dateTimeLabel}
-                  </time>
-                )}
-              </div>
+              <div className="hidden md:flex items-center">{statusPill}</div>
               <div className="md:hidden">{statusPill}</div>
               <button
                 type="button"

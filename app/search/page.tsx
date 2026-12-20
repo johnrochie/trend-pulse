@@ -1,30 +1,19 @@
 import { Metadata } from 'next';
 import SearchClient from './SearchClient';
-import { capTitle, stripMarkdown } from '@/lib/text';
-
-type Props = { searchParams: Promise<{ q?: string }> };
+import { getStoryCards } from '@/lib/rss-feed';
+import { capTitle } from '@/lib/text';
 
 const noIndexFollow = { index: false, follow: true } as const;
 
-export async function generateMetadata({ searchParams }: Props): Promise<Metadata> {
-  const { q } = await searchParams;
-  if (q?.trim()) {
-    const query = stripMarkdown(q);
-    return {
-      title: capTitle(`Search results for "${query}" | Trend Pulse`),
-      description: `Search results for "${query}" - find news articles and analysis on Trend Pulse.`,
-      alternates: { canonical: '/search' },
-      robots: noIndexFollow,
-    };
-  }
-  return {
-    title: capTitle('Search Articles | Trend Pulse'),
-    description: 'Search our archive of news articles, daily digests, and trend analysis.',
-    alternates: { canonical: '/search' },
-    robots: noIndexFollow,
-  };
-}
+export const metadata: Metadata = {
+  title: capTitle('Search Stories | Trend Pulse'),
+  description: 'Search curated Trend Pulse stories from publisher RSS and Atom feeds.',
+  alternates: { canonical: '/search' },
+  robots: noIndexFollow,
+};
+
+export const dynamic = 'force-static';
 
 export default function SearchPage() {
-  return <SearchClient />;
+  return <SearchClient items={getStoryCards()} />;
 }

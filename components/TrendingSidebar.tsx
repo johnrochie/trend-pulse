@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { TrendingUp } from 'lucide-react';
-import { format, parseISO } from 'date-fns';
+import { formatUtcDate } from '@/lib/datetime';
 import ArticleImage from '@/components/ArticleImage';
 import { cleanTitle } from '@/lib/text';
 
@@ -23,7 +23,7 @@ interface TrendingSidebarProps {
 
 function formatDate(dateString: string): string {
   try {
-    return format(parseISO(dateString), 'MMM d');
+    return formatUtcDate(dateString);
   } catch {
     return '';
   }

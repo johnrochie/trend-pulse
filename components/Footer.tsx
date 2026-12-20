@@ -62,12 +62,12 @@ export default function Footer() {
                   <h2 className="font-space text-xl font-bold text-[#F4F6F8]">
                     Trend Pulse
                   </h2>
-                  <p className="text-sm text-[#9CA8B7]">Automated news aggregation and summaries</p>
+                  <p className="text-sm text-[#9CA8B7]">Curated news from publisher feeds</p>
                 </div>
               </div>
               <p className="text-[#9CA8B7] mb-6">
-                Trend Pulse collects publicly reported stories and publishes automated summaries
-                across technology, business, science, health, and entertainment.
+                Trend Pulse collects publicly reported stories from publisher RSS and Atom feeds
+                across technology, business, finance, science, health, entertainment, and lifestyle.
               </p>
             </div>
 
@@ -136,7 +136,7 @@ export default function Footer() {
                 © {new Date().getFullYear()} Trend Pulse. All rights reserved.
               </p>
               <p className="text-sm text-[#6B7888] mt-1">
-                Automated news aggregator and summary service. Always check the original source.
+                Curated news aggregator. Always check the original source.
               </p>
               <p className="text-xs text-[#6B7888] mt-2">
                 As an Amazon Associate we earn from qualifying purchases.

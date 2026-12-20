@@ -2,7 +2,7 @@ import { notFound } from 'next/navigation';
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowLeft, Clock, Eye, Calendar, ExternalLink } from 'lucide-react';
-import { format, parseISO } from 'date-fns';
+import { formatUtcDateLong } from '@/lib/datetime';
 import { fetchArticles } from '@/lib/articles-api';
 import { getImageAltText, getArticleFallbackImage } from '@/lib/images';
 import { capTitle, cleanTitle, stripMarkdown } from '@/lib/text';
@@ -56,7 +56,14 @@ async function getArticle(slug: string): Promise<Article | null> {
 }
 
 // ISR: Revalidate cached article pages every hour for fresher content
-export const revalidate = 300;
+export const dynamic = 'force-static';
+
+export async function generateStaticParams() {
+  const response = await fetchArticles({ limit: 500 });
+  return (response.data || [])
+    .filter((article) => article.slug && article.type !== 'daily-digest' && !article.slug.startsWith('daily-digest-'))
+    .map((article) => ({ slug: article.slug }));
+}
 
 // Generate metadata for the article page
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
@@ -285,7 +292,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             <div className="flex items-center gap-1.5">
               <Calendar className="w-4 h-4 text-gray-500" />
               <time dateTime={article.publishedAt}>
-                {format(parseISO(article.publishedAt), 'MMMM d, yyyy')}
+                {formatUtcDateLong(article.publishedAt)}
               </time>
             </div>
             <div className="flex items-center gap-1.5">
@@ -418,7 +425,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       {/* Footer Note */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 border-t border-gray-800">
         <div className="text-center text-gray-500 text-sm">
-          <p>© 2026 Trend Pulse. AI-powered real-time news and trend analysis.</p>
+          <p>© 2026 Trend Pulse. Curated news from publisher RSS and Atom feeds.</p>
           <p className="mt-2">
             Delivering timely news coverage through automated systems.
             <a href="/about" className="text-blue-400 hover:text-blue-300 ml-1">

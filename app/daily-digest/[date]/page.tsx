@@ -5,7 +5,7 @@ import { Calendar, Eye, TrendingUp, ExternalLink, ArrowLeft, Share2, Bookmark, N
 import Breadcrumbs from '@/components/Breadcrumbs';
 import DigestNewsletterCTA from '@/components/DigestNewsletterCTA';
 import { format, parseISO } from 'date-fns';
-import { getArticles } from '@/lib/api';
+import { fetchArticles } from '@/lib/articles-api';
 import { getImageAltText, getArticleFallbackImage } from '@/lib/images';
 import ArticleImage from '@/components/ArticleImage';
 import { generateNewsArticleSchemaWithUrl, generateBreadcrumbSchemaFromItems, serializeJsonLd } from '@/lib/seo';
@@ -13,7 +13,7 @@ import { capTitle, stripMarkdown } from '@/lib/text';
 import { config } from '@/lib/config';
 
 interface DailyDigest {
-  id: string;
+  id: string | number;
   title: string;
   excerpt: string;
   content: string;
@@ -30,13 +30,13 @@ interface DailyDigest {
   imageUrl: string;
   sourceName: string;
   slug: string;
-  type: 'daily-digest';
+  type?: string;
 }
 
 async function getDailyDigest(date: string): Promise<DailyDigest | null> {
   try {
     // Fetch specific digest by slug
-    const data = await getArticles({ slug: `daily-digest-${date}` });
+    const data = await fetchArticles({ slug: `daily-digest-${date}` });
     
     if (data.success && data.data && data.data.length > 0) {
       // Return the first (and should be only) matching digest
@@ -49,7 +49,15 @@ async function getDailyDigest(date: string): Promise<DailyDigest | null> {
   }
 }
 
-export const revalidate = 300;
+export const dynamic = 'force-static';
+
+export async function generateStaticParams() {
+  const data = await fetchArticles({ type: 'daily-digest', limit: 100 });
+  return (data.data || [])
+    .map((digest) => digest.slug?.replace('daily-digest-', ''))
+    .filter(Boolean)
+    .map((date) => ({ date }));
+}
 
 export async function generateMetadata({ params }: { params: Promise<{ date: string }> }): Promise<Metadata> {
   const { date } = await params;
