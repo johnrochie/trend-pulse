@@ -6,6 +6,8 @@
  * 2. Mock data (fallback) - if GitHub is unreachable
  */
 
+import { stripMarkdown } from './text';
+
 export interface Article {
   id: number;
   title: string;
@@ -281,7 +283,7 @@ function getMockArticles(options: {
     );
   }
 
-  filtered = filtered.slice(0, options.limit || 100);
+  filtered = filtered.slice(0, options.limit || 100).map(sanitizeArticleSummaries);
 
   return {
     success: true,
@@ -293,6 +295,16 @@ function getMockArticles(options: {
       filteredCount: filtered.length,
       appliedFilters: options
     }
+  };
+}
+
+function sanitizeArticleSummaries(article: Article): Article {
+  return {
+    ...article,
+    excerpt: stripMarkdown(article.excerpt || ''),
+    metaDescription: article.metaDescription
+      ? stripMarkdown(article.metaDescription)
+      : article.metaDescription,
   };
 }
 
@@ -333,7 +345,7 @@ function filterArticles(
     );
   }
 
-  filtered = filtered.slice(0, options.limit || 100);
+  filtered = filtered.slice(0, options.limit || 100).map(sanitizeArticleSummaries);
 
   return {
     ...response,

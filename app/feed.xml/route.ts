@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { fetchArticles } from '@/lib/articles-api';
 import { config } from '@/lib/config';
+import { stripMarkdown } from '@/lib/text';
 
 export async function GET() {
   const baseUrl = config.site.url;
@@ -28,9 +29,9 @@ export async function GET() {
       .map(
         (a) => `
     <item>
-      <title>${escapeXml(a.title)}</title>
+      <title>${escapeXml(stripMarkdown(a.title))}</title>
       <link>${getItemLink(a)}</link>
-      <description>${escapeXml(a.excerpt || '')}</description>
+      <description>${escapeXml(stripMarkdown(a.excerpt || ''))}</description>
       <pubDate>${new Date(a.publishedAt).toUTCString()}</pubDate>
       <guid isPermaLink="true">${getItemLink(a)}</guid>
     </item>`

@@ -6,7 +6,7 @@ import { TrendingUp, Eye, DollarSign, ExternalLink, Zap, BarChart, Users } from 
 import { format, parseISO } from 'date-fns';
 import { useEffect, useState } from 'react';
 import ArticleImage from '@/components/ArticleImage';
-import { cleanTitle } from '@/lib/text';
+import { cleanTitle, generateSlug, stripMarkdown } from '@/lib/text';
 
 // Type for API article
 interface Article {
@@ -83,7 +83,7 @@ const generateFallbackArticles = (): Article[] => {
     // Use getArticleImage for consistent image generation
     imageUrl: '', // Will be set by getArticleImage
     sourceName: 'Trend Pulse AI',
-    slug: title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''),
+    slug: generateSlug(title),
   }));
 };
 
@@ -165,7 +165,7 @@ export default function TrendingArticles() {
             url: article.url || '#',
             imageUrl: article.imageUrl || '',
             sourceName: article.sourceName || 'Trend Pulse AI',
-            slug: article.slug || article.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''),
+            slug: article.slug || generateSlug(article.title),
           }));
           
           setArticles(transformedArticles);
@@ -294,7 +294,7 @@ export default function TrendingArticles() {
                   </h3>
 
                   {/* Excerpt - Clean and concise */}
-                  <p className="text-gray-400 text-sm mb-4 line-clamp-3">{article.excerpt}</p>
+                  <p className="text-gray-400 text-sm mb-4 line-clamp-3">{stripMarkdown(article.excerpt)}</p>
 
                   {/* Simple metadata */}
                   <div className="flex items-center justify-between text-xs text-gray-500">

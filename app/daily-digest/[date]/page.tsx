@@ -8,7 +8,8 @@ import { format, parseISO } from 'date-fns';
 import { getArticles } from '@/lib/api';
 import { getImageAltText, getArticleFallbackImage } from '@/lib/images';
 import ArticleImage from '@/components/ArticleImage';
-import { generateCanonicalUrl, generateNewsArticleSchemaWithUrl, generateBreadcrumbSchemaFromItems, serializeJsonLd } from '@/lib/seo';
+import { generateNewsArticleSchemaWithUrl, generateBreadcrumbSchemaFromItems, serializeJsonLd } from '@/lib/seo';
+import { capTitle, stripMarkdown } from '@/lib/text';
 import { config } from '@/lib/config';
 
 interface DailyDigest {
@@ -64,13 +65,13 @@ export async function generateMetadata({ params }: { params: Promise<{ date: str
   const canonical = `/daily-digest/${date}`;
   
   return {
-    title: digest.title,
-    description: digest.excerpt,
+    title: capTitle(digest.title),
+    description: stripMarkdown(digest.excerpt).substring(0, 160),
     keywords: ['daily digest', 'news summary', 'AI analysis', ...(digest.tags || [])].join(', '),
     authors: [{ name: 'Trend Pulse AI' }],
     openGraph: {
-      title: digest.title,
-      description: digest.excerpt,
+      title: capTitle(digest.title),
+      description: stripMarkdown(digest.excerpt),
       type: 'article',
       section: digest.category || 'News',
       publishedTime: digest.publishedAt,
@@ -87,8 +88,8 @@ export async function generateMetadata({ params }: { params: Promise<{ date: str
     },
     twitter: {
       card: 'summary_large_image',
-      title: digest.title,
-      description: digest.excerpt,
+      title: capTitle(digest.title),
+      description: stripMarkdown(digest.excerpt),
       images: [getArticleFallbackImage(digest)],
     },
     alternates: {
@@ -116,7 +117,7 @@ export default async function DailyDigestPage({ params }: { params: Promise<{ da
   ]);
   const newsArticleSchema = generateNewsArticleSchemaWithUrl(
     digest.title,
-    digest.excerpt,
+    stripMarkdown(digest.excerpt),
     digestImageUrl,
     digest.publishedAt,
     digest.publishedAt,
@@ -222,7 +223,7 @@ export default async function DailyDigestPage({ params }: { params: Promise<{ da
               <Zap className="w-6 h-6 text-yellow-400 flex-shrink-0 mt-1" />
               <div>
                 <h3 className="text-lg font-semibold mb-2">Today&apos;s AI Summary</h3>
-                <p className="text-gray-300">{digest.excerpt}</p>
+                <p className="text-gray-300">{stripMarkdown(digest.excerpt)}</p>
               </div>
             </div>
           </div>
