@@ -70,6 +70,7 @@ export async function generateMetadata(): Promise<Metadata> {
       title: 'Daily Digest Archive - AI-Powered News Summaries',
       description: 'Browse all daily AI-powered news digests on Trend Pulse',
     },
+    alternates: { canonical: '/daily-digest' },
   };
 }
 

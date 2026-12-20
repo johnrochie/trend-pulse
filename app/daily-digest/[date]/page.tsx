@@ -61,8 +61,7 @@ export async function generateMetadata({ params }: { params: Promise<{ date: str
     };
   }
   
-  const siteUrl = config.site.url;
-  const canonical = `${siteUrl}/daily-digest/${date}`;
+  const canonical = `/daily-digest/${date}`;
   
   return {
     title: digest.title,

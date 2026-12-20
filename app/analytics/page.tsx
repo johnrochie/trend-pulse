@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: 'Analytics Dashboard | Trend Pulse',
   description: 'Track website performance, traffic, and automation health',
   robots: { index: false, follow: true },
+  alternates: { canonical: '/analytics' },
 };
 
 export default function AnalyticsPage() {

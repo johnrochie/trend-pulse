@@ -5,6 +5,7 @@ import { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Weekly Quiz | Test Your News Knowledge - Trend Pulse',
   description: 'Take our weekly news quiz! Test your knowledge of trending topics, current events, and industry insights. Challenge yourself and share your results.',
+  alternates: { canonical: '/quiz' },
 };
 
 export default function QuizPage() {

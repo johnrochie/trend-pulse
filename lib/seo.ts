@@ -60,13 +60,40 @@ export function generateArticleTitle(
   return `${baseTitle} | ${categoryFormatted} News & Analysis - Trend Pulse`;
 }
 
+/** Production origin used for canonical tags and metadataBase. */
+export const CANONICAL_SITE_URL = 'https://www.trendpulse.life';
+
 /**
  * Generate canonical URL for a page
  */
 export function generateCanonicalUrl(path: string): string {
   // Remove trailing slash and ensure proper formatting
   const cleanPath = path.startsWith('/') ? path : `/${path}`;
-  return `${config.site.url}${cleanPath}`.replace(/\/$/, '');
+  const base = (config.site.url || CANONICAL_SITE_URL)
+    .replace('https://trendpulse.life', CANONICAL_SITE_URL)
+    .replace('http://trendpulse.life', CANONICAL_SITE_URL)
+    .replace('http://www.trendpulse.life', CANONICAL_SITE_URL);
+  return `${base}${cleanPath}`.replace(/\/$/, '');
+}
+
+/**
+ * Normalize any stored canonical to the live www origin and current path.
+ */
+export function normalizeCanonicalUrl(urlOrPath: string | undefined, fallbackPath: string): string {
+  const fallback = generateCanonicalUrl(fallbackPath);
+  if (!urlOrPath) return fallback;
+
+  try {
+    const parsed = urlOrPath.startsWith('http')
+      ? new URL(urlOrPath)
+      : new URL(urlOrPath.startsWith('/') ? urlOrPath : `/${urlOrPath}`, CANONICAL_SITE_URL);
+    parsed.protocol = 'https:';
+    parsed.host = 'www.trendpulse.life';
+    const normalized = parsed.toString().replace(/\/$/, '');
+    return normalized || fallback;
+  } catch {
+    return fallback;
+  }
 }
 
 /**

@@ -1,12 +1,18 @@
 'use client';
 
-const CONSENT_KEY = 'trendpulse-cookie-consent';
+import { clearAnalyticsCookies, clearConsent } from '@/lib/consent';
 
-export default function CookiePreferencesLink() {
+export default function CookiePreferencesLink({
+  className = 'text-sm text-gray-400 hover:text-white transition-colors',
+}: {
+  className?: string;
+}) {
   function handleClick(e: React.MouseEvent) {
     e.preventDefault();
     if (typeof window !== 'undefined') {
-      localStorage.removeItem(CONSENT_KEY);
+      clearConsent();
+      clearAnalyticsCookies();
+      window.dispatchEvent(new CustomEvent('cookieConsentUpdated'));
       window.location.reload();
     }
   }
@@ -15,7 +21,7 @@ export default function CookiePreferencesLink() {
     <a
       href="/privacy#cookies"
       onClick={handleClick}
-      className="text-sm text-gray-400 hover:text-white transition-colors"
+      className={className}
     >
       Cookie preferences
     </a>

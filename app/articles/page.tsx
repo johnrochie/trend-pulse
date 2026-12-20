@@ -2,18 +2,31 @@ import { Metadata } from 'next';
 import AllArticlesComponent from '@/components/AllArticlesComponent';
 import { fetchArticles } from '@/lib/articles-api';
 
-export const metadata: Metadata = {
-  title: 'All Articles | Complete News Archive - Trend Pulse',
-  description: 'Browse our complete archive of news articles across all categories: Technology, Business, Entertainment, Lifestyle, Finance, Health, Science, and Sports.',
+type ArticlesPageProps = {
+  searchParams: Promise<{ category?: string }>;
 };
+
+export async function generateMetadata({ searchParams }: ArticlesPageProps): Promise<Metadata> {
+  const { category } = await searchParams;
+  const trimmed = category?.trim();
+  const canonical = trimmed
+    ? `/articles?category=${encodeURIComponent(trimmed.toLowerCase())}`
+    : '/articles';
+
+  return {
+    title: trimmed
+      ? `${trimmed.charAt(0).toUpperCase()}${trimmed.slice(1)} Articles | Trend Pulse`
+      : 'All Articles | Complete News Archive - Trend Pulse',
+    description: 'Browse our complete archive of news articles across all categories: Technology, Business, Entertainment, Lifestyle, Finance, Health, Science, and Sports.',
+    alternates: { canonical },
+  };
+}
 
 export const revalidate = 300;
 
 export default async function AllArticlesPage({
   searchParams,
-}: {
-  searchParams: Promise<{ category?: string }>;
-}) {
+}: ArticlesPageProps) {
   const { category } = await searchParams;
   const response = await fetchArticles({ limit: 100 });
   const allItems = response.success && response.data ? response.data : [];

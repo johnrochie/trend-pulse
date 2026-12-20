@@ -9,6 +9,7 @@ import matter from 'gray-matter';
 export const metadata: Metadata = {
   title: 'Cookie Policy - Trend Pulse',
   description: 'Learn how we use cookies and similar technologies on Trend Pulse',
+  alternates: { canonical: '/cookies' },
 };
 
 // Read the markdown file directly at build time

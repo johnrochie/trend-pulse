@@ -26,8 +26,7 @@ export const metadata: Metadata = {
   description: config.site.description,
   keywords: ["news", "trends", "trend analysis", "real-time news", "tech trends", "business news", "market trends"],
   authors: [{ name: config.site.name }],
-  metadataBase: new URL(config.site.url),
-  alternates: { canonical: "/" },
+  metadataBase: new URL("https://www.trendpulse.life"),
   openGraph: {
     type: "website",
     url: config.site.url,
@@ -99,7 +98,6 @@ export default function RootLayout({
         <meta name="twitter:image:alt" content="Trend Pulse - Real-Time News & Analysis" />
         <meta name="twitter:site" content="@trendpulse" />
         
-        <link rel="canonical" href={config.site.url} />
         <link rel="manifest" href="/site.webmanifest" />
         <link rel="alternate" type="application/rss+xml" title={`${config.site.name} RSS`} href={`${config.site.url}/feed.xml`} />
         <link rel="preconnect" href="https://images.unsplash.com" />
