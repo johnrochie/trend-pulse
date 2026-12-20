@@ -52,7 +52,6 @@ jobs:
           echo "Checking if DEEPSEEK_API_KEY is available..."
           if [ -n "$DEEPSEEK_API_KEY" ]; then
             echo "✅ DEEPSEEK_API_KEY is set in environment"
-            echo "First few chars: ${DEEPSEEK_API_KEY:0:10}..."
           else
             echo "❌ DEEPSEEK_API_KEY is NOT set in environment"
             echo "Make sure it's added to GitHub Secrets"

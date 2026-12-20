@@ -8,7 +8,7 @@ import { format, parseISO } from 'date-fns';
 import { getArticles } from '@/lib/api';
 import { getImageAltText, getArticleFallbackImage } from '@/lib/images';
 import ArticleImage from '@/components/ArticleImage';
-import { generateCanonicalUrl, generateNewsArticleSchemaWithUrl, generateBreadcrumbSchemaFromItems } from '@/lib/seo';
+import { generateCanonicalUrl, generateNewsArticleSchemaWithUrl, generateBreadcrumbSchemaFromItems, serializeJsonLd } from '@/lib/seo';
 import { config } from '@/lib/config';
 
 interface DailyDigest {
@@ -130,8 +130,8 @@ export default async function DailyDigestPage({ params }: { params: Promise<{ da
   
   return (
     <div className="min-h-screen bg-gradient-to-b from-black to-gray-900 text-white">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(newsArticleSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(newsArticleSchema) }} />
       {/* Navigation */}
       <nav className="border-b border-gray-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">

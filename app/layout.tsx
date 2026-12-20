@@ -1,15 +1,15 @@
 import type { Metadata } from "next";
-import Script from "next/script";
 import { Inter, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import CookieConsentBanner from "@/components/CookieConsentBanner";
 import AnalyticsGate from "@/components/AnalyticsGate";
+import AdSenseGate from "@/components/AdSenseGate";
 import SwRegister from "@/components/SwRegister";
 import PushPrompt from "@/components/PushPrompt";
 import { config } from "@/lib/config";
-import { generateOrganizationSchema, generateWebsiteSchema } from "@/lib/seo";
+import { generateOrganizationSchema, generateWebsiteSchema, serializeJsonLd } from "@/lib/seo";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -79,14 +79,6 @@ export default function RootLayout({
         {/* AdSense Verification - Add your Publisher ID after ca-pub- */}
         <meta name="google-adsense-account" content="ca-pub-9658578792001646" />
 
-        {/* AdSense loader — required on every page per Google's AdSense code snippet */}
-        <Script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9658578792001646"
-          crossOrigin="anonymous"
-          strategy="afterInteractive"
-        />
-
         {/* Social media meta tags */}
         <meta property="og:image" content="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1200&h=630&fit=crop&crop=entropy&q=80&auto=format" />
         <meta property="og:image:width" content="1200" />
@@ -105,13 +97,13 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(generateOrganizationSchema()),
+            __html: serializeJsonLd(generateOrganizationSchema()),
           }}
         />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(generateWebsiteSchema()),
+            __html: serializeJsonLd(generateWebsiteSchema()),
           }}
         />
         
@@ -132,6 +124,7 @@ export default function RootLayout({
         <Footer />
         <CookieConsentBanner />
         <AnalyticsGate />
+        <AdSenseGate />
         <SwRegister />
         <PushPrompt />
       </body>

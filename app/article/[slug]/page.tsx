@@ -7,7 +7,7 @@ import { fetchArticles } from '@/lib/articles-api';
 import { getImageAltText, getArticleFallbackImage } from '@/lib/images';
 import { cleanTitle } from '@/lib/text';
 import ArticleImage from '@/components/ArticleImage';
-import { generateOpenGraphTags, generateTwitterCardTags, generateNewsArticleSchemaWithUrl, generateBreadcrumbSchemaFromItems, normalizeCanonicalUrl } from '@/lib/seo';
+import { generateOpenGraphTags, generateTwitterCardTags, generateNewsArticleSchemaWithUrl, generateBreadcrumbSchemaFromItems, normalizeCanonicalUrl, serializeJsonLd } from '@/lib/seo';
 import { generateAiArticleSchema, generateAiFaqSchema, generateAiOptimizedContent } from '@/lib/ai-search';
 import { config } from '@/lib/config';
 import RelatedArticles from '@/components/RelatedArticles';
@@ -224,19 +224,19 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       {/* Structured data for SEO */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(structuredData) }}
       />
       
       {/* AI search optimized structured data */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(aiArticleSchema) }}
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(aiArticleSchema) }}
       />
       {/* Breadcrumb structured data */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(
+          __html: serializeJsonLd(
             generateBreadcrumbSchemaFromItems([
               { name: 'Home', url: '/' },
               { name: 'Articles', url: '/articles' },

@@ -1,4 +1,19 @@
-// Text cleanup utilities for article display
+// Text cleanup utilities for article display and outbound email
+
+/** Escape user-supplied text before interpolating into HTML email bodies. */
+export function escapeHtml(value: string): string {
+  return (value || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+/** Strip CR/LF so user input cannot inject extra email headers. */
+export function stripHeaderNewlines(value: string): string {
+  return (value || '').replace(/[\r\n]/g, '');
+}
 
 /**
  * Strip source name suffix from article titles (e.g. "Story - IGN" → "Story")

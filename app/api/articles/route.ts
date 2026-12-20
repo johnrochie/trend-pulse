@@ -42,24 +42,3 @@ export async function GET(request: NextRequest) {
     }, { status: 500 });
   }
 }
-
-// Optional: POST endpoint for manual article addition
-export async function POST(request: NextRequest) {
-  try {
-    const body = await request.json();
-    
-    // In production, you would save to database
-    // For now, just acknowledge receipt
-    return NextResponse.json({
-      success: true,
-      message: 'Article received (demo mode)',
-      received: body
-    });
-    
-  } catch (error) {
-    return NextResponse.json({
-      success: false,
-      error: 'Invalid request'
-    }, { status: 400 });
-  }
-}
