@@ -1,14 +1,13 @@
 # RSS/Atom ingest for Trend Pulse.
 # Manual runs are enabled so the feed can be refreshed on demand.
-# The schedule stays commented out until JR approves automatic builds.
-# Every 4 hours would be at most 6 Vercel builds per day.
+# The 4-hour schedule is enabled (every 4 hours = max 6 builds/day).
 
 name: RSS Ingest
 
 on:
   workflow_dispatch:
-  # schedule:
-  #   - cron: '0 */4 * * *'  # every 4 hours = max 6 builds/day. Enable only after JR approval.
+  schedule:
+    - cron: '0 */4 * * *'
 
 jobs:
   ingest:
