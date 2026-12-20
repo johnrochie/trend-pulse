@@ -41,10 +41,14 @@ self.addEventListener('push', (e) => {
   e.waitUntil(self.registration.showNotification(title, options));
 });
 
+function safeNotificationPath(raw) {
+  return typeof raw === 'string' && /^\/(?!\/)/.test(raw) ? raw : '/';
+}
+
 // Notification click — open the linked article
 self.addEventListener('notificationclick', (e) => {
   e.notification.close();
-  const url = e.notification.data?.url || '/';
+  const url = safeNotificationPath(e.notification.data?.url);
   e.waitUntil(
     clients.matchAll({ type: 'window', includeUncontrolled: true }).then((windowClients) => {
       for (const client of windowClients) {
