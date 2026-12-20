@@ -15,6 +15,20 @@ export function stripHeaderNewlines(value: string): string {
   return (value || '').replace(/[\r\n]/g, '');
 }
 
+const CATEGORY_LABELS: Record<string, string> = {
+  tech: 'Technology',
+  technology: 'Technology',
+  business: 'Business',
+  finance: 'Finance',
+  science: 'Science',
+  health: 'Health',
+  entertainment: 'Entertainment',
+  lifestyle: 'Lifestyle',
+  politics: 'Politics',
+  sports: 'Sports',
+  general: 'General',
+};
+
 /**
  * Strip source name suffix from article titles (e.g. "Story - IGN" → "Story")
  * NewsAPI often appends the source name to the title with " - " or " | "
@@ -40,6 +54,12 @@ export function cleanTitle(title: string, sourceName?: string): string {
   return title;
 }
 
+/** Strip raw markdown blockquote prefixes (`> `) from each line. */
+export function stripBlockquotePrefixes(text: string): string {
+  if (!text) return text;
+  return text.replace(/^\s*>\s*/gm, '');
+}
+
 /**
  * Convert Markdown to plain text for metadata, schema, RSS, and summaries.
  */
@@ -59,6 +79,14 @@ export function stripMarkdown(input: string | undefined | null): string {
     .replace(/^\s*\d+\.\s+/gm, '')
     .replace(/\s+/g, ' ')
     .trim();
+}
+
+/**
+ * Clean excerpt/summary text: drop blockquote markers and common markdown noise
+ * so cards never show raw `> ` prefixes or leftover emphasis markers.
+ */
+export function stripMarkdownNoise(text: string): string {
+  return stripMarkdown(text);
 }
 
 /**
@@ -103,4 +131,30 @@ export function generateSlug(title: string, maxLength = 60): string {
  */
 export function stripLeadingMarkdownH1(content: string): string {
   return (content || '').replace(/^\s*#\s+[^\n]+\n+/, '');
+}
+
+/** Title Case category labels used on badges and filters. */
+export function titleCaseCategory(category?: string): string {
+  if (!category) return 'General';
+  const key = category.trim().toLowerCase();
+  if (CATEGORY_LABELS[key]) return CATEGORY_LABELS[key];
+  return category
+    .trim()
+    .split(/[\s_-]+/)
+    .map((part) => part.charAt(0).toUpperCase() + part.slice(1).toLowerCase())
+    .join(' ');
+}
+
+export function formatReadTime(readTime?: string): string | null {
+  if (!readTime) return null;
+  const trimmed = readTime.trim();
+  if (!trimmed) return null;
+  return /read/i.test(trimmed) ? trimmed : `${trimmed} read`;
+}
+
+export function isFeedFresh(iso?: string, hours = 48): boolean {
+  if (!iso) return false;
+  const timestamp = new Date(iso).getTime();
+  if (Number.isNaN(timestamp)) return false;
+  return Date.now() - timestamp <= hours * 60 * 60 * 1000;
 }

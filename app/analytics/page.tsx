@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function AnalyticsPage() {
   return (
-    <div className="min-h-screen bg-gradient-to-b from-black to-gray-900">
+    <div className="min-h-screen bg-[#0B0F14]">
       <AnalyticsDashboard />
     </div>
   );

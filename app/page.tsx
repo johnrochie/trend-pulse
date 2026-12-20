@@ -23,9 +23,9 @@ export default async function Home() {
     (a: { type?: string; slug?: string }) =>
       a.type !== 'daily-digest' && !a.slug?.startsWith('daily-digest-')
   );
-  const articleCount = articles.length;
   // Top 4 most recent for the hero featured section
   const featuredArticles = articles.slice(0, 4);
+  const featuredSlugs = featuredArticles.map((article) => article.slug);
   const structuredData = generateWebsiteSchema();
   const aiFaqSchema = generateAiFaqSchema();
 
@@ -42,9 +42,9 @@ export default async function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: serializeJsonLd(aiFaqSchema) }}
       />
-      
-      <Hero articleCount={articleCount} featuredArticles={featuredArticles} />
-      <TrendingArticles />
+
+      <Hero featuredArticles={featuredArticles} />
+      <TrendingArticles excludeSlugs={featuredSlugs} />
       <DailyDigestSection />
       <FeaturesSection />
       <NewsletterSignup />

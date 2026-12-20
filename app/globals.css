@@ -24,19 +24,37 @@
   overflow: visible;
   clip: auto;
   white-space: normal;
-  background: #2563eb;
+  background: #3B82F6;
   color: white;
   border-radius: 0.5rem;
   font-weight: 600;
 }
 
 :root {
-  --font-sans: var(--font-inter);
-  --font-space: var(--font-space-grotesk);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-space: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+
+  --canvas: #0B0F14;
+  --card: #131A22;
+  --elevated: #19222C;
+  --hairline: rgba(255, 255, 255, 0.08);
+  --hairline-strong: rgba(255, 255, 255, 0.18);
+  --text-primary: #F4F6F8;
+  --text-secondary: #9CA8B7;
+  --text-muted: #6B7888;
+  --accent: #3B82F6;
+  --accent-2: #6366F1;
+}
+
+html {
+  background: var(--canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
 }
 
 body {
-  @apply bg-gray-900 text-gray-100;
+  background: var(--canvas);
+  color: var(--text-primary);
   font-family: var(--font-sans);
 }
 
@@ -46,6 +64,29 @@ body {
 
 .font-space {
   font-family: var(--font-space);
+  letter-spacing: -0.02em;
+}
+
+h1, h2, h3, h4, .font-space {
+  font-family: var(--font-space);
+  letter-spacing: -0.02em;
+}
+
+.tabular-nums,
+time,
+.meta-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.category-scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  mask-image: linear-gradient(to right, black calc(100% - 28px), transparent);
+  -webkit-mask-image: linear-gradient(to right, black calc(100% - 28px), transparent);
+}
+
+.category-scroll::-webkit-scrollbar {
+  display: none;
 }
 
 /* Custom scrollbar */
@@ -54,15 +95,16 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  @apply bg-gray-900;
+  background: var(--canvas);
 }
 
 ::-webkit-scrollbar-thumb {
-  @apply bg-gradient-to-b from-blue-600 to-purple-600 rounded-full;
+  background: #2A3542;
+  border-radius: 999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  @apply from-purple-600 to-blue-600;
+  background: #3A4756;
 }
 
 /* Smooth transitions */
@@ -72,12 +114,19 @@ body {
 
 /* Selection color */
 ::selection {
-  @apply bg-blue-500/30 text-white;
+  background: rgba(59, 130, 246, 0.3);
+  color: white;
 }
 
 /* Focus styles */
 :focus-visible {
-  @apply outline-2 outline-blue-500 outline-offset-2;
+  outline: 2px solid #3B82F6;
+  outline-offset: 2px;
+}
+
+a.inline-link,
+.prose a {
+  color: #3B82F6;
 }
 
 /* Gradient text utilities */
@@ -140,4 +189,13 @@ body {
   );
   background-size: 200px 100%;
   animation: shine 3s infinite linear;
+}
+
+.hero-scrim {
+  background: linear-gradient(
+    to top,
+    rgba(11, 15, 20, 0.94) 0%,
+    rgba(11, 15, 20, 0.65) 45%,
+    rgba(11, 15, 20, 0.10) 100%
+  );
 }

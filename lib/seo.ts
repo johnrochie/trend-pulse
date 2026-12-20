@@ -162,8 +162,6 @@ export function generateTwitterCardTags(
 ) {
   return {
     'twitter:card': 'summary_large_image',
-    'twitter:site': '@trendpulse',
-    'twitter:creator': '@trendpulse',
     'twitter:title': title,
     'twitter:description': description.substring(0, 200),
     'twitter:image': imageUrl,
@@ -257,11 +255,7 @@ export function generateOrganizationSchema() {
     '@type': 'Organization',
     'name': config.site.name,
     'url': config.site.url,
-    'logo': `${config.site.url}/logo.svg`,
-    'sameAs': [
-      'https://twitter.com/trendpulse',
-      // Add other social profiles as they're created
-    ],
+    'logo': `${config.site.url}/logo-simple.svg`,
     'description': config.site.description
   };
 }

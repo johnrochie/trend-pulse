@@ -63,7 +63,7 @@ export default function ContactPage() {
                   type="text"
                   id="name"
                   name="name"
-                  className="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-lg text-white focus:outline-none focus:border-blue-500"
+                  className="w-full px-4 py-3 bg-[#0B0F14] border border-gray-700 rounded-lg text-white focus:outline-none focus:border-blue-500"
                 />
               </div>
               <div>
@@ -74,7 +74,7 @@ export default function ContactPage() {
                   type="text"
                   id="subject"
                   name="subject"
-                  className="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-lg text-white focus:outline-none focus:border-blue-500"
+                  className="w-full px-4 py-3 bg-[#0B0F14] border border-gray-700 rounded-lg text-white focus:outline-none focus:border-blue-500"
                 />
               </div>
               <div>
@@ -86,7 +86,7 @@ export default function ContactPage() {
                   name="message"
                   rows={5}
                   required
-                  className="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-lg text-white focus:outline-none focus:border-blue-500 resize-y"
+                  className="w-full px-4 py-3 bg-[#0B0F14] border border-gray-700 rounded-lg text-white focus:outline-none focus:border-blue-500 resize-y"
                 />
               </div>
               {status === 'error' && (

@@ -11,7 +11,7 @@ export default function GlobalError({
 }) {
   return (
     <html lang="en">
-      <body className="min-h-screen flex flex-col items-center justify-center bg-gray-900 text-gray-100 p-4">
+      <body className="min-h-screen flex flex-col items-center justify-center bg-[#0B0F14] text-[#F4F6F8] p-4">
         <h1 className="text-2xl font-bold mb-4">Something went wrong</h1>
         <p className="text-gray-400 mb-6 text-center max-w-md">
           A critical error occurred. Please try again or return home.

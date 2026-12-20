@@ -16,12 +16,6 @@ We'd love to hear from you! Whether you have questions, feedback, or partnership
 **Advertising:** ads@trendpulse.ai  
 **Support:** support@trendpulse.ai  
 
-## 🌐 Social Media
-
-**Twitter:** [@trendpulse](https://twitter.com/trendpulse)  
-**LinkedIn:** [Trend Pulse](https://linkedin.com/company/trendpulse)  
-**GitHub:** [trendpulse](https://github.com/trendpulse)  
-
 ## 📬 Mailing Address
 
 *[Your Business Address]  
@@ -81,7 +75,7 @@ Contact **ads@trendpulse.ai** for rates and availability.
 
 While we're a small, automated operation, we're always interested in talented individuals passionate about news and technology.
 
-**Current Openings:** Check our LinkedIn page for updates.
+**Current Openings:** There are no public job listings at this time.
 
 **General Applications:** careers@trendpulse.ai
 

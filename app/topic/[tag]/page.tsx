@@ -54,7 +54,7 @@ export default async function TagPage({ params }: Props) {
   const articles: Article[] = await getTopicArticles(tagSlug);
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-black to-gray-900 py-12">
+    <div className="min-h-screen bg-[#0B0F14] py-12">
       <div className="max-w-7xl mx-auto px-4">
         <Breadcrumbs
           items={[

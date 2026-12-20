@@ -15,7 +15,7 @@ export default function Error({
   }, [error]);
 
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center px-4 bg-gray-900 text-gray-100">
+    <div className="min-h-screen flex flex-col items-center justify-center px-4 bg-[#0B0F14] text-[#F4F6F8]">
       <h1 className="text-2xl font-bold text-white mb-2">Something went wrong</h1>
       <p className="text-gray-400 mb-8 text-center max-w-md">
         We hit an error loading this page. You can try again or head back home.

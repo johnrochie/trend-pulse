@@ -105,21 +105,21 @@ export default function NewsletterSignup() {
                         id="email"
                         name="email"
                         placeholder="your@example.com"
-                        className="w-full pl-12 pr-4 py-4 bg-gray-900 border border-gray-700 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                        className="w-full pl-12 pr-4 py-4 bg-[#0B0F14] border border-gray-700 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
                         required
                       />
                     </div>
                   </div>
 
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                    <div className="flex items-center gap-3 p-4 bg-gray-900/50 rounded-xl border border-gray-700">
+                    <div className="flex items-center gap-3 p-4 bg-[#0B0F14]/50 rounded-xl border border-gray-700">
                       <TrendingUp className="w-5 h-5 text-blue-400" />
                       <div>
                         <p className="text-sm font-medium text-white">Trend Analysis</p>
                         <p className="text-xs text-gray-400">Daily market insights</p>
                       </div>
                     </div>
-                    <div className="flex items-center gap-3 p-4 bg-gray-900/50 rounded-xl border border-gray-700">
+                    <div className="flex items-center gap-3 p-4 bg-[#0B0F14]/50 rounded-xl border border-gray-700">
                       <Zap className="w-5 h-5 text-purple-400" />
                       <div>
                         <p className="text-sm font-medium text-white">Breaking News</p>

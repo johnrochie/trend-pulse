@@ -15,16 +15,23 @@ import { capTitle } from "@/lib/text";
 const inter = Inter({
   variable: "--font-inter",
   subsets: ["latin"],
+  display: "swap",
+  weight: ["400", "500", "600"],
 });
 
 const spaceGrotesk = Space_Grotesk({
   variable: "--font-space-grotesk",
   subsets: ["latin"],
+  display: "swap",
+  weight: ["600", "700"],
 });
+
+const siteDescription =
+  "Trend Pulse — Real-time news, daily digests, and trend analysis across technology, business, science, health, and entertainment.";
 
 export const metadata: Metadata = {
   title: capTitle(`${config.site.name} | Real-Time News & Trend Analysis`),
-  description: config.site.description,
+  description: siteDescription,
   keywords: ["news", "trends", "trend analysis", "real-time news", "tech trends", "business news", "market trends"],
   authors: [{ name: config.site.name }],
   metadataBase: new URL("https://www.trendpulse.life"),
@@ -32,24 +39,21 @@ export const metadata: Metadata = {
     type: "website",
     url: config.site.url,
     title: `${config.site.name} | Real-Time News & Trend Analysis`,
-    description: config.site.description,
-    images: ["https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1200&h=630&fit=crop&crop=entropy&q=80&auto=format"],
+    description: siteDescription,
+    images: [
+      {
+        url: "/brand/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Trend Pulse — Real-Time News & Trend Analysis",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: config.site.name,
-    description: config.site.description,
-    images: ["https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1200&h=630&fit=crop&crop=entropy&q=80&auto=format"],
-    creator: "@trendpulse",
-  },
-  icons: {
-    icon: [
-      { url: "/brand/favicon.ico", type: "image/x-icon" },
-      { url: "/logo-simple.svg", type: "image/svg+xml" },
-    ],
-    apple: [
-      { url: "/brand/favicon.ico" },
-    ],
+    description: siteDescription,
+    images: ["/brand/og-image.png"],
   },
   manifest: "/site.webmanifest",
 };
@@ -60,12 +64,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="scroll-smooth">
+    <html lang="en" className={`${inter.variable} ${spaceGrotesk.variable} scroll-smooth`}>
       <head>
-        {/* Favicons and icons */}
-        <link rel="icon" href="/brand/favicon.ico" />
-        <link rel="icon" type="image/svg+xml" href="/logo-simple.svg" />
-        
         {/* PWA and mobile meta tags */}
         <meta name="application-name" content="Trend Pulse" />
         <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -73,27 +73,15 @@ export default function RootLayout({
         <meta name="apple-mobile-web-app-title" content="Trend Pulse" />
         <meta name="format-detection" content="telephone=no" />
         <meta name="mobile-web-app-capable" content="yes" />
-        <meta name="msapplication-TileColor" content="#3B82F6" />
+        <meta name="msapplication-TileColor" content="#0B0F14" />
         <meta name="msapplication-config" content="/browserconfig.xml" />
-        <meta name="theme-color" content="#3B82F6" />
-        
+        <meta name="theme-color" content="#0B0F14" />
+
         {/* AdSense Verification - Add your Publisher ID after ca-pub- */}
         <meta name="google-adsense-account" content="ca-pub-9658578792001646" />
 
-        {/* Social media meta tags */}
-        <meta property="og:image" content="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1200&h=630&fit=crop&crop=entropy&q=80&auto=format" />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
-        <meta property="og:image:alt" content="Trend Pulse - Real-Time News & Analysis" />
-        <meta property="og:type" content="website" />
-
-        <meta name="twitter:image" content="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1200&h=630&fit=crop&crop=entropy&q=80&auto=format" />
-        <meta name="twitter:image:alt" content="Trend Pulse - Real-Time News & Analysis" />
-        <meta name="twitter:site" content="@trendpulse" />
-        
         <link rel="manifest" href="/site.webmanifest" />
         <link rel="alternate" type="application/rss+xml" title={`${config.site.name} RSS`} href={`${config.site.url}/feed.xml`} />
-        <link rel="preconnect" href="https://images.unsplash.com" />
         {/* Structured Data for SEO */}
         <script
           type="application/ld+json"
@@ -101,15 +89,9 @@ export default function RootLayout({
             __html: serializeJsonLd(generateOrganizationSchema()),
           }}
         />
-        
-        </head>
-      <body
-        className={`${inter.variable} ${spaceGrotesk.variable} font-sans antialiased bg-gray-900 text-gray-100`}
-      >
-        <a
-          href="#main-content"
-          className="skip-link"
-        >
+      </head>
+      <body className="font-sans antialiased bg-[#0B0F14] text-[#F4F6F8]">
+        <a href="#main-content" className="skip-link">
           Skip to main content
         </a>
         <Navbar />

@@ -53,7 +53,7 @@ export default function DailyDigestSection() {
 
   if (loading) {
     return (
-      <section className="py-16 bg-gradient-to-b from-gray-900 to-black">
+      <section className="py-16 bg-[#0B0F14]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="animate-pulse">
             <div className="h-8 bg-gray-800 rounded w-48 mb-6"></div>
@@ -75,7 +75,7 @@ export default function DailyDigestSection() {
   const dateSlug = digest.slug.replace('daily-digest-', '');
 
   return (
-    <section className="py-16 bg-gradient-to-b from-gray-900 to-black">
+    <section className="py-16 bg-[#0B0F14]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="flex items-center justify-between mb-8">
@@ -88,7 +88,7 @@ export default function DailyDigestSection() {
                 Today&apos;s Daily Digest
               </h2>
               <p className="text-gray-400 mt-2">
-                AI-powered summary of the top stories
+                Automated summary of the top stories
               </p>
             </div>
           </div>
@@ -119,7 +119,7 @@ export default function DailyDigestSection() {
               <div className="absolute top-4 left-4">
                 <span className="px-4 py-2 rounded-full bg-gradient-to-r from-purple-600 to-pink-600 text-white text-sm font-semibold flex items-center space-x-2">
                   <Zap className="w-4 h-4" />
-                  <span>AI Summary</span>
+                  <span>Automated summary</span>
                 </span>
               </div>
             </div>
@@ -201,9 +201,9 @@ export default function DailyDigestSection() {
             <div className="w-12 h-12 rounded-lg bg-blue-500/20 flex items-center justify-center mb-4">
               <Zap className="w-6 h-6 text-blue-400" />
             </div>
-            <h4 className="text-lg font-semibold mb-2">AI-Powered Analysis</h4>
+            <h4 className="text-lg font-semibold mb-2">Automated summaries</h4>
             <p className="text-gray-400">
-              Get insights and context beyond basic summaries
+              Structured recaps of publicly reported stories, with links to the original coverage
             </p>
           </div>
           

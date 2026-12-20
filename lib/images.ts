@@ -150,22 +150,27 @@ const UNSPLASH: Record<string, string[]> = {
   ],
 };
 
+/** Prefer a real article image (og:image, then imageUrl) when it is an HTTP URL. */
+export function getPreferredArticleImage(article: any): string | null {
+  const candidates = [article?.ogImage, article?.imageUrl];
+  for (const candidate of candidates) {
+    if (typeof candidate === 'string') {
+      const url = candidate.trim();
+      if (url.startsWith('http://') || url.startsWith('https://')) {
+        return url;
+      }
+    }
+  }
+  return null;
+}
+
 /**
- * Returns the article's source imageUrl if valid, otherwise the Unsplash fallback.
+ * Returns the article's source imageUrl if valid, otherwise the branded fallback.
  * NOTE: source images may be blocked by hotlink protection — use ArticleImage
  * component instead of <Image> directly so onError can switch to the fallback.
  */
 export function getArticleImage(article: any): string {
-  // Use the article's own image if it looks like a real HTTP URL
-  if (article.imageUrl && typeof article.imageUrl === 'string') {
-    const url = article.imageUrl.trim();
-    if (url.startsWith('http://') || url.startsWith('https://')) {
-      return url;
-    }
-  }
-
-  // Fallback: pick from the curated Unsplash pool
-  return getUnsplashFallback(article);
+  return getPreferredArticleImage(article) || '/brand/og-image.png';
 }
 
 /**
@@ -173,7 +178,7 @@ export function getArticleImage(article: any): string {
  * Used as the onError replacement in the ArticleImage component.
  */
 export function getArticleFallbackImage(article: any): string {
-  return getUnsplashFallback(article);
+  return getPreferredArticleImage(article) || '/brand/og-image.png';
 }
 
 /**

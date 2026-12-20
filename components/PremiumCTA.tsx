@@ -131,7 +131,7 @@ export default function PremiumCTA() {
                 { value: '€5M+', label: 'Revenue' },
                 { value: '1,200%', label: 'Avg ROI' },
               ].map((stat) => (
-                <div key={stat.label} className="text-center p-4 bg-gray-900 border border-gray-800 rounded-xl">
+                <div key={stat.label} className="text-center p-4 bg-[#0B0F14] border border-gray-800 rounded-xl">
                   <div className="text-2xl font-bold text-white">{stat.value}</div>
                   <div className="text-sm text-gray-400">{stat.label}</div>
                 </div>
@@ -151,7 +151,7 @@ export default function PremiumCTA() {
             {testimonials.map((testimonial, index) => (
               <div
                 key={index}
-                className="bg-gray-900 border border-gray-800 rounded-2xl p-6 hover:border-blue-500/30 transition-all"
+                className="bg-[#0B0F14] border border-gray-800 rounded-2xl p-6 hover:border-blue-500/30 transition-all"
               >
                 <div className="flex items-start gap-4 mb-4">
                   <div className="flex-shrink-0 w-12 h-12 rounded-xl bg-gradient-to-br from-blue-600 to-purple-600 flex items-center justify-center">
@@ -172,7 +172,7 @@ export default function PremiumCTA() {
             ))}
 
             {/* Comparison */}
-            <div className="bg-gray-900 border border-gray-800 rounded-2xl p-6">
+            <div className="bg-[#0B0F14] border border-gray-800 rounded-2xl p-6">
               <h4 className="font-bold text-white mb-4">Free vs Premium</h4>
               <div className="space-y-3">
                 {[

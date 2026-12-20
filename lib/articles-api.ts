@@ -6,7 +6,7 @@
  * 2. Mock data (fallback) - if GitHub is unreachable
  */
 
-import { stripMarkdown } from './text';
+import { stripBlockquotePrefixes, stripMarkdown } from './text';
 
 export interface Article {
   id: number;
@@ -63,12 +63,30 @@ export async function fetchArticles(options: {
   try {
     const githubData = await fetchFromGitHub();
     if (githubData.success && githubData.data.length > 0) {
-      return filterArticles(githubData, { limit, category, id, slug, type });
+      return filterArticles(sanitizeResponse(githubData), { limit, category, id, slug, type });
     }
     return getMockArticles({ limit, category, id, slug, type });
   } catch {
     return getMockArticles({ limit, category, id, slug, type });
   }
+}
+
+function sanitizeArticle(article: Article): Article {
+  return {
+    ...article,
+    excerpt: stripMarkdown(article.excerpt || ''),
+    metaDescription: article.metaDescription
+      ? stripMarkdown(article.metaDescription)
+      : article.metaDescription,
+    content: stripBlockquotePrefixes(article.content || ''),
+  };
+}
+
+function sanitizeResponse(response: ApiResponse): ApiResponse {
+  return {
+    ...response,
+    data: response.data.map(sanitizeArticle),
+  };
 }
 
 /**

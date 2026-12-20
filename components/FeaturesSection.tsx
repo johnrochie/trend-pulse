@@ -25,7 +25,7 @@ const features = [
   {
     icon: Shield,
     title: 'Quality Assurance',
-    description: 'Every article undergoes automated quality checks to ensure accuracy and readability.',
+    description: 'Summaries are generated automatically from source reporting and link back to the original outlet.',
     color: 'from-orange-500 to-red-500',
   },
   {
@@ -50,13 +50,13 @@ const howItWorks = [
   },
   {
     step: '2',
-    title: 'Content Creation',
-    description: 'Comprehensive, well-researched articles are prepared based on trending topics.',
+    title: 'Automated summaries',
+    description: 'Automated systems turn source reporting into structured summaries of what happened and why it matters.',
   },
   {
     step: '3',
-    title: 'Quality Review',
-    description: 'Every article undergoes checks for accuracy and readability before publishing.',
+    title: 'Source attribution',
+    description: 'Each summary credits the original outlet so readers can verify the reporting themselves.',
   },
   {
     step: '4',
@@ -67,7 +67,7 @@ const howItWorks = [
 
 export default function FeaturesSection() {
   return (
-    <section className="py-16 bg-gray-900">
+    <section className="py-16 bg-[#0B0F14]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section header */}
         <div className="text-center mb-12">

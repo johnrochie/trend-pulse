@@ -58,18 +58,18 @@ export const revalidate = 300;
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: capTitle('Daily Digest Archive - AI-Powered News Summaries | Trend Pulse'),
-    description: 'Browse all daily AI-powered news digests. Get summaries of top stories across technology, business, finance, entertainment, and more.',
+    title: capTitle('Daily Digest Archive - Automated News Summaries | Trend Pulse'),
+    description: 'Browse automated daily news digests. Get summaries of top stories across technology, business, finance, entertainment, and more.',
     keywords: 'daily digest, news summary, AI analysis, trending news, market updates, technology news, business news',
     openGraph: {
-      title: 'Daily Digest Archive - AI-Powered News Summaries',
-      description: 'Browse all daily AI-powered news digests on Trend Pulse',
+      title: 'Daily Digest Archive - Automated News Summaries',
+      description: 'Browse automated daily news digests on Trend Pulse',
       type: 'website',
     },
     twitter: {
       card: 'summary_large_image',
-      title: 'Daily Digest Archive - AI-Powered News Summaries',
-      description: 'Browse all daily AI-powered news digests on Trend Pulse',
+      title: 'Daily Digest Archive - Automated News Summaries',
+      description: 'Browse automated daily news digests on Trend Pulse',
     },
     alternates: { canonical: '/daily-digest' },
   };
@@ -95,7 +95,7 @@ export default async function DailyDigestArchivePage() {
   const allTags = Array.from(new Set(digests.flatMap(d => d.tags || []))).slice(0, 10);
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-black to-gray-900 text-white">
+    <div className="min-h-screen bg-[#0B0F14] text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8">
         <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Daily Digest' }]} />
       </div>
@@ -108,11 +108,11 @@ export default async function DailyDigestArchivePage() {
             </div>
             
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
-              AI-Powered News Summaries
+              Automated News Summaries
             </h1>
             
             <p className="text-xl text-gray-300 max-w-3xl mx-auto mb-8">
-              Browse all daily digests curated by our AI. Get the top stories summarized with context, analysis, and insights.
+              Browse daily digests generated automatically from publicly reported stories. Each digest summarizes the day&apos;s top items and links back to the original coverage.
             </p>
             
             <div className="flex flex-wrap justify-center gap-4 mb-8">
@@ -122,7 +122,7 @@ export default async function DailyDigestArchivePage() {
               </div>
               <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-gray-800/50 border border-gray-700">
                 <Zap className="w-5 h-5 text-yellow-400" />
-                <span className="text-gray-300">AI Analysis</span>
+                <span className="text-gray-300">Automated summaries</span>
               </div>
               <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-gray-800/50 border border-gray-700">
                 <BookOpen className="w-5 h-5 text-green-400" />
@@ -146,7 +146,7 @@ export default async function DailyDigestArchivePage() {
               <input
                 type="text"
                 placeholder="Search by keyword..."
-                className="w-full px-4 py-3 rounded-lg bg-gray-900/50 border border-gray-700 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500"
+                className="w-full px-4 py-3 rounded-lg bg-[#0B0F14]/50 border border-gray-700 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500"
               />
             </div>
 
@@ -160,7 +160,7 @@ export default async function DailyDigestArchivePage() {
                 {allTags.map((tag, index) => (
                   <button
                     key={index}
-                    className="px-3 py-1.5 rounded-full bg-gray-900/50 text-gray-300 text-sm hover:bg-gray-800 hover:text-white transition-colors border border-gray-700"
+                    className="px-3 py-1.5 rounded-full bg-[#0B0F14]/50 text-gray-300 text-sm hover:bg-gray-800 hover:text-white transition-colors border border-gray-700"
                   >
                     #{tag}
                   </button>
@@ -217,7 +217,7 @@ export default async function DailyDigestArchivePage() {
               <div>
                 <h2 className="text-2xl font-bold">All Daily Digests</h2>
                 <p className="text-gray-400">
-                  Browse {digests.length} AI-powered news summaries
+                  Browse {digests.length} automated news summaries
                 </p>
               </div>
               <div className="flex items-center gap-6">
@@ -330,13 +330,13 @@ export default async function DailyDigestArchivePage() {
                               {digest.tags.slice(0, 3).map((tag, index) => (
                                 <span
                                   key={index}
-                                  className="px-2 py-1 rounded-full bg-gray-900/50 text-gray-400 text-xs border border-gray-700"
+                                  className="px-2 py-1 rounded-full bg-[#0B0F14]/50 text-gray-400 text-xs border border-gray-700"
                                 >
                                   #{tag}
                                 </span>
                               ))}
                               {digest.tags.length > 3 && (
-                                <span className="px-2 py-1 rounded-full bg-gray-900/50 text-gray-500 text-xs border border-gray-700">
+                                <span className="px-2 py-1 rounded-full bg-[#0B0F14]/50 text-gray-500 text-xs border border-gray-700">
                                   +{digest.tags.length - 3} more
                                 </span>
                               )}

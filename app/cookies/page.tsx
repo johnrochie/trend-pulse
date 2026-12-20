@@ -102,7 +102,7 @@ export default function CookiePolicyPage() {
           </div>
         </div>
 
-        <div className="mt-6 p-4 bg-gray-900/50 rounded-lg">
+        <div className="mt-6 p-4 bg-[#0B0F14]/50 rounded-lg">
           <h4 className="text-lg font-semibold text-white mb-2 flex items-center gap-2">
             <Ban className="w-5 h-5 text-red-400" />
             How to Disable Cookies

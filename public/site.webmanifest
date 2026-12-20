@@ -1,14 +1,14 @@
 {
   "name": "Trend Pulse",
   "short_name": "TrendPulse",
-  "description": "Real-time news and analysis",
+  "description": "Trend Pulse — Real-time news, daily digests, and trend analysis across technology, business, science, health, and entertainment.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0f172a",
-  "theme_color": "#3B82F6",
+  "background_color": "#0B0F14",
+  "theme_color": "#0B0F14",
   "icons": [
     {
-      "src": "/brand/favicon.ico",
+      "src": "/favicon.ico",
       "sizes": "any",
       "type": "image/x-icon"
     },
@@ -16,7 +16,12 @@
       "src": "/logo-simple.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "maskable any"
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
     }
   ]
 }

@@ -68,7 +68,7 @@ export default function PushPrompt() {
   if (!visible) return null;
 
   return (
-    <div className="fixed bottom-20 right-6 z-50 w-80 bg-gray-900 border border-gray-700 rounded-2xl shadow-2xl p-4 animate-in slide-in-from-bottom-4 duration-300">
+    <div className="fixed bottom-20 right-6 z-50 w-80 bg-[#0B0F14] border border-gray-700 rounded-2xl shadow-2xl p-4 animate-in slide-in-from-bottom-4 duration-300">
       <button
         onClick={dismiss}
         className="absolute top-3 right-3 text-gray-500 hover:text-white transition-colors"
