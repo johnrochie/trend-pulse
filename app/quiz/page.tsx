@@ -9,6 +9,8 @@ export const metadata: Metadata = {
   alternates: { canonical: '/quiz' },
 };
 
+export const dynamic = 'force-static';
+
 export default function QuizPage() {
   return (
     <div className="min-h-screen bg-[#0B0F14] py-12">

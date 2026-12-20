@@ -1,20 +1,15 @@
 import { NextResponse } from 'next/server';
-import { fetchArticles } from '@/lib/articles-api';
+import { getRssFeed } from '@/lib/rss-feed';
 import { config } from '@/lib/config';
 import { stripMarkdown } from '@/lib/text';
 
+export const dynamic = 'force-static';
+
 export async function GET() {
   const baseUrl = config.site.url;
-  const res = await fetchArticles({ limit: 50 });
-  const articles = res.success && res.data?.length ? res.data : [];
-
-  const getItemLink = (a: { type?: string; slug?: string }) => {
-    if ((a as { type?: string }).type === 'daily-digest' && a.slug) {
-      const date = a.slug.replace('daily-digest-', '');
-      return `${baseUrl}/daily-digest/${date}`;
-    }
-    return `${baseUrl}/article/${a.slug}`;
-  };
+  const feed = getRssFeed();
+  const articles = feed.items || [];
+  const lastBuild = feed.updatedAt ? new Date(feed.updatedAt).toUTCString() : new Date().toUTCString();
 
   const rss = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
@@ -23,17 +18,19 @@ export async function GET() {
     <link>${baseUrl}</link>
     <description>${escapeXml(config.site.description)}</description>
     <language>en</language>
-    <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
+    <lastBuildDate>${lastBuild}</lastBuildDate>
     <atom:link href="${baseUrl}/feed.xml" rel="self" type="application/rss+xml" />
     ${articles
       .map(
         (a) => `
     <item>
       <title>${escapeXml(stripMarkdown(a.title))}</title>
-      <link>${getItemLink(a)}</link>
+      <link>${escapeXml(a.url)}</link>
       <description>${escapeXml(stripMarkdown(a.excerpt || ''))}</description>
       <pubDate>${new Date(a.publishedAt).toUTCString()}</pubDate>
-      <guid isPermaLink="true">${getItemLink(a)}</guid>
+      <guid isPermaLink="true">${escapeXml(a.url)}</guid>
+      <source url="${escapeXml(a.url)}">${escapeXml(a.source)}</source>
+      <category>${escapeXml(a.category)}</category>
     </item>`
       )
       .join('')}

@@ -12,6 +12,8 @@ export const metadata: Metadata = {
   alternates: { canonical: '/cookies' },
 };
 
+export const dynamic = 'force-static';
+
 // Read the markdown file directly at build time
 function getPageContent() {
   try {

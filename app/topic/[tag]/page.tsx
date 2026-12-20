@@ -6,9 +6,22 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import ArticleImage from '@/components/ArticleImage';
 import { capTitle, cleanTitle, stripMarkdown } from '@/lib/text';
 import { Hash, TrendingUp, Clock } from 'lucide-react';
-import { format, parseISO } from 'date-fns';
+import { formatUtcDate } from '@/lib/datetime';
 
-export const revalidate = 300;
+export const dynamic = 'force-static';
+
+export async function generateStaticParams() {
+  const response = await fetchArticles({ limit: 500 });
+  const slugs = new Set<string>();
+  for (const article of response.data || []) {
+    if (!Array.isArray(article.tags)) continue;
+    for (const tag of article.tags) {
+      const slug = tagToSlug(tag);
+      if (slug) slugs.add(slug);
+    }
+  }
+  return Array.from(slugs).map((tag) => ({ tag }));
+}
 
 interface Props {
   params: Promise<{ tag: string }>;
@@ -156,9 +169,7 @@ export default async function TagPage({ params }: Props) {
                       <div className="flex items-center gap-1">
                         <Clock className="w-3 h-3" />
                         <span>
-                          {article.publishedAt
-                            ? format(parseISO(article.publishedAt), 'MMM d, yyyy')
-                            : ''}
+                          {formatUtcDate(article.publishedAt)}
                         </span>
                       </div>
                     </div>

@@ -5,14 +5,14 @@ import { Calendar, Eye, TrendingUp, Newspaper, ArrowRight, Search, Filter, Calen
 import Breadcrumbs from '@/components/Breadcrumbs';
 import DigestNewsletterCTA from '@/components/DigestNewsletterCTA';
 import { format, parseISO, subDays } from 'date-fns';
-import { getArticles } from '@/lib/api';
+import { fetchArticles } from '@/lib/articles-api';
 import { getImageAltText } from '@/lib/images';
 import ArticleImage from '@/components/ArticleImage';
 import { config } from '@/lib/config';
 import { capTitle, stripMarkdown } from '@/lib/text';
 
 interface DailyDigest {
-  id: string;
+  id: string | number;
   title: string;
   excerpt: string;
   content: string;
@@ -29,13 +29,13 @@ interface DailyDigest {
   imageUrl: string;
   sourceName: string;
   slug: string;
-  type: 'daily-digest';
+  type?: string;
 }
 
 async function getDailyDigests(): Promise<DailyDigest[]> {
   try {
     // Fetch all daily digests
-    const data = await getArticles({ type: 'daily-digest', limit: 30 });
+    const data = await fetchArticles({ type: 'daily-digest', limit: 30 });
     
     if (data.success && data.data && data.data.length > 0) {
       // Filter to only daily-digest type and sort by date (newest first)
@@ -54,7 +54,7 @@ async function getDailyDigests(): Promise<DailyDigest[]> {
   }
 }
 
-export const revalidate = 300;
+export const dynamic = 'force-static';
 
 export async function generateMetadata(): Promise<Metadata> {
   return {

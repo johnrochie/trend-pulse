@@ -9,6 +9,7 @@ import AdSenseGate from "@/components/AdSenseGate";
 import SwRegister from "@/components/SwRegister";
 import PushPrompt from "@/components/PushPrompt";
 import { config } from "@/lib/config";
+import { getRssFeed } from "@/lib/rss-feed";
 import { generateOrganizationSchema, serializeJsonLd } from "@/lib/seo";
 import { capTitle } from "@/lib/text";
 
@@ -27,7 +28,7 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 const siteDescription =
-  "Trend Pulse — Real-time news, daily digests, and trend analysis across technology, business, science, health, and entertainment.";
+  "Trend Pulse — Curated news from publisher RSS and Atom feeds across technology, business, finance, science, health, entertainment, and lifestyle.";
 
 export const metadata: Metadata = {
   title: capTitle(`${config.site.name} | Real-Time News & Trend Analysis`),
@@ -94,7 +95,7 @@ export default function RootLayout({
         <a href="#main-content" className="skip-link">
           Skip to main content
         </a>
-        <Navbar />
+        <Navbar updatedAt={getRssFeed().updatedAt} />
         <main id="main-content" className="min-h-screen" tabIndex={-1}>
           {children}
         </main>

@@ -1,7 +1,7 @@
 import React from 'react';
 import { Metadata } from 'next';
 import PageTemplate from '@/components/PageTemplate';
-import { getPage } from '@/lib/api';
+import { readCmsPage } from '@/lib/pages';
 
 export const metadata: Metadata = {
   title: 'Terms of Service',
@@ -9,13 +9,10 @@ export const metadata: Metadata = {
   alternates: { canonical: '/terms' },
 };
 
-async function getPageContent() {
-  try {
-    const result = await getPage('terms');
-    return result.data;
-  } catch (error) {
-    // Fallback content
-    return {
+export const dynamic = 'force-static';
+
+function getPageContent() {
+  return readCmsPage('terms', {
       title: 'Terms of Service',
       content: `# Terms of Service
 
@@ -130,12 +127,11 @@ We strive to make our Site accessible to all users. If you encounter accessibili
 ---
 
 *These Terms of Service are designed to create a clear understanding between you and Trend Pulse regarding your use of our services.*`
-    };
-  }
+  });
 }
 
-export default async function TermsPage() {
-  const page = await getPageContent();
+export default function TermsPage() {
+  const page = getPageContent();
 
   return (
     <PageTemplate 

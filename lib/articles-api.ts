@@ -1,11 +1,13 @@
 /**
- * Articles API Service for Trend Pulse
+ * Archived article service for Trend Pulse.
  *
- * Fetches articles from:
- * 1. GitHub (primary) - automation-output.json from repo; no local agent dependency
- * 2. Mock data (fallback) - if GitHub is unreachable
+ * Live homepage stories come from data/rss-feed.json.
+ * This module reads the local automation-output.json archive so
+ * existing /article/[slug] URLs keep working without GitHub fetches.
  */
 
+import { readFileSync } from 'fs';
+import path from 'path';
 import { stripBlockquotePrefixes, stripMarkdown } from './text';
 
 export interface Article {
@@ -61,9 +63,9 @@ export async function fetchArticles(options: {
   const { limit = 100, category, id, slug, type } = options;
   
   try {
-    const githubData = await fetchFromGitHub();
-    if (githubData.success && githubData.data.length > 0) {
-      return filterArticles(sanitizeResponse(githubData), { limit, category, id, slug, type });
+    const localData = readLocalArchive();
+    if (localData.success && localData.data.length > 0) {
+      return filterArticles(sanitizeResponse(localData), { limit, category, id, slug, type });
     }
     return getMockArticles({ limit, category, id, slug, type });
   } catch {
@@ -90,36 +92,23 @@ function sanitizeResponse(response: ApiResponse): ApiResponse {
 }
 
 /**
- * Fetch articles from GitHub (for Vercel deployment)
+ * Read archived articles from the local JSON file bundled with the deployment.
  */
-async function fetchFromGitHub(): Promise<ApiResponse> {
+function readLocalArchive(): ApiResponse {
   try {
-    // GitHub raw URL for automation-output.json
-    const githubUrl = 'https://raw.githubusercontent.com/johnrochie/trend-pulse/main/automation-output.json';
-    
-    const response = await fetch(githubUrl, {
-      headers: {
-        'Accept': 'application/json',
-      },
-      cache: 'no-store' // Always fetch fresh — page-level ISR handles caching
-    });
-    
-    if (!response.ok) {
-      throw new Error(`GitHub fetch failed: ${response.status}`);
-    }
-    
-    const articles = await response.json();
-    
+    const filePath = path.join(process.cwd(), 'automation-output.json');
+    const articles = JSON.parse(readFileSync(filePath, 'utf8'));
+    const data = Array.isArray(articles) ? articles : articles.articles || [];
+
     return {
       success: true,
-      data: Array.isArray(articles) ? articles : articles.articles || [],
+      data,
       meta: {
-        count: Array.isArray(articles) ? articles.length : articles.articles?.length || 0,
+        count: data.length,
         lastUpdated: new Date().toISOString(),
-        source: 'GitHub'
-      }
+        source: 'local-archive',
+      },
     };
-    
   } catch (err) {
     return {
       success: false,
@@ -127,9 +116,9 @@ async function fetchFromGitHub(): Promise<ApiResponse> {
       meta: {
         count: 0,
         lastUpdated: new Date().toISOString(),
-        source: 'GitHub (failed)'
+        source: 'local-archive (failed)',
       },
-      error: err instanceof Error ? err.message : 'Unknown error'
+      error: err instanceof Error ? err.message : 'Unknown error',
     };
   }
 }

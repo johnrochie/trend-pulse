@@ -4,7 +4,7 @@ export const config = {
   // Site configuration
   site: {
     name: process.env.NEXT_PUBLIC_SITE_NAME || 'Trend Pulse',
-    description: process.env.NEXT_PUBLIC_SITE_DESCRIPTION || 'Trend Pulse — Real-time news, daily digests, and trend analysis across technology, business, science, health, and entertainment.',
+    description: process.env.NEXT_PUBLIC_SITE_DESCRIPTION || 'Trend Pulse — Curated news from publisher RSS and Atom feeds across technology, business, finance, science, health, entertainment, and lifestyle.',
     url: process.env.NEXT_PUBLIC_SITE_URL || 'https://www.trendpulse.life',
   },
   

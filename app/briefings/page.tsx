@@ -8,6 +8,8 @@ export const metadata: Metadata = {
   alternates: { canonical: '/daily-digest' },
 };
 
+export const dynamic = 'force-static';
+
 export default function BriefingsPage() {
   // Redirect to the daily-digest archive page
   redirect('/daily-digest');

@@ -2,67 +2,45 @@
 
 import { useState, useEffect, useCallback } from 'react';
 import Link from 'next/link';
-import { Search, Loader2, FileText } from 'lucide-react';
+import { Search, FileText } from 'lucide-react';
 import ArticleImage from '@/components/ArticleImage';
+import { formatUtcDate } from '@/lib/datetime';
+import type { StoryCard } from '@/lib/rss-feed';
 import { cleanTitle, stripMarkdown } from '@/lib/text';
 
-interface Article {
-  id: number;
-  title: string;
-  excerpt: string;
-  category: string;
-  slug: string;
-  publishedAt: string;
-  imageUrl: string;
-  sourceName?: string;
-}
-
-export default function SearchClient() {
+export default function SearchClient({ items = [] }: { items?: StoryCard[] }) {
   const [query, setQuery] = useState('');
-  const [results, setResults] = useState<Article[]>([]);
-  const [loading, setLoading] = useState(false);
+  const [results, setResults] = useState<StoryCard[]>([]);
   const [searched, setSearched] = useState(false);
 
-  const search = useCallback(async (q: string) => {
-    if (!q.trim()) {
-      setResults([]);
-      setSearched(false);
-      return;
-    }
-    setLoading(true);
-    setSearched(true);
-    try {
-      const res = await fetch(`/api/articles?limit=100`);
-      const data = await res.json();
-      if (!data.success || !data.data?.length) {
+  const search = useCallback(
+    (q: string) => {
+      if (!q.trim()) {
         setResults([]);
+        setSearched(false);
         return;
       }
+      setSearched(true);
       const ql = q.toLowerCase().trim();
-      // Match at word boundaries (start of a word) rather than any substring,
-      // so a short query like "AI" doesn't match inside unrelated words like "trailer".
       const escaped = ql.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
       const pattern = new RegExp(`\\b${escaped}`, 'i');
-      const titleMatches: (Article & { tags?: string[] })[] = [];
-      const otherMatches: (Article & { tags?: string[] })[] = [];
-      for (const a of data.data as (Article & { tags?: string[] })[]) {
-        if (pattern.test(a.title || '')) {
-          titleMatches.push(a);
+      const titleMatches: StoryCard[] = [];
+      const otherMatches: StoryCard[] = [];
+      for (const item of items) {
+        if (pattern.test(item.title || '')) {
+          titleMatches.push(item);
         } else if (
-          pattern.test(a.excerpt || '') ||
-          pattern.test(a.category || '') ||
-          (Array.isArray(a.tags) && a.tags.some((t: string) => pattern.test(t)))
+          pattern.test(item.excerpt || '') ||
+          pattern.test(item.category || '') ||
+          pattern.test(item.sourceName || '')
         ) {
-          otherMatches.push(a);
+          otherMatches.push(item);
         }
       }
       setResults([...titleMatches, ...otherMatches].slice(0, 24));
-    } catch {
-      setResults([]);
-    } finally {
-      setLoading(false);
-    }
-  }, []);
+    },
+    [items]
+  );
 
   useEffect(() => {
     const params = new URLSearchParams(typeof window !== 'undefined' ? window.location.search : '');
@@ -84,7 +62,7 @@ export default function SearchClient() {
   return (
     <div className="min-h-screen bg-[#0B0F14] py-12">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h1 className="text-3xl font-bold text-white mb-8">Search Articles</h1>
+        <h1 className="text-3xl font-bold text-white mb-8">Search Stories</h1>
 
         <form onSubmit={handleSubmit} className="relative mb-12">
           <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-gray-500" />
@@ -92,7 +70,7 @@ export default function SearchClient() {
             type="search"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search by title, topic, or keyword..."
+            placeholder="Search by title, topic, source, or keyword..."
             className="w-full pl-12 pr-4 py-4 bg-gray-800 border border-gray-700 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-blue-500"
             autoFocus
           />
@@ -104,13 +82,7 @@ export default function SearchClient() {
           </button>
         </form>
 
-        {loading && (
-          <div className="flex items-center justify-center py-12">
-            <Loader2 className="w-8 h-8 text-blue-400 animate-spin" />
-          </div>
-        )}
-
-        {!loading && searched && (
+        {searched && (
           <>
             <p className="text-gray-400 mb-6">
               {results.length} result{results.length !== 1 ? 's' : ''} found
@@ -118,18 +90,20 @@ export default function SearchClient() {
             {results.length === 0 ? (
               <div className="text-center py-16 text-gray-400">
                 <FileText className="w-16 h-16 mx-auto mb-4 opacity-50" />
-                <p>No articles match your search.</p>
-                <p className="text-sm mt-2">Try different keywords or browse all articles.</p>
+                <p>No stories match your search.</p>
+                <p className="text-sm mt-2">Try different keywords or browse all stories.</p>
                 <Link href="/articles" className="mt-4 inline-block text-blue-400 hover:underline">
-                  Browse all articles →
+                  Browse all stories →
                 </Link>
               </div>
             ) : (
               <div className="space-y-6">
                 {results.map((article) => (
-                  <Link
+                  <a
                     key={article.id}
-                    href={`/article/${article.slug}`}
+                    href={article.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="block bg-gray-800/50 border border-gray-700 rounded-xl p-6 hover:border-blue-500/50 transition-colors"
                   >
                     <div className="flex gap-6">
@@ -147,17 +121,20 @@ export default function SearchClient() {
                           {cleanTitle(article.title, article.sourceName)}
                         </h2>
                         <p className="text-gray-400 text-sm mt-2 line-clamp-2">{stripMarkdown(article.excerpt)}</p>
+                        <p className="text-xs text-gray-500 mt-2">
+                          {article.sourceName} · {formatUtcDate(article.publishedAt)}
+                        </p>
                       </div>
                     </div>
-                  </Link>
+                  </a>
                 ))}
               </div>
             )}
           </>
         )}
 
-        {!loading && !searched && (
-          <p className="text-gray-500">Enter a search term above to find articles.</p>
+        {!searched && (
+          <p className="text-gray-500">Enter a search term above to find stories.</p>
         )}
       </div>
     </div>

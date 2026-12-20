@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { Calendar, Eye, TrendingUp, ArrowRight } from 'lucide-react';
-import { format, parseISO } from 'date-fns';
+import { formatUtcDate } from '@/lib/datetime';
 import ArticleImage from '@/components/ArticleImage';
 import { cleanTitle, stripMarkdown } from '@/lib/text';
 
@@ -79,7 +79,7 @@ export default function RelatedArticles({ articles, currentCategory }: RelatedAr
                 <div className="flex items-center gap-4">
                   <div className="flex items-center gap-1">
                     <Calendar className="w-3 h-3" />
-                    {format(parseISO(article.publishedAt), 'MMM d')}
+                    {formatUtcDate(article.publishedAt)}
                   </div>
                   <div className="flex items-center gap-1">
                     <Eye className="w-3 h-3" />

@@ -99,7 +99,7 @@ export async function checkApiHealth(): Promise<boolean> {
   try {
     const response = await fetch(getApiUrl('/articles?limit=1'), {
       method: 'HEAD',
-      cache: 'no-store',
+      next: { revalidate: 1800 },
     });
     return response.ok;
   } catch {

@@ -3,6 +3,8 @@ import { NextResponse } from 'next/server';
 // This would connect to a database in production
 // For now, we'll return mock data
 
+export const dynamic = 'force-static';
+
 export async function GET() {
   const quizData = {
     week: 8,

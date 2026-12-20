@@ -1,36 +1,15 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import Link from 'next/link';
-import { format, parseISO } from 'date-fns';
 import ArticleImage from '@/components/ArticleImage';
 import CategoryBar from '@/components/CategoryBar';
 import CategoryBadge from '@/components/CategoryBadge';
-import { cleanTitle, formatReadTime, stripMarkdown } from '@/lib/text';
-
-interface Article {
-  id: number | string;
-  title: string;
-  excerpt?: string;
-  category: string;
-  publishedAt: string;
-  slug: string;
-  imageUrl?: string;
-  ogImage?: string;
-  sourceName?: string;
-  readTime?: string;
-}
+import { formatUtcDate } from '@/lib/datetime';
+import { cleanTitle, stripMarkdown } from '@/lib/text';
+import type { StoryCard } from '@/lib/rss-feed';
 
 interface HeroProps {
-  featuredArticles?: Article[];
-}
-
-function formatDate(iso: string) {
-  try {
-    return format(parseISO(iso), 'MMM d, yyyy');
-  } catch {
-    return '';
-  }
+  featuredArticles?: StoryCard[];
 }
 
 export default function Hero({ featuredArticles = [] }: HeroProps) {
@@ -43,7 +22,7 @@ export default function Hero({ featuredArticles = [] }: HeroProps) {
       <h1 className="sr-only">Trend Pulse — Real-time news and trend analysis</h1>
       <CategoryBar activeSlug="" />
 
-      {hasArticles && (
+      {hasArticles && featured && (
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 md:py-6">
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 lg:gap-5">
             <motion.div
@@ -51,7 +30,12 @@ export default function Hero({ featuredArticles = [] }: HeroProps) {
               animate={{ opacity: 1, y: 0 }}
               className="lg:col-span-2"
             >
-              <Link href={`/article/${featured.slug}`} className="group block h-full">
+              <a
+                href={featured.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group block h-full"
+              >
                 <div className="relative h-64 sm:h-80 lg:h-[420px] rounded-2xl overflow-hidden bg-[#131A22] border border-[rgba(255,255,255,0.08)]">
                   <ArticleImage
                     article={featured}
@@ -75,17 +59,11 @@ export default function Hero({ featuredArticles = [] }: HeroProps) {
                     <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[12px] font-medium text-[#9CA8B7] tabular-nums">
                       {featured.sourceName && <span>{featured.sourceName}</span>}
                       {featured.sourceName && <span aria-hidden="true">·</span>}
-                      <time dateTime={featured.publishedAt}>{formatDate(featured.publishedAt)}</time>
-                      {formatReadTime(featured.readTime) && (
-                        <>
-                          <span aria-hidden="true">·</span>
-                          <span>{formatReadTime(featured.readTime)}</span>
-                        </>
-                      )}
+                      <time dateTime={featured.publishedAt}>{formatUtcDate(featured.publishedAt)}</time>
                     </div>
                   </div>
                 </div>
-              </Link>
+              </a>
             </motion.div>
 
             <motion.div
@@ -95,9 +73,11 @@ export default function Hero({ featuredArticles = [] }: HeroProps) {
               className="flex flex-col gap-3"
             >
               {secondary.map((article) => (
-                <Link
+                <a
                   key={article.id}
-                  href={`/article/${article.slug}`}
+                  href={article.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="group flex gap-3 bg-[#131A22] border border-[rgba(255,255,255,0.08)] hover:border-[rgba(255,255,255,0.18)] rounded-xl overflow-hidden transition-all"
                 >
                   <div className="relative w-28 flex-shrink-0 min-h-[96px] bg-[#131A22]">
@@ -117,10 +97,10 @@ export default function Hero({ featuredArticles = [] }: HeroProps) {
                     </div>
                     <p className="text-[12px] font-medium text-[#6B7888] mt-1 tabular-nums">
                       {article.sourceName ? `${article.sourceName} · ` : ''}
-                      {formatDate(article.publishedAt)}
+                      {formatUtcDate(article.publishedAt)}
                     </p>
                   </div>
-                </Link>
+                </a>
               ))}
             </motion.div>
           </div>
@@ -129,7 +109,7 @@ export default function Hero({ featuredArticles = [] }: HeroProps) {
 
       {!hasArticles && (
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center">
-          <p className="text-[#6B7888]">Loading latest news…</p>
+          <p className="text-[#6B7888]">No stories are available yet.</p>
         </div>
       )}
     </section>

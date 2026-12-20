@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/topic' },
 };
 
-export const revalidate = 300;
+export const dynamic = 'force-static';
 
 export default async function TopicsPage() {
   const response = await fetchArticles({ limit: 200 });

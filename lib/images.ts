@@ -156,7 +156,7 @@ export function getPreferredArticleImage(article: any): string | null {
   for (const candidate of candidates) {
     if (typeof candidate === 'string') {
       const url = candidate.trim();
-      if (url.startsWith('http://') || url.startsWith('https://')) {
+      if (url.startsWith('https://')) {
         return url;
       }
     }
