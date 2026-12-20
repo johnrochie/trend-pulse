@@ -63,6 +63,11 @@ export function generateArticleTitle(
 /** Production origin used for canonical tags and metadataBase. */
 export const CANONICAL_SITE_URL = 'https://www.trendpulse.life';
 
+/** Serialize JSON-LD and escape `<` so a payload cannot break out of the script tag. */
+export function serializeJsonLd(data: unknown): string {
+  return JSON.stringify(data).replace(/</g, '\\u003c');
+}
+
 /**
  * Generate canonical URL for a page
  */

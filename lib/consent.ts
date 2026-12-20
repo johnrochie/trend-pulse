@@ -12,6 +12,11 @@ export function hasAnalyticsConsent(): boolean {
   return readConsent() === 'accepted';
 }
 
+/** Ads and analytics share the same cookie-consent accept/reject choice. */
+export function hasCookieConsent(): boolean {
+  return readConsent() === 'accepted';
+}
+
 export function writeConsent(value: 'accepted' | 'rejected') {
   localStorage.setItem(CONSENT_KEY, value);
 }

@@ -7,6 +7,7 @@ import NewsletterSignup from '@/components/NewsletterSignup';
 import { config } from '@/lib/config';
 import { generateAiFaqSchema } from '@/lib/ai-search';
 import { fetchArticles } from '@/lib/articles-api';
+import { serializeJsonLd } from '@/lib/seo';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/' },
@@ -53,13 +54,13 @@ export default async function Home() {
       {/* Structured data for SEO */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(structuredData) }}
       />
       
       {/* AI search optimized FAQ schema */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(aiFaqSchema) }}
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(aiFaqSchema) }}
       />
       
       <Hero articleCount={articleCount} featuredArticles={featuredArticles} />

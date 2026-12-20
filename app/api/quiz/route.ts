@@ -68,33 +68,3 @@ export async function GET() {
 
   return NextResponse.json(quizData);
 }
-
-// For future: POST endpoint to submit quiz results
-export async function POST(request: Request) {
-  try {
-    const body = await request.json();
-    
-    // In production, this would save to a database
-    // For now, just return a success response
-    
-    const result = {
-      success: true,
-      message: "Quiz results recorded successfully",
-      data: {
-        score: body.score || 0,
-        correctAnswers: body.correctAnswers || 0,
-        totalQuestions: body.totalQuestions || 0,
-        timeSpent: body.timeSpent || 0,
-        badgesEarned: body.badgesEarned || [],
-        timestamp: new Date().toISOString()
-      }
-    };
-    
-    return NextResponse.json(result, { status: 201 });
-  } catch (error) {
-    return NextResponse.json(
-      { error: "Failed to process quiz results" },
-      { status: 500 }
-    );
-  }
-}
