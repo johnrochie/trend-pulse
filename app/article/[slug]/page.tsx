@@ -102,8 +102,6 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     },
     twitter: {
       card: 'summary_large_image' as const,
-      site: '@trendpulse',
-      creator: '@trendpulse',
       title: title,
       description: description.substring(0, 200),
       images: [imageUrl],
@@ -219,7 +217,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const categoryColor = getColorForCategory(article.category);
 
   return (
-    <div className="min-h-screen bg-gray-900">
+    <div className="min-h-screen bg-[#0B0F14]">
       <ReadingProgress />
       {/* Structured data for SEO */}
       <script
@@ -247,7 +245,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       />
       
       {/* Navigation */}
-      <header className="sticky top-0 z-50 bg-gray-900/95 backdrop-blur-md border-b border-gray-800">
+      <header className="sticky top-0 z-50 bg-[#0B0F14]/95 backdrop-blur-md border-b border-gray-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             <Link 

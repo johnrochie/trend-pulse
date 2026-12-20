@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function QuizPage() {
   return (
-    <div className="min-h-screen bg-gradient-to-b from-black to-gray-900 py-12">
+    <div className="min-h-screen bg-[#0B0F14] py-12">
       <div className="max-w-4xl mx-auto px-4">
         {/* Header */}
         <div className="text-center mb-12">

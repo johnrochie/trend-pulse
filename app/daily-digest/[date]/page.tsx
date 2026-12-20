@@ -129,7 +129,7 @@ export default async function DailyDigestPage({ params }: { params: Promise<{ da
   const contentSections = digest.content.split('\n\n').filter(section => section.trim());
   
   return (
-    <div className="min-h-screen bg-gradient-to-b from-black to-gray-900 text-white">
+    <div className="min-h-screen bg-[#0B0F14] text-white">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(newsArticleSchema) }} />
       {/* Navigation */}
@@ -173,7 +173,7 @@ export default async function DailyDigestPage({ params }: { params: Promise<{ da
               <span className="text-sm font-semibold text-purple-400 uppercase tracking-wider">
                 Daily Digest
               </span>
-              <p className="text-gray-400">AI-powered news summary</p>
+              <p className="text-gray-400">Automated news summary</p>
             </div>
           </div>
           
@@ -196,7 +196,7 @@ export default async function DailyDigestPage({ params }: { params: Promise<{ da
             </div>
             <div className="flex items-center space-x-2">
               <span className="px-3 py-1 rounded-full bg-gradient-to-r from-purple-600 to-pink-600 text-white text-sm font-semibold">
-                AI Summary
+                Automated summary
               </span>
             </div>
           </div>
@@ -221,7 +221,7 @@ export default async function DailyDigestPage({ params }: { params: Promise<{ da
             <div className="flex items-start space-x-3">
               <Zap className="w-6 h-6 text-yellow-400 flex-shrink-0 mt-1" />
               <div>
-                <h3 className="text-lg font-semibold mb-2">Today&apos;s AI Summary</h3>
+                <h3 className="text-lg font-semibold mb-2">Today&apos;s automated summary</h3>
                 <p className="text-gray-300">{digest.excerpt}</p>
               </div>
             </div>

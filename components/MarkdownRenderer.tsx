@@ -5,6 +5,7 @@ import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { appendAffiliateTag, getAmazonAffiliateUrl } from '@/lib/amazon-affiliate';
 import { injectProductLinks } from '@/lib/product-asin-map';
+import { stripBlockquotePrefixes } from '@/lib/text';
 
 interface MarkdownRendererProps {
   content: string;
@@ -12,7 +13,7 @@ interface MarkdownRendererProps {
 }
 
 export default function MarkdownRenderer({ content, className = '' }: MarkdownRendererProps) {
-  const processedContent = injectProductLinks(content, (asin) =>
+  const processedContent = injectProductLinks(stripBlockquotePrefixes(content), (asin) =>
     getAmazonAffiliateUrl(asin)
   );
 
@@ -115,12 +116,12 @@ export default function MarkdownRenderer({ content, className = '' }: MarkdownRe
             </blockquote>
           ),
           code: ({ children }) => (
-            <code className="bg-gray-900 border border-gray-700 px-2 py-0.5 rounded text-sm font-mono text-blue-300">
+            <code className="bg-[#0B0F14] border border-gray-700 px-2 py-0.5 rounded text-sm font-mono text-blue-300">
               {children}
             </code>
           ),
           pre: ({ children }) => (
-            <pre className="bg-gray-900 border border-gray-700 p-4 rounded-xl overflow-x-auto my-6">
+            <pre className="bg-[#0B0F14] border border-gray-700 p-4 rounded-xl overflow-x-auto my-6">
               {children}
             </pre>
           ),

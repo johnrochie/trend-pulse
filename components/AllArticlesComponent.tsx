@@ -153,7 +153,7 @@ export default function AllArticlesComponent({
                 placeholder="Search articles by title, content, or tags..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full pl-10 pr-4 py-3 bg-gray-900 border border-gray-700 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-blue-500"
+                className="w-full pl-10 pr-4 py-3 bg-[#0B0F14] border border-gray-700 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-blue-500"
               />
             </div>
           </div>
@@ -164,7 +164,7 @@ export default function AllArticlesComponent({
             <select
               value={selectedCategory}
               onChange={(e) => setSelectedCategory(e.target.value)}
-              className="px-4 py-3 bg-gray-900 border border-gray-700 rounded-lg text-white focus:outline-none focus:border-blue-500"
+              className="px-4 py-3 bg-[#0B0F14] border border-gray-700 rounded-lg text-white focus:outline-none focus:border-blue-500"
             >
               {categories.map(category => (
                 <option key={category} value={category}>

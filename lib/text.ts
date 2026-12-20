@@ -1,5 +1,19 @@
 // Text cleanup utilities for article display
 
+const CATEGORY_LABELS: Record<string, string> = {
+  tech: 'Technology',
+  technology: 'Technology',
+  business: 'Business',
+  finance: 'Finance',
+  science: 'Science',
+  health: 'Health',
+  entertainment: 'Entertainment',
+  lifestyle: 'Lifestyle',
+  politics: 'Politics',
+  sports: 'Sports',
+  general: 'General',
+};
+
 /**
  * Strip source name suffix from article titles (e.g. "Story - IGN" → "Story")
  * NewsAPI often appends the source name to the title with " - " or " | "
@@ -23,4 +37,51 @@ export function cleanTitle(title: string, sourceName?: string): string {
     }
   }
   return title;
+}
+
+/** Strip raw markdown blockquote prefixes (`> `) from each line. */
+export function stripBlockquotePrefixes(text: string): string {
+  if (!text) return text;
+  return text.replace(/^\s*>\s*/gm, '');
+}
+
+/**
+ * Clean excerpt/summary text: drop blockquote markers and common markdown noise
+ * so cards never show raw `> ` prefixes or leftover emphasis markers.
+ */
+export function stripMarkdownNoise(text: string): string {
+  if (!text) return text;
+  return stripBlockquotePrefixes(text)
+    .replace(/^#{1,6}\s+/gm, '')
+    .replace(/\*\*(.*?)\*\*/g, '$1')
+    .replace(/__(.*?)__/g, '$1')
+    .replace(/`([^`]+)`/g, '$1')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/** Title Case category labels used on badges and filters. */
+export function titleCaseCategory(category?: string): string {
+  if (!category) return 'General';
+  const key = category.trim().toLowerCase();
+  if (CATEGORY_LABELS[key]) return CATEGORY_LABELS[key];
+  return category
+    .trim()
+    .split(/[\s_-]+/)
+    .map((part) => part.charAt(0).toUpperCase() + part.slice(1).toLowerCase())
+    .join(' ');
+}
+
+export function formatReadTime(readTime?: string): string | null {
+  if (!readTime) return null;
+  const trimmed = readTime.trim();
+  if (!trimmed) return null;
+  return /read/i.test(trimmed) ? trimmed : `${trimmed} read`;
+}
+
+export function isFeedFresh(iso?: string, hours = 48): boolean {
+  if (!iso) return false;
+  const timestamp = new Date(iso).getTime();
+  if (Number.isNaN(timestamp)) return false;
+  return Date.now() - timestamp <= hours * 60 * 60 * 1000;
 }

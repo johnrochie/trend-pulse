@@ -60,7 +60,7 @@ export default function RelatedArticles({ articles, currentCategory }: RelatedAr
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
               />
               <div className="absolute top-3 left-3">
-                <span className="px-2 py-1 rounded-full text-xs font-semibold bg-gray-900/80 backdrop-blur-sm text-white">
+                <span className="px-2 py-1 rounded-full text-xs font-semibold bg-[#0B0F14]/80 backdrop-blur-sm text-white">
                   {article.category}
                 </span>
               </div>

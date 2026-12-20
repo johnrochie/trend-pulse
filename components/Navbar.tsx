@@ -3,23 +3,52 @@
 import { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Menu, X, TrendingUp } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { format, parseISO } from 'date-fns';
+import { isFeedFresh } from '@/lib/text';
 
 const navItems = [
   { label: 'Home', href: '/' },
-  { label: 'Articles', href: '/articles' },
   { label: 'Daily Digest', href: '/daily-digest' },
   { label: 'Search', href: '/search' },
   { label: 'Quiz', href: '/quiz' },
   { label: 'About', href: '/about' },
-  { label: 'Contact', href: '/contact' },
 ];
+
+function formatStamp(iso: string, withTime: boolean) {
+  try {
+    return format(parseISO(iso), withTime ? 'MMM d, yyyy, h:mm a' : 'MMM d, yyyy');
+  } catch {
+    return '';
+  }
+}
 
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [latestPublishedAt, setLatestPublishedAt] = useState<string | null>(null);
   const pathname = usePathname();
   const menuRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    let mounted = true;
+    fetch('/api/articles?limit=20')
+      .then((res) => res.json())
+      .then((data) => {
+        if (!mounted || !data?.success || !Array.isArray(data.data)) return;
+        const latest = data.data.find(
+          (article: { type?: string; slug?: string; publishedAt?: string }) =>
+            article.type !== 'daily-digest' && !article.slug?.startsWith('daily-digest-')
+        );
+        if (latest?.publishedAt) setLatestPublishedAt(latest.publishedAt);
+      })
+      .catch(() => {
+        /* status pill stays hidden until a timestamp is available */
+      });
+    return () => {
+      mounted = false;
+    };
+  }, []);
 
   // Focus trap and Escape to close mobile menu
   useEffect(() => {
@@ -55,51 +84,86 @@ export default function Navbar() {
     return () => document.removeEventListener('keydown', handleKeyDown);
   }, [isMenuOpen]);
 
+  const fresh = isFeedFresh(latestPublishedAt ?? undefined);
+  const dateLabel = latestPublishedAt ? formatStamp(latestPublishedAt, false) : '';
+  const dateTimeLabel = latestPublishedAt ? formatStamp(latestPublishedAt, true) : '';
+
+  const statusPill = latestPublishedAt ? (
+    fresh ? (
+      <span className="inline-flex items-center gap-1.5 h-6 px-2 rounded-full text-[12px] font-medium text-[#22C55E] bg-[rgba(34,197,94,0.12)] border border-[rgba(34,197,94,0.28)] tabular-nums">
+        <span className="w-1.5 h-1.5 rounded-full bg-[#22C55E]" aria-hidden="true" />
+        LIVE
+      </span>
+    ) : (
+      <span className="inline-flex items-center h-6 px-2 rounded-full text-[12px] font-medium text-[#6B7888] bg-[#19222C] border border-[rgba(255,255,255,0.08)] tabular-nums">
+        Updated {dateLabel}
+      </span>
+    )
+  ) : null;
+
   return (
     <>
-      <header className="sticky top-0 z-50 bg-gray-900/95 backdrop-blur-md border-b border-gray-800">
+      <header className="sticky top-0 z-50 bg-[#0B0F14]/95 backdrop-blur-md border-b border-[rgba(255,255,255,0.08)]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between h-16">
-            <div className="flex items-center">
-              <Link href="/" className="flex items-center gap-3 group">
-                <div className="relative">
-                  <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 to-purple-600 group-hover:from-blue-600 group-hover:to-purple-600 transition-all" />
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <TrendingUp className="w-6 h-6 text-white" />
-                  </div>
-                </div>
-                <div>
-                  <span className="font-space text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-purple-400">
-                    Trend Pulse
-                  </span>
-                  <p className="text-xs text-gray-400">Real-Time News & Analysis</p>
-                </div>
-              </Link>
-            </div>
+          <div className="flex items-center justify-between h-[52px] md:h-14">
+            <Link href="/" className="flex items-center gap-2.5 group min-w-0">
+              <span
+                className="relative shrink-0 w-7 h-7 rounded-[7px] bg-gradient-to-br from-[#3B82F6] to-[#6366F1]"
+                aria-hidden="true"
+              >
+                <svg viewBox="0 0 28 28" className="absolute inset-0 w-7 h-7" fill="none">
+                  <path
+                    d="M6 18 L11 12 L15 16 L20 9 L23 13"
+                    stroke="white"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </span>
+              <span className="font-space text-[18px] md:text-[20px] font-bold text-[#F4F6F8] tracking-[-0.02em]">
+                Trend Pulse
+              </span>
+            </Link>
 
-            <nav className="hidden md:flex items-center gap-8" aria-label="Main">
+            <nav className="hidden md:flex items-center gap-6" aria-label="Main">
               {navItems.map((item) => (
                 <Link
                   key={item.label}
                   href={item.href}
                   aria-current={pathname === item.href ? 'page' : undefined}
-                  className="group text-gray-300 hover:text-white transition-colors relative"
+                  className={`text-[13px] font-medium transition-colors ${
+                    pathname === item.href ? 'text-[#F4F6F8]' : 'text-[#9CA8B7] hover:text-[#F4F6F8]'
+                  }`}
                 >
-                  <span className="font-medium">{item.label}</span>
-                  <div className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-500 to-purple-500 group-hover:w-full transition-all duration-300" />
+                  {item.label}
                 </Link>
               ))}
             </nav>
 
-            <button
-              type="button"
-              onClick={() => setIsMenuOpen(!isMenuOpen)}
-              className="md:hidden p-2 text-gray-400 hover:text-white transition-colors"
-              aria-label={isMenuOpen ? 'Close menu' : 'Open menu'}
-              aria-expanded={isMenuOpen}
-            >
-              {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-            </button>
+            <div className="flex items-center gap-3">
+              <div className="hidden md:flex items-center gap-3">
+                {statusPill}
+                {dateTimeLabel && (
+                  <time
+                    dateTime={latestPublishedAt ?? undefined}
+                    className="text-[12px] font-medium text-[#6B7888] tabular-nums"
+                  >
+                    Updated {dateTimeLabel}
+                  </time>
+                )}
+              </div>
+              <div className="md:hidden">{statusPill}</div>
+              <button
+                type="button"
+                onClick={() => setIsMenuOpen(!isMenuOpen)}
+                className="md:hidden p-2 text-[#9CA8B7] hover:text-[#F4F6F8] transition-colors"
+                aria-label={isMenuOpen ? 'Close menu' : 'Open menu'}
+                aria-expanded={isMenuOpen}
+              >
+                {isMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+              </button>
+            </div>
           </div>
         </div>
 
@@ -110,20 +174,20 @@ export default function Navbar() {
               initial={{ opacity: 0, height: 0 }}
               animate={{ opacity: 1, height: 'auto' }}
               exit={{ opacity: 0, height: 0 }}
-              className="md:hidden border-t border-gray-800 bg-gray-900"
+              className="md:hidden border-t border-[rgba(255,255,255,0.08)] bg-[#0B0F14]"
               role="dialog"
               aria-label="Mobile menu"
             >
-              <nav className="px-4 py-6 space-y-4" aria-label="Mobile">
+              <nav className="px-4 py-4 space-y-1" aria-label="Mobile">
                 {navItems.map((item) => (
                   <Link
                     key={item.label}
                     href={item.href}
                     aria-current={pathname === item.href ? 'page' : undefined}
-                    className="flex items-center gap-3 p-3 rounded-lg hover:bg-gray-800 transition-colors group"
+                    className="flex items-center gap-3 p-3 rounded-lg hover:bg-[#131A22] transition-colors"
                     onClick={() => setIsMenuOpen(false)}
                   >
-                    <span className="font-medium text-white">{item.label}</span>
+                    <span className="font-medium text-[#F4F6F8]">{item.label}</span>
                   </Link>
                 ))}
               </nav>
@@ -131,25 +195,6 @@ export default function Navbar() {
           )}
         </AnimatePresence>
       </header>
-
-      <div className="bg-gradient-to-r from-blue-900/30 to-purple-900/30 border-b border-blue-800/30">
-        <div className="max-w-7xl mx-auto px-4 py-2">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center gap-2">
-              <div className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
-              <p className="text-sm text-gray-300">
-                <span className="font-semibold text-white">Live Updates:</span> Real-time news coverage 24/7
-              </p>
-            </div>
-            <Link
-              href="/articles"
-              className="text-sm text-blue-400 hover:text-blue-300 font-medium"
-            >
-              Latest Articles →
-            </Link>
-          </div>
-        </div>
-      </div>
     </>
   );
 }

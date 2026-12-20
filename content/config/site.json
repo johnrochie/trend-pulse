@@ -1,17 +1,14 @@
 {
   "site": {
     "title": "Trend Pulse",
-    "description": "Real-time news and analysis",
-    "tagline": "Stay ahead of what's trending",
-    "url": "https://trendpulse.ai",
+    "description": "Trend Pulse — Real-time news, daily digests, and trend analysis across technology, business, science, health, and entertainment.",
+    "tagline": "Automated news aggregation and summaries",
+    "url": "https://www.trendpulse.life",
     "language": "en",
     "timezone": "UTC"
   },
   "contact": {
-    "email": "hello@trendpulse.ai",
-    "twitter": "https://twitter.com/trendpulse",
-    "linkedin": "https://linkedin.com/company/trendpulse",
-    "github": "https://github.com/trendpulse"
+    "email": "hello@trendpulse.life"
   },
   "newsletter": {
     "enabled": true,
