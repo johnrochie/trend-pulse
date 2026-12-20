@@ -5,10 +5,9 @@ import { ArrowLeft, Clock, Eye, Calendar, ExternalLink } from 'lucide-react';
 import { format, parseISO } from 'date-fns';
 import { fetchArticles } from '@/lib/articles-api';
 import { getImageAltText, getArticleFallbackImage } from '@/lib/images';
-import { cleanTitle } from '@/lib/text';
+import { capTitle, cleanTitle, stripMarkdown } from '@/lib/text';
 import ArticleImage from '@/components/ArticleImage';
 import { generateOpenGraphTags, generateTwitterCardTags, generateNewsArticleSchemaWithUrl, generateBreadcrumbSchemaFromItems, normalizeCanonicalUrl, serializeJsonLd } from '@/lib/seo';
-import { generateAiArticleSchema, generateAiFaqSchema, generateAiOptimizedContent } from '@/lib/ai-search';
 import { config } from '@/lib/config';
 import RelatedArticles from '@/components/RelatedArticles';
 import Breadcrumbs from '@/components/Breadcrumbs';
@@ -73,8 +72,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   
   // Use SEO-enhanced data from API if available, otherwise generate
   const cleanedTitle = cleanTitle(article.title, article.sourceName);
-  const title = article.seoTitle || `${cleanedTitle} | ${article.category} News - Trend Pulse`;
-  const description = article.metaDescription || article.excerpt || `Read our latest ${article.category} news: ${article.title}. Stay informed with Trend Pulse.`;
+  const title = capTitle(article.seoTitle || `${cleanedTitle} | ${article.category} News - Trend Pulse`);
+  const description = stripMarkdown(
+    article.metaDescription || article.excerpt || `Read our latest ${article.category} news: ${article.title}. Stay informed with Trend Pulse.`
+  );
   const canonicalUrl = normalizeCanonicalUrl(article.canonicalUrl, `/article/${article.slug}`);
   const imageUrl = article.ogImage && article.ogImage.startsWith('http')
     ? article.ogImage
@@ -86,7 +87,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   
   return {
     title,
-    description: description.substring(0, 160), // Keep within meta description limits
+    description: description.substring(0, 160),
     keywords: article.tags?.join(', ') || article.category,
     authors: [{ name: 'Trend Pulse' }],
     alternates: {
@@ -183,21 +184,12 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const displayTitle = cleanTitle(article.title, article.sourceName);
   const structuredData = generateNewsArticleSchemaWithUrl(
     displayTitle,
-    article.excerpt || article.metaDescription || `Read our latest ${article.category} news and analysis.`,
+    stripMarkdown(article.excerpt || article.metaDescription || `Read our latest ${article.category} news and analysis.`),
     articleImageUrl,
     article.publishedAt,
     article.updatedAt || article.publishedAt,
     articleUrl,
     'Trend Pulse'
-  );
-
-  // Generate AI search optimized schema
-  const aiArticleSchema = generateAiArticleSchema(
-    displayTitle,
-    article.excerpt || article.metaDescription || `Read our latest ${article.category} news and analysis.`,
-    article.content || generateAiOptimizedContent(article.category, displayTitle),
-    article.publishedAt,
-    article.updatedAt || article.publishedAt
   );
   
   // Helper function to get color based on category
@@ -219,16 +211,10 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   return (
     <div className="min-h-screen bg-[#0B0F14]">
       <ReadingProgress />
-      {/* Structured data for SEO */}
+      {/* Single NewsArticle schema for this article */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: serializeJsonLd(structuredData) }}
-      />
-      
-      {/* AI search optimized structured data */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: serializeJsonLd(aiArticleSchema) }}
       />
       {/* Breadcrumb structured data */}
       <script
@@ -291,7 +277,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           </h1>
 
           <p className="text-lg text-gray-300 mb-6 leading-relaxed">
-            {article.excerpt}
+            {stripMarkdown(article.excerpt)}
           </p>
 
           {/* Article metadata bar */}

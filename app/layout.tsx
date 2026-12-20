@@ -9,7 +9,8 @@ import AdSenseGate from "@/components/AdSenseGate";
 import SwRegister from "@/components/SwRegister";
 import PushPrompt from "@/components/PushPrompt";
 import { config } from "@/lib/config";
-import { generateOrganizationSchema, generateWebsiteSchema, serializeJsonLd } from "@/lib/seo";
+import { generateOrganizationSchema, serializeJsonLd } from "@/lib/seo";
+import { capTitle } from "@/lib/text";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -29,7 +30,7 @@ const siteDescription =
   "Trend Pulse — Real-time news, daily digests, and trend analysis across technology, business, science, health, and entertainment.";
 
 export const metadata: Metadata = {
-  title: `${config.site.name} | Real-Time News & Trend Analysis`,
+  title: capTitle(`${config.site.name} | Real-Time News & Trend Analysis`),
   description: siteDescription,
   keywords: ["news", "trends", "trend analysis", "real-time news", "tech trends", "business news", "market trends"],
   authors: [{ name: config.site.name }],
@@ -86,12 +87,6 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: serializeJsonLd(generateOrganizationSchema()),
-          }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: serializeJsonLd(generateWebsiteSchema()),
           }}
         />
       </head>

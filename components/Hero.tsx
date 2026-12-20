@@ -6,7 +6,7 @@ import { format, parseISO } from 'date-fns';
 import ArticleImage from '@/components/ArticleImage';
 import CategoryBar from '@/components/CategoryBar';
 import CategoryBadge from '@/components/CategoryBadge';
-import { cleanTitle, formatReadTime, stripMarkdownNoise } from '@/lib/text';
+import { cleanTitle, formatReadTime, stripMarkdown } from '@/lib/text';
 
 interface Article {
   id: number | string;
@@ -69,7 +69,7 @@ export default function Hero({ featuredArticles = [] }: HeroProps) {
                     </h2>
                     {featured.excerpt && (
                       <p className="text-[#9CA8B7] text-[14px] leading-[1.5] line-clamp-3 mb-3 hidden sm:block">
-                        {stripMarkdownNoise(featured.excerpt)}
+                        {stripMarkdown(featured.excerpt)}
                       </p>
                     )}
                     <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[12px] font-medium text-[#9CA8B7] tabular-nums">

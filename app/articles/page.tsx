@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import AllArticlesComponent from '@/components/AllArticlesComponent';
 import { fetchArticles } from '@/lib/articles-api';
+import { capTitle } from '@/lib/text';
 
 type ArticlesPageProps = {
   searchParams: Promise<{ category?: string }>;
@@ -14,9 +15,11 @@ export async function generateMetadata({ searchParams }: ArticlesPageProps): Pro
     : '/articles';
 
   return {
-    title: trimmed
-      ? `${trimmed.charAt(0).toUpperCase()}${trimmed.slice(1)} Articles | Trend Pulse`
-      : 'All Articles | Complete News Archive - Trend Pulse',
+    title: capTitle(
+      trimmed
+        ? `${trimmed.charAt(0).toUpperCase()}${trimmed.slice(1)} Articles | Trend Pulse`
+        : 'All Articles | Complete News Archive - Trend Pulse'
+    ),
     description: 'Browse our complete archive of news articles across all categories: Technology, Business, Entertainment, Lifestyle, Finance, Health, Science, and Sports.',
     alternates: { canonical },
   };

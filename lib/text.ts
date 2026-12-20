@@ -61,18 +61,76 @@ export function stripBlockquotePrefixes(text: string): string {
 }
 
 /**
+ * Convert Markdown to plain text for metadata, schema, RSS, and summaries.
+ */
+export function stripMarkdown(input: string | undefined | null): string {
+  if (!input) return '';
+  return input
+    .replace(/```[\s\S]*?```/g, ' ')
+    .replace(/`([^`]+)`/g, '$1')
+    .replace(/!\[([^\]]*)\]\([^)]+\)/g, '$1')
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/^#{1,6}\s+/gm, '')
+    .replace(/^\s{0,3}>\s?/gm, '')
+    .replace(/(\*\*|__)(.*?)\1/g, '$2')
+    .replace(/(\*|_)(.*?)\1/g, '$2')
+    .replace(/~~(.*?)~~/g, '$1')
+    .replace(/^\s*[-*+]\s+/gm, '')
+    .replace(/^\s*\d+\.\s+/gm, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/**
  * Clean excerpt/summary text: drop blockquote markers and common markdown noise
  * so cards never show raw `> ` prefixes or leftover emphasis markers.
  */
 export function stripMarkdownNoise(text: string): string {
-  if (!text) return text;
-  return stripBlockquotePrefixes(text)
-    .replace(/^#{1,6}\s+/gm, '')
-    .replace(/\*\*(.*?)\*\*/g, '$1')
-    .replace(/__(.*?)__/g, '$1')
-    .replace(/`([^`]+)`/g, '$1')
-    .replace(/\s+/g, ' ')
-    .trim();
+  return stripMarkdown(text);
+}
+
+/**
+ * Truncate a string at a word boundary without exceeding maxLength.
+ */
+export function truncateAtWordBoundary(text: string, maxLength: number): string {
+  const clean = (text || '').trim();
+  if (clean.length <= maxLength) return clean;
+  const sliced = clean.slice(0, maxLength);
+  const lastSpace = sliced.lastIndexOf(' ');
+  const truncated = lastSpace >= Math.floor(maxLength * 0.5) ? sliced.slice(0, lastSpace) : sliced;
+  return truncated.replace(/[\s,;:–—-]+$/g, '').trim();
+}
+
+/**
+ * Cap HTML <title> strings at 60 characters on a word boundary.
+ */
+export function capTitle(title: string, maxLength = 60): string {
+  return truncateAtWordBoundary(stripMarkdown(title), maxLength);
+}
+
+/**
+ * Build a URL slug and truncate future slugs on hyphen/word boundaries.
+ * Existing published article slugs must not be rewritten with this helper.
+ */
+export function generateSlug(title: string, maxLength = 60): string {
+  const base = (title || '')
+    .toLowerCase()
+    .replace(/[^\w\s-]/g, '')
+    .replace(/\s+/g, '-')
+    .replace(/-+/g, '-')
+    .replace(/^-|-$/g, '');
+  if (base.length <= maxLength) return base;
+  const sliced = base.slice(0, maxLength);
+  const lastHyphen = sliced.lastIndexOf('-');
+  const truncated = lastHyphen >= Math.floor(maxLength * 0.5) ? sliced.slice(0, lastHyphen) : sliced;
+  return truncated.replace(/-$/g, '');
+}
+
+/**
+ * Drop a leading Markdown H1 so page templates can own the single visible <h1>.
+ */
+export function stripLeadingMarkdownH1(content: string): string {
+  return (content || '').replace(/^\s*#\s+[^\n]+\n+/, '');
 }
 
 /** Title Case category labels used on badges and filters. */

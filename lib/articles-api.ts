@@ -6,7 +6,7 @@
  * 2. Mock data (fallback) - if GitHub is unreachable
  */
 
-import { stripBlockquotePrefixes, stripMarkdownNoise } from './text';
+import { stripBlockquotePrefixes, stripMarkdown } from './text';
 
 export interface Article {
   id: number;
@@ -74,7 +74,10 @@ export async function fetchArticles(options: {
 function sanitizeArticle(article: Article): Article {
   return {
     ...article,
-    excerpt: stripMarkdownNoise(article.excerpt || ''),
+    excerpt: stripMarkdown(article.excerpt || ''),
+    metaDescription: article.metaDescription
+      ? stripMarkdown(article.metaDescription)
+      : article.metaDescription,
     content: stripBlockquotePrefixes(article.content || ''),
   };
 }
@@ -298,7 +301,7 @@ function getMockArticles(options: {
     );
   }
 
-  filtered = filtered.slice(0, options.limit || 100);
+  filtered = filtered.slice(0, options.limit || 100).map(sanitizeArticleSummaries);
 
   return {
     success: true,
@@ -310,6 +313,16 @@ function getMockArticles(options: {
       filteredCount: filtered.length,
       appliedFilters: options
     }
+  };
+}
+
+function sanitizeArticleSummaries(article: Article): Article {
+  return {
+    ...article,
+    excerpt: stripMarkdown(article.excerpt || ''),
+    metaDescription: article.metaDescription
+      ? stripMarkdown(article.metaDescription)
+      : article.metaDescription,
   };
 }
 
@@ -350,7 +363,7 @@ function filterArticles(
     );
   }
 
-  filtered = filtered.slice(0, options.limit || 100);
+  filtered = filtered.slice(0, options.limit || 100).map(sanitizeArticleSummaries);
 
   return {
     ...response,

@@ -1,6 +1,7 @@
 import React from 'react';
 import MarkdownRenderer from './MarkdownRenderer';
 import Breadcrumbs, { type BreadcrumbItem } from './Breadcrumbs';
+import { stripLeadingMarkdownH1 } from '@/lib/text';
 
 interface PageTemplateProps {
   title: string;
@@ -34,7 +35,7 @@ export default function PageTemplate({
 
         {/* Page Content */}
         <div className="bg-gray-800/50 backdrop-blur-sm border border-gray-700 rounded-2xl p-8">
-          <MarkdownRenderer content={content} />
+          <MarkdownRenderer content={stripLeadingMarkdownH1(content)} />
         </div>
 
         {/* Additional content (for GDPR info, etc.) */}

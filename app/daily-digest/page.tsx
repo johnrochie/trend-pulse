@@ -9,6 +9,7 @@ import { getArticles } from '@/lib/api';
 import { getImageAltText } from '@/lib/images';
 import ArticleImage from '@/components/ArticleImage';
 import { config } from '@/lib/config';
+import { capTitle, stripMarkdown } from '@/lib/text';
 
 interface DailyDigest {
   id: string;
@@ -57,7 +58,7 @@ export const revalidate = 300;
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: 'Daily Digest Archive - Automated News Summaries | Trend Pulse',
+    title: capTitle('Daily Digest Archive - Automated News Summaries | Trend Pulse'),
     description: 'Browse automated daily news digests. Get summaries of top stories across technology, business, finance, entertainment, and more.',
     keywords: 'daily digest, news summary, AI analysis, trending news, market updates, technology news, business news',
     openGraph: {
@@ -304,7 +305,7 @@ export default async function DailyDigestArchivePage() {
                         </h3>
                         
                         <p className="text-gray-400 mb-4 line-clamp-2">
-                          {digest.excerpt}
+                          {stripMarkdown(digest.excerpt)}
                         </p>
                         
                         <div className="flex items-center justify-between">

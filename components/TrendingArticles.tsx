@@ -6,7 +6,7 @@ import { format, parseISO } from 'date-fns';
 import { useEffect, useState } from 'react';
 import ArticleImage from '@/components/ArticleImage';
 import CategoryBadge from '@/components/CategoryBadge';
-import { cleanTitle, formatReadTime, stripMarkdownNoise, titleCaseCategory } from '@/lib/text';
+import { cleanTitle, formatReadTime, generateSlug, stripMarkdown, titleCaseCategory } from '@/lib/text';
 
 interface Article {
   id: number | string;
@@ -79,7 +79,7 @@ export default function TrendingArticles({
             .map((article: any, index: number) => ({
               id: article.id || index + 1,
               title: article.title || 'Untitled Article',
-              excerpt: stripMarkdownNoise(
+              excerpt: stripMarkdown(
                 article.excerpt || article.content?.substring(0, 200) || 'No excerpt available'
               ),
               content: article.content || '',
@@ -95,9 +95,7 @@ export default function TrendingArticles({
               imageUrl: article.imageUrl || '',
               ogImage: article.ogImage || '',
               sourceName: article.sourceName || 'Trend Pulse',
-              slug:
-                article.slug ||
-                article.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''),
+              slug: article.slug || generateSlug(article.title || 'untitled'),
               type: article.type,
             }));
 
@@ -168,7 +166,7 @@ export default function TrendingArticles({
                   </h3>
 
                   <p className="text-[#9CA8B7] text-[14px] leading-[1.5] mb-4 line-clamp-3">
-                    {article.excerpt}
+                    {stripMarkdown(article.excerpt)}
                   </p>
 
                   <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[12px] font-medium text-[#6B7888] tabular-nums">

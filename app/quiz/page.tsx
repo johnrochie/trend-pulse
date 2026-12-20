@@ -1,9 +1,10 @@
 import EnhancedQuizComponent from '@/components/EnhancedQuizComponent';
 import { Trophy } from 'lucide-react';
 import { Metadata } from 'next';
+import { capTitle } from '@/lib/text';
 
 export const metadata: Metadata = {
-  title: 'Weekly Quiz | Test Your News Knowledge - Trend Pulse',
+  title: capTitle('Weekly Quiz | Test Your News Knowledge - Trend Pulse'),
   description: 'Take our weekly news quiz! Test your knowledge of trending topics, current events, and industry insights. Challenge yourself and share your results.',
   alternates: { canonical: '/quiz' },
 };

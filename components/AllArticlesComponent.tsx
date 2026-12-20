@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { Clock, Eye, Tag, ChevronRight, Filter, Search, Grid, List } from 'lucide-react';
-import { cleanTitle } from '@/lib/text';
+import { cleanTitle, stripMarkdown } from '@/lib/text';
 
 interface Article {
   id: number;
@@ -251,7 +251,7 @@ export default function AllArticlesComponent({
                   {cleanTitle(article.title, article.sourceName)}
                 </h3>
                 <p className="text-gray-400 text-sm mb-4 line-clamp-3">
-                  {article.excerpt}
+                  {stripMarkdown(article.excerpt)}
                 </p>
 
                 {/* Tags */}
@@ -320,7 +320,7 @@ export default function AllArticlesComponent({
                   </h3>
                   
                   <p className="text-gray-400 mb-4">
-                    {article.excerpt}
+                    {stripMarkdown(article.excerpt)}
                   </p>
 
                   {/* Tags */}

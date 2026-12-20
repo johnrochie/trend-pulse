@@ -34,7 +34,7 @@ jobs:
       - name: Generate daily digest
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
-          ARTICLES_URL: https://raw.githubusercontent.com/${{ github.repository }}/main/automation-output.json
+          ARTICLES_URL: ./automation-output.json
         run: |
           echo "Starting daily digest generation..."
           node scripts/generate-daily-digest.js --output /tmp/digest.json

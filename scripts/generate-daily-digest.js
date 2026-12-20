@@ -54,9 +54,15 @@ function formatDatePretty(d) {
 }
 
 async function fetchArticles(url) {
-  const res = await fetch(url);
-  if (!res.ok) throw new Error(`Failed to fetch articles: ${res.status}`);
-  const json = await res.json();
+  let json;
+  if (/^https?:\/\//i.test(url)) {
+    const res = await fetch(url);
+    if (!res.ok) throw new Error(`Failed to fetch articles: ${res.status}`);
+    json = await res.json();
+  } else {
+    const fs = await import('fs');
+    json = JSON.parse(fs.readFileSync(url, 'utf8'));
+  }
   const list = Array.isArray(json) ? json : json.articles || [];
   return list.filter((a) => a.type !== 'daily-digest');
 }
@@ -167,7 +173,7 @@ async function callDeepSeek(prompt, apiKey) {
       Authorization: `Bearer ${apiKey}`,
     },
     body: JSON.stringify({
-      model: 'deepseek-v4-flash',
+      model: process.env.DEEPSEEK_MODEL || 'deepseek-flash',
       thinking: { type: 'disabled' },
       messages: [
         {
@@ -198,10 +204,16 @@ function buildDigestArticle(content, dateStr, datePretty, topArticle) {
   const bulletLines = lines.filter(
     (l) => l.trim().startsWith('•') || l.trim().startsWith('-')
   );
-  const excerpt =
+  const excerptSource =
     bulletLines.length > 0
       ? bulletLines.slice(0, 2).join(' ').replace(/^[•\-]\s*/, '').trim()
       : 'Your AI-powered summary of today\'s top stories across tech, business, and markets.';
+  const excerpt = excerptSource
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/(\*\*|__)(.*?)\1/g, '$2')
+    .replace(/[#>*_`]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
 
   const id = 900000 + parseInt(dateStr.replace(/-/g, '').slice(0, 8), 10);
 

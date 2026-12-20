@@ -4,7 +4,7 @@ import { useState, useEffect, useCallback } from 'react';
 import Link from 'next/link';
 import { Search, Loader2, FileText } from 'lucide-react';
 import ArticleImage from '@/components/ArticleImage';
-import { cleanTitle } from '@/lib/text';
+import { cleanTitle, stripMarkdown } from '@/lib/text';
 
 interface Article {
   id: number;
@@ -146,7 +146,7 @@ export default function SearchClient() {
                         <h2 className="text-lg font-semibold text-white mt-1 line-clamp-2">
                           {cleanTitle(article.title, article.sourceName)}
                         </h2>
-                        <p className="text-gray-400 text-sm mt-2 line-clamp-2">{article.excerpt}</p>
+                        <p className="text-gray-400 text-sm mt-2 line-clamp-2">{stripMarkdown(article.excerpt)}</p>
                       </div>
                     </div>
                   </Link>
