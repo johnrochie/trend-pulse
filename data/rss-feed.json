@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:51:37.014Z",
+  "updatedAt": "2026-12-21T04:47:55.161Z",
   "feedCount": 21,
   "itemCount": 140,
   "items": [
@@ -10,7 +10,7 @@
       "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/by-malene-birger",
       "source": "Vogue",
       "category": "Lifestyle",
-      "publishedAt": "2026-12-20T22:47:01.000Z",
+      "publishedAt": "2026-12-21T04:45:05.000Z",
       "imageUrl": "https://assets.vogue.com/photos/6afd77137cef98fe8a89a41b/master/pass/00001-by-malene-birger-pre-fall-2027-credit-brand.jpg"
     },
     {
@@ -20,7 +20,7 @@
       "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/elisabetta-franchi",
       "source": "Vogue",
       "category": "Lifestyle",
-      "publishedAt": "2026-12-20T22:47:01.000Z",
+      "publishedAt": "2026-12-21T04:45:05.000Z",
       "imageUrl": "https://assets.vogue.com/photos/6b212ae4b75ac8e5bc9d5b52/master/pass/00001-elisabetta-franchi-pre-fall-2027-credit-brand.jpg"
     },
     {
@@ -30,8 +30,331 @@
       "url": "https://www.vogue.com/fashion-shows/resort-2027/ermanno-scervino",
       "source": "Vogue",
       "category": "Lifestyle",
-      "publishedAt": "2026-12-20T22:47:01.000Z",
+      "publishedAt": "2026-12-21T04:45:05.000Z",
       "imageUrl": "https://assets.vogue.com/photos/6b041bd2069e6233bc384673/master/pass/00001-ermanno-scervino-resort-2027-credit-brand.jpg"
+    },
+    {
+      "id": "e5b5714014ea91f1",
+      "title": "Philippines’ Marcos nominates veteran senator Vicente Sotto for vice president",
+      "excerpt": "Philippines’ Marcos nominates veteran senator Vicente Sotto for vice president",
+      "url": "https://www.investing.com/news/stock-market-news/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president-5097447",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-21T04:42:22.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBK05Q_L.jpg"
+    },
+    {
+      "id": "099f71b0ae26f4cf",
+      "title": "How a Comedian Scammed the Monarchy and Became Prince of Cambodia",
+      "excerpt": "In his HBO series “Scams for a Better Tomorrow,” comedian and gonzo journalist Oobah Butler exposes — and exploits — the bullshit clogging American industries. He develops a skin serum made from “ethically sourced”",
+      "url": "https://variety.com/2026/tv/news/oobah-butler-prince-of-cambodia-1236980449",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-21T04:35:00.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/prince-charles-henri-de-lobkowicz-oobah-butler.jpeg"
+    },
+    {
+      "id": "cf4a8ad18a08ba82",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "excerpt": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-21T04:30:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-88436405"
+    },
+    {
+      "id": "c5ef2897e7997d74",
+      "title": "Frankie Valli, Singer With The Four Seasons Who Had Hits With ‘Sherry,’ ‘Big Girls Don’t Cry,’ Dies at 92",
+      "excerpt": "Singer Frankie Valli, whose three-and-a-half-octave range and skyrocketing falsetto animated a lengthy run of hits by the New Jersey vocal group the Four Seasons, has died. He was 92. People first confirmed the news.",
+      "url": "https://variety.com/2026/music/news/frankie-valli-dead-dies-four-seasons-singer-1236981048",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-21T04:15:10.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2020/04/GettyImages-1462923099.jpg"
+    },
+    {
+      "id": "2a73090f437adab7",
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "excerpt": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-21T04:15:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-87755380"
+    },
+    {
+      "id": "6d898ae29b6e53d4",
+      "title": "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
+      "excerpt": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.",
+      "url": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-21T04:11:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-57862345"
+    },
+    {
+      "id": "afc3bbcf27296b98",
+      "title": "Bitcoin falls below $46,000 as ETF outflows, security fears weigh",
+      "excerpt": "Bitcoin falls below $46,000 as ETF outflows, security fears weigh",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-46000-as-etf-outflows-security-fears-weigh-5097449",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-21T04:10:44.000Z",
+      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEI850WX_L.jpg"
+    },
+    {
+      "id": "bbe9abc92b8199db",
+      "title": "Frankie Valli, Four Seasons Frontman With That Famed Falsetto, Dies at 92",
+      "excerpt": "The singer had hits with “Sherry,” “Big Girls Don’t Cry,” “Walk Like a Man,” “Rag Doll” and “Grease Is the Word,” and he and his group’s origin story, ‘Jersey Boys,’ was a Broadway sensation.",
+      "url": "https://www.hollywoodreporter.com/music/music-news/frankie-valli-dead-four-seasons-1236781214",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-21T04:04:17.000Z"
+    },
+    {
+      "id": "d59d28a2fda2b43a",
+      "title": "Smith-Midland director buys $25k in company stock",
+      "excerpt": "Smith-Midland director buys $25k in company stock",
+      "url": "https://www.investing.com/news/insider-trading-news/smithmidland-director-buys-25k-in-company-stock-93CH-5097443",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-21T03:30:50.000Z",
+      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0V4_1200_L.jpg"
+    },
+    {
+      "id": "9a156e4e28fd6ab3",
+      "title": "Randeep Hooda Makes South Indian Debut With Kannada Film ‘Paraak’ Opposite Sriimurali (EXCLUSIVE)",
+      "excerpt": "Randeep Hooda is set to make his first South Indian film with “Paraak,” a Kannada-language feature in which he plays a character inspired by Ashwatthama, the immortal warrior of the Hindu epic the “Mahabharata.” Kannada",
+      "url": "https://variety.com/2026/film/news/randeep-hooda-south-indian-debut-kannada-film-paraak-1236980507",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-21T03:30:00.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Randeep-Hooda.jpg"
+    },
+    {
+      "id": "7bfc13a6ac62be21",
+      "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+      "excerpt": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+      "url": "https://www.investing.com/news/stock-market-news/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-5097363",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-21T03:24:21.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBK00N_L.jpg"
+    },
+    {
+      "id": "893ff3d2e8494c7d",
+      "title": "Four central banks hiked, one held. These AI strategies still beat their markets",
+      "excerpt": "Four central banks hiked, one held. These AI strategies still beat their markets",
+      "url": "https://www.investing.com/news/stock-market-news/four-central-banks-hiked-one-held-these-ai-strategies-still-beat-their-markets-5097440",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-21T03:24:02.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXNPEB970WT_M.jpg"
+    },
+    {
+      "id": "01c53179ffa818c7",
+      "title": "Asian stocks rise as AI optimism offsets fresh U.S. chip-export curbs",
+      "excerpt": "Asian stocks rise as AI optimism offsets fresh U.S. chip-export curbs",
+      "url": "https://www.investing.com/news/stock-market-news/asian-stocks-rise-as-ai-optimism-offsets-fresh-us-chipexport-curbs-5097437",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-21T03:12:04.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXNPEB6R07D_M.jpg"
+    },
+    {
+      "id": "6516534d25531266",
+      "title": "‘The Gilded Age’ Star Denée Benton on Peggy’s Boom Season, Making TV History and Saying Goodbye to One Showrunner After Season 4",
+      "excerpt": "Following the season finale, Benton also speaks on behind the scenes developments, namely departing co-showrunner Sonja Warfield’s impact and what excites her about season five co-showrunner Davita Scarlett following in",
+      "url": "https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-season-4-finale-peggy-denee-benton-interview-1236781192",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-21T03:11:34.000Z"
+    },
+    {
+      "id": "048d5368f01fbcff",
+      "title": "Oil rises as Iran tanker attacks fuel supply disruption concerns",
+      "excerpt": "Oil rises as Iran tanker attacks fuel supply disruption concerns",
+      "url": "https://www.investing.com/news/commodities-news/oil-rises-as-iran-tanker-attacks-fuel-supply-disruption-concerns-5097436",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-21T03:10:57.000Z",
+      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEI0Q0Z9_L.jpg"
+    },
+    {
+      "id": "d0b478fd96aea72c",
+      "title": "Lance Henriksen, Star of ‘Aliens,’ ‘Millennium,’ Dies at 86",
+      "excerpt": "Lance Henriksen, who played the android Bishop in the “Alien” franchise, starred in Fox’s cult hit series “Millennium” and played the police detective in the original “The Terminator,” died Dec. 17. He was 86. His obit",
+      "url": "https://variety.com/2026/film/news/lance-henriksen-dead-aliens-millennium-1236981004",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-21T03:07:35.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/1202156285.jpg"
+    },
+    {
+      "id": "a6c69f43aa15f26d",
+      "title": "Eurostar reports data breach, says no payment data exposed",
+      "excerpt": "Eurostar reports data breach, says no payment data exposed",
+      "url": "https://www.investing.com/news/stock-market-news/eurostar-reports-data-breach-says-no-payment-data-exposed-93CH-5097434",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-21T03:04:05.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXMPECBE0OL_M.jpg"
+    },
+    {
+      "id": "7e87f921dded32df",
+      "title": "Vanguard Australia names Renae Smith as new MD for Asia-Pacific",
+      "excerpt": "Vanguard Australia names Renae Smith as new MD for Asia-Pacific",
+      "url": "https://www.investing.com/news/stock-market-news/vanguard-australia-names-renae-smith-as-new-md-for-asiapacific-93CH-5097432",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-21T03:03:32.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXNPEB6U08A_M.jpg"
+    },
+    {
+      "id": "c5072f06d2a8b30f",
+      "title": "Deere executive sells $150,153 in company stock",
+      "excerpt": "Deere executive sells $150,153 in company stock",
+      "url": "https://www.investing.com/news/insider-trading-news/deere-executive-sells-150153-in-company-stock-93CH-5097431",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-21T03:00:55.000Z",
+      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM4510G_1200_L.jpg"
+    },
+    {
+      "id": "308ff17c674e3d0b",
+      "title": "‘The Gilded Age’ Bosses on Why Oscar and Enid Wouldn’t Adopt Marian’s Baby, Ada’s Heartbreak and Switching Showrunners for Season 5: ‘The Show Has Never Been Stronger’",
+      "excerpt": "SPOILER ALERT: This story contains plot details from “Break the Glass,” the Season 4 finale of “The Gilded Age,” now streaming on HBO Max. The sun has now set on another season of “The Gilded Age,” and true to an",
+      "url": "https://variety.com/2026/tv/news/the-gilded-age-season-4-finale-julian-fellowes-1236978163",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-21T03:00:00.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/TheGildedAge-finale-postmortem-Coon-Spector-Baranski-Nixon.jpg"
+    },
+    {
+      "id": "68d09611e60ee689",
+      "title": "‘The Gilded Age’ Finale: Showrunners Julian Fellowes and Sonja Warfield on Why They Chose to Tackle Racism and Unwed Pregnancy Amid Excitement of Statue of Liberty’s Arrival in Season 4",
+      "excerpt": "Fellowes and Warfield share why they chose to address unwed pregnancy with Marian and Larry, Agnes and Ada’s sibling dynamic, interracial dating, and the Statue of Liberty’s New York City arrival, among other topics in",
+      "url": "https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-season-4-finale-showrunners-interview-1236781169",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-21T03:00:00.000Z"
+    },
+    {
+      "id": "6678b2e403399548",
+      "title": "Lance Henriksen, Actor in ‘Aliens’ and ‘Millennium,’ Dies at 86",
+      "excerpt": "Deeply committed to his work, he also was memorable in ‘Pumpkinhead,’ ‘Near Dark,’ ‘Hard Target’ and lots more.",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/lance-henriksen-dead-aliens-millennium-1236781165",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-21T02:35:07.000Z"
+    },
+    {
+      "id": "440ab19cc45ad6fb",
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "excerpt": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
+      "source": "BBC News",
+      "category": "Science",
+      "publishedAt": "2026-12-21T02:09:25.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c420/live/d2640150-fcdc-11f1-8977-f7ac3af4bfe1.jpg"
+    },
+    {
+      "id": "07e44abd1b4fe77c",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "excerpt": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-21T02:03:04.000Z",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "45417980878c3894",
+      "title": "‘Harry Potter’ Actor Janet McTeer Says She’s ‘Deeply Supportive’ of the Trans Community Ahead of the Show’s Premiere: ‘It’s a Very Emotional Issue’",
+      "excerpt": "Janet McTeer, who plays Professor Minerva McGonagall in HBO’s forthcoming “Harry Potter” series, is speaking about her “support” for the transgender community ahead of the show’s premiere. J.K. Rowling, author of the",
+      "url": "https://variety.com/2026/tv/news/harry-potter-janet-mcteer-trans-community-support-1236980873",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-21T01:18:27.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/janet-mcteer_0.jpg"
+    },
+    {
+      "id": "6533b85e72a4e380",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "excerpt": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+      "source": "TechCrunch",
+      "category": "Technology",
+      "publishedAt": "2026-12-21T01:00:00.000Z"
+    },
+    {
+      "id": "d9a236ece9cf9a9b",
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "excerpt": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo",
+      "source": "BBC News",
+      "category": "Business",
+      "publishedAt": "2026-12-21T00:43:14.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b008/live/c9581a80-f96a-11f1-bfa6-13e94cc62d08.jpg"
+    },
+    {
+      "id": "b358558289475dd9",
+      "title": "‘Avengers: Doomsday’: Who Dies in the Marvel Blockbuster",
+      "excerpt": "But is anyone ever really dead in the MCU?",
+      "url": "https://www.hollywoodreporter.com/lists/avengers-doomsday-character-deaths-who-died",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-21T00:32:15.000Z"
+    },
+    {
+      "id": "5f9cc8c3dc6e155a",
+      "title": "We're optimistic about the new Spanish government",
+      "excerpt": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo",
+      "source": "BBC News",
+      "category": "Business",
+      "publishedAt": "2026-12-21T00:27:51.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9627/live/b3e943c0-fa07-11f1-9bd3-41cc38a77406.jpg"
+    },
+    {
+      "id": "e028f99509750bbc",
+      "title": "‘Young Sheldon’ Workers Are ‘Driving Ubers’ and ‘Losing Their Insurance’ Because of Hollywood’s Production Exodus, Says Annie Potts: ‘It’s Just Got to Change’",
+      "excerpt": "Annie Potts, who starred as Connie “Meemaw” Tucker on “Young Sheldon,” recently spoke with Entertainment Weekly about Hollywood’s production exodus and how it’s been affecting not only her but also her colleagues from",
+      "url": "https://variety.com/2026/tv/news/young-sheldon-losing-insurance-hollywoods-production-exodus-1236980801",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-21T00:19:47.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/GettyImages-1386337945.jpg"
+    },
+    {
+      "id": "81af09d7bad10ad6",
+      "title": "Cocaine addiction recovery like 'wakening from the dead'",
+      "excerpt": "Callum Whoriskey, who started drinking and taking drugs from the age of 15, shares his journey by posting videos on TikTok.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9300d9gdjqo",
+      "source": "BBC News",
+      "category": "Health",
+      "publishedAt": "2026-12-21T00:00:06.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/87ae/live/45ce8130-fa38-11f1-9bf3-3358e77b22d3.jpg"
+    },
+    {
+      "id": "b7eed46584dc4a02",
+      "title": "New York Cinema Hilariously Re-Creates ‘Avengers: Doomsday’ Post-Credits Scene After Disney Draws Backlash From Moviegoers",
+      "excerpt": "Fans were upset at the revelation that the official post-credits scene would be shown only at Infinity Vision screenings, so one theater came up with an alternative.",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/fake-avengers-doomsday-post-credits-scene-disney-backlash-1236781028",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-20T23:26:47.000Z"
+    },
+    {
+      "id": "e693751d8ace4c4b",
+      "title": "‘Real Housewives of Beverly Hills’ Star Bozoma Saint John Hospitalized After Falling 3 Stories During Honeymoon: ‘It’s a Miracle I Survived’",
+      "excerpt": "“Real Housewives of Beverly Hills” cast member Bozoma Saint John was hospitalized after falling three stories onto concrete, the reality star announced via Instagram on Sunday. The incident happened on the first day of",
+      "url": "https://variety.com/2026/tv/news/real-housewives-beverly-hills-bozoma-saint-john-hospitalized-1236980784",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-20T23:02:08.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2305196695.jpg"
     },
     {
       "id": "512035f33a2a9309",
@@ -42,36 +365,6 @@
       "category": "Health",
       "publishedAt": "2026-12-20T22:37:03.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fef4/live/3eec6b30-fad7-11f1-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "id": "4c3cfb769fdee2ae",
-      "title": "Vivmark residential director Neithercut sells $6.67M in stock",
-      "excerpt": "Vivmark residential director Neithercut sells $6.67M in stock",
-      "url": "https://www.investing.com/news/insider-trading-news/vivmark-residential-director-neithercut-sells-667m-in-stock-93CH-5097285",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-20T22:31:12.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg"
-    },
-    {
-      "id": "2a8dc106961b869a",
-      "title": "Pagaya director Tami Rosen sells $108,025 in company stock",
-      "excerpt": "Pagaya director Tami Rosen sells $108,025 in company stock",
-      "url": "https://www.investing.com/news/insider-trading-news/pagaya-director-tami-rosen-sells-108025-in-company-stock-93CH-5097284",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-20T22:30:55.000Z",
-      "imageUrl": "https://content-media.investing.com/news/Pagaya_800x533_L_1660804883.jpg"
-    },
-    {
-      "id": "e9bf718686d88eb0",
-      "title": "Pagaya CFO sells $8,904 in shares to cover taxes",
-      "excerpt": "Pagaya CFO sells $8,904 in shares to cover taxes",
-      "url": "https://www.investing.com/news/insider-trading-news/pagaya-cfo-sells-8904-in-shares-to-cover-taxes-93CH-5097276",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-20T22:15:57.000Z",
-      "imageUrl": "https://content-media.investing.com/news/Pagaya_800x533_L_1660804883.jpg"
     },
     {
       "id": "3d798263f60f7421",
@@ -112,26 +405,6 @@
       "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Marvel-Avengers-Doomsday.png"
     },
     {
-      "id": "26833338c6caf1d8",
-      "title": "SpaceX postpones Starship test flight over launchpad glitch",
-      "excerpt": "SpaceX postpones Starship test flight over launchpad glitch",
-      "url": "https://www.investing.com/news/stock-market-news/spacex-postpones-starship-test-flight-over-launchpad-issue-5097251",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-20T21:42:19.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ0FA_L.jpg"
-    },
-    {
-      "id": "6c60588f23d15ef5",
-      "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
-      "excerpt": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
-      "url": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5097254",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-20T21:20:03.000Z",
-      "imageUrl": "https://content-media.investing.com/news/LYNXNPEC1112Z_M.jpg"
-    },
-    {
       "id": "998e9911033b9622",
       "title": "US Senate passes new chip export controls",
       "excerpt": "The House could take up the bill on Monday.",
@@ -141,16 +414,6 @@
       "publishedAt": "2026-12-20T21:05:06.000Z"
     },
     {
-      "id": "cbe2c736825bd7e9",
-      "title": "Grace Meng reports Alphabet purchases and L3Harris sale",
-      "excerpt": "Grace Meng reports Alphabet purchases and L3Harris sale",
-      "url": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5097250",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-20T21:01:48.000Z",
-      "imageUrl": "https://content-media.investing.com/news/LYNXMPEE3N0KS_M.jpg"
-    },
-    {
       "id": "87b7933a5267b234",
       "title": "Why ‘Marshals’ Star Brecken Merrill Says It Doesn’t Feel Like He’s Playing Tate Dutton Anymore: “I Just Play Myself”",
       "excerpt": "The 18-year-old has been playing Luke Grimes' onscreen son since the first season of 'Yellowstone' in 2018.",
@@ -158,16 +421,6 @@
       "source": "The Hollywood Reporter",
       "category": "Entertainment",
       "publishedAt": "2026-12-20T20:56:58.000Z"
-    },
-    {
-      "id": "fa2cc906c8f7691e",
-      "title": "U.S. retirement savings has a diversification problem: Apollo’s Slok",
-      "excerpt": "U.S. retirement savings has a diversification problem: Apollo’s Slok",
-      "url": "https://www.investing.com/news/economy-news/us-retirement-savings-has-a-diversification-problem-apollos-slok-5097244",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-20T20:48:15.000Z",
-      "imageUrl": "https://content-media.investing.com/news/LYNXMPEBAN0PW_M.jpg"
     },
     {
       "id": "da12b302ba93be6b",
@@ -180,26 +433,6 @@
       "imageUrl": "https://variety.com/wp-content/uploads/2026/12/GF2_0338.jpg"
     },
     {
-      "id": "6f8ad0ad45965a00",
-      "title": "‘Avengers: Doomsday’ Box Office: All the Records Smashed in Opening Weekend",
-      "excerpt": "Marvel is once again flexing its box office dominance. “Avengers: Doomsday” has climbed to $975 million globally over opening weekend, including a historic $365 million in North America and $610 million overseas. Those",
-      "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-records-opening-weekend-1236980576",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-20T20:22:12.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD051_0c52dc.jpg"
-    },
-    {
-      "id": "c52646938361b812",
-      "title": "2027 internet outlook: Key themes and stocks to watch",
-      "excerpt": "2027 internet outlook: Key themes and stocks to watch",
-      "url": "https://www.investing.com/news/analyst-ratings/2027-internet-outlook-key-themes-and-stocks-to-watch-5097236",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-20T20:19:41.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEL85007_L.jpg"
-    },
-    {
       "id": "f7279ef8aa0d04e9",
       "title": "Denis Villeneuve Says He Doesn’t “Judge Filmmakers” Using AI, But Didn’t Use Technology in ‘Dune’ Films",
       "excerpt": "\"As long as it is a tool, an extension of human creativity, that’s OK. But if it replaces human creativity, then there’s a problem,\" the filmmaker said.",
@@ -209,54 +442,24 @@
       "publishedAt": "2026-12-20T20:18:16.000Z"
     },
     {
-      "id": "2c763ca3a06594b7",
-      "title": "Timothée Chalamet’s Anti-AI ‘SNL’ Speech Praised by Elizabeth Warren, Chuck Schumer and More: He Is ‘100% Correct’",
-      "excerpt": "Elizabeth Warren and Chuck Schumer are just a few of the politicians who have taken to social media in praise of Timothée Chalamet’s seemingly impromptu plea against artificial intelligence as he closed out his hosting",
-      "url": "https://variety.com/2026/tv/news/timothee-chalamets-ai-snl-speech-praised-elizabeth-warren-1236980724",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-20T20:17:19.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2309344349.jpg"
-    },
-    {
       "id": "f9a32893a9ad9fc4",
       "title": "'Dunesday' helps smash US box office record with $465m weekend",
       "excerpt": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
       "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo",
       "source": "BBC News",
-      "category": "Entertainment",
+      "category": "Business",
       "publishedAt": "2026-12-20T20:05:13.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9bf/live/a3c98520-fcb1-11f1-be28-a1b0fc90eb15.jpg"
     },
     {
-      "id": "e7eba1fd318681c7",
-      "title": "US Senate passes export-control legislation amid Nvidia concerns",
-      "excerpt": "US Senate passes export-control legislation amid Nvidia concerns",
-      "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-20T20:00:26.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ0EF_L.jpg"
-    },
-    {
       "id": "45daec1b264c4302",
       "title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
-      "excerpt": "The U.S. Senate passed a large package of health care policies and confirmed several of President Trump’s health nominees early Sunday morning",
+      "excerpt": "The U.S. Senate passed a large package of health care policies and confirmed several of President Trump’s health nominees early Sunday morning.",
       "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier",
       "source": "STAT",
       "category": "Health",
       "publishedAt": "2026-12-20T19:56:40.000Z",
       "imageUrl": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2307067333-1024x576.jpg"
-    },
-    {
-      "id": "93774fae40212c04",
-      "title": "‘SNL’ Makes Its French Debut With Political Jabs, Poop Jokes and Plenty of Profanity",
-      "excerpt": "Excuse my French! While Timothée Chalamet made headlines for dropping the F-bomb on “Saturday Night Live” during a fiery plea for AI guardrails, the show’s new French cousin debuted that same night on pay-TV channel",
-      "url": "https://variety.com/2026/tv/global/saturday-night-live-french-debut-political-jabs-profanity-1236980513",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-20T19:49:13.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/mail.google-2.jpg"
     },
     {
       "id": "f3ba23c58d8bf3ab",
@@ -268,45 +471,6 @@
       "publishedAt": "2026-12-20T19:47:50.000Z"
     },
     {
-      "id": "0a9aa966372ef978",
-      "title": "Republic Bancorp CEO acquires $46.3 million in class A shares",
-      "excerpt": "Republic Bancorp CEO acquires $46.3 million in class A shares",
-      "url": "https://www.investing.com/news/insider-trading-news/republic-bancorp-ceo-acquires-463-million-in-class-a-shares-93CH-5097229",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-20T19:45:54.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM4416N_1200_L.jpg"
-    },
-    {
-      "id": "07a591c20caf3aed",
-      "title": "Marvel Fans Push Back Against ‘Avengers: Doomsday’ Earning the MCU’s Lowest Rotten Tomatoes Score: ‘Don’t Believe These Critics’",
-      "excerpt": "Ask any Marvel fan going to see “Avengers: Doomsday” this weekend about their most exhilarating moviegoing experience, and you’ll find that the answer is almost a foregone conclusion. They’ll speak in the same cadence",
-      "url": "https://variety.com/2026/film/news/avengers-doomsday-marvel-fans-rotten-tomatoes-reactions-1236980603",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-20T19:23:22.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD055_0229ed.jpg"
-    },
-    {
-      "id": "9d227c00c50bb4dd",
-      "title": "The Joys of Flying (Semi) Private",
-      "excerpt": "As commercial travel becomes ever more inconvenient, what was once a luxury can save time, aggravation and, yes, even money — especially if you have a dog",
-      "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/joys-flying-semi-private-1236777756",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-20T19:00:00.000Z"
-    },
-    {
-      "id": "9a0ff1f3d50bcbb6",
-      "title": "Kat Dennings Says a Studio Exec Oversaw Her ‘Nick & Norah’s Infinite Playlist’ Costume Fitting to ‘Make Sure I Didn’t Look Too Fat’: ‘They Didn’t Want’ My ‘Upper Arms’ On Screen",
-      "excerpt": "“2 Broke Girls” star Kat Dennings recently revealed that while filming the 2008 rom-com “Nick & Norah’s Infinite Playlist,” a studio executive was “instructed” to oversee her wardrobe fitting to “make sure” the",
-      "url": "https://variety.com/2026/film/news/kat-dennings-nick-norahs-infinite-playlist-costume-fat-1236980610",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-20T18:49:40.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/MCDNIAN_EC056.jpg"
-    },
-    {
       "id": "d0a9a93edb0de0a7",
       "title": "The underrated pleasures of an internet radio",
       "excerpt": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
@@ -314,16 +478,6 @@
       "source": "TechCrunch",
       "category": "Technology",
       "publishedAt": "2026-12-20T18:34:00.000Z"
-    },
-    {
-      "id": "97c66cedf0bb501d",
-      "title": "‘Dune: Part Three’ Artisans Built a 300-Foot Sandworm in the Abu Dhabi Desert",
-      "excerpt": "Sandworms are back! As Denis Villeneuve’s “Dune” trilogy concludes, the filmmaker wanted the finale, “Dune: Part Three,” to feel completely new and fresh. That was his directive to the artisans. Production designer",
-      "url": "https://variety.com/2026/artisans/features/dune-3-300-foot-sandworm-1236978188",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-20T18:24:00.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/rev-1-DUN3-29530_High_Res_JPEG.jpeg"
     },
     {
       "id": "fe205cfc068569a4",
@@ -346,34 +500,6 @@
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "5bd7e76c2cb0a990",
-      "title": "Why Is Hollywood So Hot for Tech Villains?",
-      "excerpt": "From Elizabeth Holmes to Sam Bankman-Fried, the industry is finding sympathy for tech’s fallen titans. But how much humanizing is too much?",
-      "url": "https://www.hollywoodreporter.com/business/digital/hollywood-tech-villains-1236777612",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-20T18:00:00.000Z"
-    },
-    {
-      "id": "2ce0e7c6e48971ee",
-      "title": "Cynthia Nixon Discusses Her ‘Gilded Age’ Evolution",
-      "excerpt": "The actress shares her takes on the slow-burn HBO drama, her wish for one more season of 'And Just Like That...' and her new gig nominating judges.",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/cynthia-nixon-gilded-age-season-4-interview-1236780891",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-20T17:53:35.000Z"
-    },
-    {
-      "id": "e448c0eca2d64b84",
-      "title": "Willie Geist Delivers Emotional Goodbye to ‘Morning Joe’ After 20 Years: It’s ‘Not a Job, It’s a Life’",
-      "excerpt": "After nearly 20 years, Willie Geist has said goodbye to “Morning Joe” and his longtime MS Now colleagues, Joe Scarborough and Mika Brzezinski. “Everything good that’s happened in my life professionally started right",
-      "url": "https://variety.com/2026/tv/news/willie-geist-emotional-goodbye-morning-joe-20-years-1236980552",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-20T17:31:49.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2255582603.jpg"
-    },
-    {
       "id": "030052648d12f39b",
       "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
       "excerpt": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
@@ -381,16 +507,6 @@
       "source": "TechCrunch",
       "category": "Technology",
       "publishedAt": "2026-12-20T17:26:34.000Z"
-    },
-    {
-      "id": "a6d40a5b48eba4e4",
-      "title": "Box Office: ‘Avengers: Doomsday’ Assembles Second-Biggest Global Debut Ever With $975 Million",
-      "excerpt": "Now those are some heroic ticket sales. Disney and Marvel’s “Avengers: Doomsday” powered to $975 million worldwide in its first weekend of release, including a record-breaking $365 million in North America and $610",
-      "url": "https://variety.com/2026/film/box-office/avengers-doomsday-global-box-office-opening-second-biggest-1236980539",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-20T17:23:44.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD053_c1f83f-e1797785606358.jpg"
     },
     {
       "id": "d8fb209aed716d4b",
@@ -402,16 +518,6 @@
       "publishedAt": "2026-12-20T17:05:00.000Z"
     },
     {
-      "id": "cf4a8ad18a08ba82",
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "excerpt": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-20T17:05:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-88436405"
-    },
-    {
       "id": "2250bf3d6c91605d",
       "title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
       "excerpt": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
@@ -420,25 +526,6 @@
       "category": "Health",
       "publishedAt": "2026-12-20T17:02:00.000Z",
       "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2000+0+0/resize/3000x2000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F31%2F9c%2Fbf608b7641f39affce408d082313%2F00-lk-tryagain-promoimage-3000x2000.png"
-    },
-    {
-      "id": "2a73090f437adab7",
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "excerpt": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-20T16:45:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-87755380"
-    },
-    {
-      "id": "f820faa1ec2e3a76",
-      "title": "‘Avengers: Doomsday’ Scores Biggest Weekend Ever With $365M, Beating ‘Spider-Man: Brand New Day’",
-      "excerpt": "Along with setting the domestic box office record, the Marvel blockbuster delivered the second-best global debut ever. Meanwhile, 'Dune: Part Three' also drew audiences amid the buzzy Dunesday frame.",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-record-opening-spider-man-dune-1236780889",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-20T16:39:24.000Z"
     },
     {
       "id": "9fbc684402e29424",
@@ -737,15 +824,6 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/42f0/live/9c0d2f50-f96c-11f1-aa4a-73337801dd7a.jpg"
     },
     {
-      "id": "11bf3420142ab044",
-      "title": "Timothée Chalamet Calls for “Guardrails” on AI During ‘SNL’ Goodnights",
-      "excerpt": "\"Those that are actually in power with this thing, please put some guardrails on, if those are what the experts are saying, because we don't all want to f ing die,\" the Oscar nominee said.",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-guardrails-ai-snl-1236780876",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-20T06:18:55.000Z"
-    },
-    {
       "id": "bd4a71a668d5458e",
       "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
       "excerpt": "APOD: 2026 December 20 –… Solstice: A Year […]",
@@ -754,15 +832,6 @@
       "category": "Science",
       "publishedAt": "2026-12-20T05:05:00.000Z",
       "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=2048&h=2048&fit=clip"
-    },
-    {
-      "id": "3c0db66c71690705",
-      "title": "Timothée Chalamet Addresses Opera, Ballet Controversy in Buzzy ‘SNL’ Monologue as Michael B. Jordan, Tina Fey and Jason Momoa Make Cameos",
-      "excerpt": "Pete Davidson popped up in the cold open for a surprise appearance; he and Chalamet later reprised their viral SoundCloud rapper characters for a sketch.",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-snl-ballet-opera-michael-b-jordan-tina-fey-1236780797",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-20T04:53:58.000Z"
     },
     {
       "id": "3e287d2fa0b11f02",
@@ -902,16 +971,6 @@
       "imageUrl": "https://images.mktw.net/im-38168048"
     },
     {
-      "id": "8452ea08d8581fb9",
-      "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-      "excerpt": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
-      "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-19T19:31:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-771629"
-    },
-    {
       "id": "094ebe56e0adfafd",
       "title": "Wales' longest drought in 20 years comes to an end",
       "excerpt": "Parts of the country were under drought status for a total of 148 days.",
@@ -1020,16 +1079,6 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
-      "id": "b90502634573b200",
-      "title": "Our favorite Installer things of 2026",
-      "excerpt": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-19T13:00:00.000Z",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
       "id": "dd2302fa31cdbe20",
       "title": "Where did Nike go wrong? Retail analyst Matt Powell on how it lost its footing",
       "excerpt": "Nike once soared but has now lost its footing. NPR's Alina Selyukh talks to retail analyst Matt Powell of Spurwink River about where the sneaker company has gone wrong.",
@@ -1120,16 +1169,6 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5389/live/4a1d17b0-f970-11f1-bfa6-13e94cc62d08.jpg"
     },
     {
-      "id": "598bf1220b32be40",
-      "title": "Family of boy, 12, who died after cardiac arrests say they were 'let down at every point'",
-      "excerpt": "Harrison Angell-Chapman suffered multiple cardiac arrests days after going to his GP.",
-      "url": "https://www.bbc.co.uk/news/articles/crq5v5ddgn7wo",
-      "source": "BBC News",
-      "category": "Health",
-      "publishedAt": "2026-12-19T07:14:08.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3659/live/35898f60-fbc6-11f1-83aa-1be806eb3ef7.png"
-    },
-    {
       "id": "045d12b13917487f",
       "title": "Flat owners complain about 'unfair' service charges",
       "excerpt": "Emma Green, 33, says she has been given a backdated bill of more than £4,000.",
@@ -1196,15 +1235,6 @@
       "category": "Science",
       "publishedAt": "2026-12-19T03:21:02.000Z",
       "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg?w=1365"
-    },
-    {
-      "id": "167c705623fc5bd0",
-      "title": "Cybersecurity leaders are not alright",
-      "excerpt": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright",
-      "source": "TechCrunch",
-      "category": "Technology",
-      "publishedAt": "2026-12-19T02:45:00.000Z"
     },
     {
       "id": "9dd0d84b1735f53e",
@@ -1343,35 +1373,6 @@
       "category": "Lifestyle",
       "publishedAt": "2026-12-18T20:40:27.000Z",
       "imageUrl": "https://assets.bonappetit.com/photos/58a35448476e2c92337165d3/master/pass/bas-best-chicken-and-dumplings.jpg"
-    },
-    {
-      "id": "8c24564c4cd1c219",
-      "title": "Inside the AD100 Party at the Waldorf Astoria Residences New York",
-      "excerpt": "Design world luminaries gathered for a night of reminiscences, reunions, and revelry at the celebration toasting the 2027 AD100",
-      "url": "https://www.architecturaldigest.com/story/inside-the-ad100-party-at-the-waldorf-astoria-residences",
-      "source": "Architectural Digest",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-18T20:22:57.000Z",
-      "imageUrl": "https://media.architecturaldigest.com/photos/6b1c2aa7debc277e96de3c6e/master/pass/P4770869.JPG"
-    },
-    {
-      "id": "88d9a03ae2abb012",
-      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-      "excerpt": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the",
-      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies",
-      "source": "NASA",
-      "category": "Science",
-      "publishedAt": "2026-12-18T20:21:49.000Z",
-      "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg?w=2048"
-    },
-    {
-      "id": "fa59bd944155ae79",
-      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "excerpt": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "source": "CNBC",
-      "category": "Finance",
-      "publishedAt": "2026-12-18T19:54:20.000Z"
     }
   ]
 }
