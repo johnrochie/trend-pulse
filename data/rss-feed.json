@@ -1,8 +1,779 @@
 {
-  "updatedAt": "2026-12-23T00:15:04.350Z",
+  "updatedAt": "2026-12-23T11:16:35.123Z",
   "feedCount": 21,
   "itemCount": 140,
   "items": [
+    {
+      "id": "c2b0ffad165dff21",
+      "title": "Cyberoo H1 2026 slides: cybersecurity revenue jumps 29%, net loss hits",
+      "excerpt": "Cyberoo H1 2026 slides: cybersecurity revenue jumps 29%, net loss hits",
+      "url": "https://www.investing.com/news/company-news/cyberoo-h1-2026-slides-cybersecurity-revenue-jumps-29-net-loss-hits-93CH-5102095",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-23T11:05:32.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXMPEM3C1A3_1200_L.jpg"
+    },
+    {
+      "id": "90e17eb5acce9407",
+      "title": "ME Therapeutics to present CAR therapy data at SITC 2027",
+      "excerpt": "ME Therapeutics to present CAR therapy data at SITC 2027",
+      "url": "https://www.investing.com/news/company-news/me-therapeutics-to-present-car-therapy-data-at-sitc-2027-93CH-5102094",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-23T11:04:45.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXMPEM1P0ZM_1200_L.jpg"
+    },
+    {
+      "id": "849382b21b75a3ec",
+      "title": "ATCO, Emera and Canadian Utilities set shareholder votes for January",
+      "excerpt": "ATCO, Emera and Canadian Utilities set shareholder votes for January",
+      "url": "https://www.investing.com/news/company-news/atco-emera-and-canadian-utilities-set-shareholder-votes-for-january-93CH-5102092",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-23T11:04:43.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXMPEM5H10K_1200_L.jpg"
+    },
+    {
+      "id": "c7e2dabf02133590",
+      "title": "Solidion Technology completes Expion Energy battery unit acquisition",
+      "excerpt": "Solidion Technology completes Expion Energy battery unit acquisition",
+      "url": "https://www.investing.com/news/company-news/solidion-technology-completes-expion-energy-battery-unit-acquisition-93CH-5102093",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-23T11:04:43.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXMPEM3S13F_1200_L.jpg"
+    },
+    {
+      "id": "8d4aabec5a9ffcf1",
+      "title": "MediciNova ALS drug trial misses primary endpoint in phase study",
+      "excerpt": "MediciNova ALS drug trial misses primary endpoint in phase study",
+      "url": "https://www.investing.com/news/company-news/medicinova-als-drug-trial-misses-primary-endpoint-in-phase-study-93CH-5102091",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-23T11:04:42.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXMPEM3G1AZ_1200_L.jpg"
+    },
+    {
+      "id": "f0c317b96f7c7055",
+      "title": "Robo.ai unit wins first international auto supply deal",
+      "excerpt": "Robo.ai unit wins first international auto supply deal",
+      "url": "https://www.investing.com/news/company-news/roboai-unit-wins-first-international-auto-supply-deal-93CH-5102090",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-23T11:04:40.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXMPEM18123_1200_L.jpg"
+    },
+    {
+      "id": "0aabc11c9905ec76",
+      "title": "Solaris Resources fell 52% after InvestingPro’s overvalued warning",
+      "excerpt": "Solaris Resources fell 52% after InvestingPro’s overvalued warning",
+      "url": "https://www.investing.com/news/investment-ideas/solaris-resources-fell-52-after-investingpros-overvalued-warning-93CH-5102087",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-23T11:02:59.000Z",
+      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg"
+    },
+    {
+      "id": "0a53517d9652162a",
+      "title": "US stock futures steady before inflation data; AI worries in focus",
+      "excerpt": "US stock futures steady before inflation data; AI worries in focus",
+      "url": "https://www.investing.com/news/economy-news/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus-5102071",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-23T11:00:54.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBM0R4_L.jpg"
+    },
+    {
+      "id": "5b842c5bb4e62656",
+      "title": "Major chip-gear makers facing revenue risks from tighter US curbs on China",
+      "excerpt": "Major chip-gear makers facing revenue risks from tighter US curbs on China",
+      "url": "https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5101454",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-23T11:00:40.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBL1S3_L.jpg"
+    },
+    {
+      "id": "5b8ca81859e703bd",
+      "title": "New US chip bill threatens to widen tech war pain to suppliers, allies",
+      "excerpt": "New US chip bill threatens to widen tech war pain to suppliers, allies",
+      "url": "https://www.investing.com/news/stock-market-news/analysisnew-us-chip-bill-threatens-to-widen-tech-war-pain-to-suppliers-allies-5101451",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-23T11:00:24.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBL1RV_L.jpg"
+    },
+    {
+      "id": "a136f0a9e227166b",
+      "title": "These Are the Best Radio Frequency Devices to Stimulate Collagen Production",
+      "excerpt": "From smoothing fine lines to boosting elasticity, at-home radio frequency devices are the easiest way to stimulate collagen—without ever visiting the derm.",
+      "url": "https://www.vogue.com/article/best-radio-frequency-devices",
+      "source": "Vogue",
+      "category": "Lifestyle",
+      "publishedAt": "2026-12-23T11:00:00.000Z",
+      "imageUrl": "https://assets.vogue.com/photos/68a394fb683b62a9d84dc004/master/pass/GS11943899.jpg"
+    },
+    {
+      "id": "d5bc29c6a0e36840",
+      "title": "Vogue Editor’s Pick Their Favorite Street Style Photo of 2026",
+      "excerpt": "Our favorite street style photos from 2026 include Emma Corrin and Alessandra Michele.",
+      "url": "https://www.vogue.com/article/vogue-editors-pick-their-favorite-street-style-photo-of-2026",
+      "source": "Vogue",
+      "category": "Lifestyle",
+      "publishedAt": "2026-12-23T11:00:00.000Z",
+      "imageUrl": "https://assets.vogue.com/photos/6ac68f04d86b448a55e58b5b/master/pass/ParisFashionWeek_SS27_streetstyle_day9_philoh_11.jpg"
+    },
+    {
+      "id": "8c0cef6f03bb20f2",
+      "title": "8 Vogue Editors on the Dream Airbnbs They Have Wishlisted",
+      "excerpt": "Planning a trip? Peruse our wishlist first: From Mexico City to the Mediterranean, Vogue editors share their all-time dream Airbnbs.",
+      "url": "https://www.vogue.com/article/vogue-editors-dream-airbnbs",
+      "source": "Vogue",
+      "category": "Lifestyle",
+      "publishedAt": "2026-12-23T11:00:00.000Z",
+      "imageUrl": "https://assets.vogue.com/photos/6a066eb48c782357f3eee4c4/master/pass/3f948c66-eb3d-45cd-9c40-d6338d4c91ed.jpg"
+    },
+    {
+      "id": "26a30abc306eb8ba",
+      "title": "10 Iconic ’90s Airport Outfits to Re-create",
+      "excerpt": "Style tips to steal from the decade’s chicest travelers.",
+      "url": "https://www.vogue.com/article/90s-airport-outfits",
+      "source": "Vogue",
+      "category": "Lifestyle",
+      "publishedAt": "2026-12-23T11:00:00.000Z",
+      "imageUrl": "https://assets.vogue.com/photos/6b232d0a54d3c1c11453d219/master/pass/121626_90scelebairportoutfits.jpg"
+    },
+    {
+      "id": "44e11601101ab263",
+      "title": "3 Ways To Fête The Season—With Free People",
+      "excerpt": "From Chateau Marmont, to Badrutt’s Palace, to The Carlyle, spend New Year's Eve with these party-ready looks.",
+      "url": "https://www.vogue.com/article/free-people-holiday-outfit-ideas",
+      "source": "Vogue",
+      "category": "Lifestyle",
+      "publishedAt": "2026-12-23T11:00:00.000Z",
+      "imageUrl": "https://assets.vogue.com/photos/6ab13e758ad43a0334b23fae/master/pass/LondonFashionweek_SS27_streetstyle_day3_philoh_03.jpg"
+    },
+    {
+      "id": "dd5a5ffce74eedb2",
+      "title": "SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat",
+      "excerpt": "Artificial intelligence plus physical robotics is going to be responsible for 40% of the world’s gross domestic product by 2040 and generate around $25 trillion in profits is the sensational forecast by the founder and",
+      "url": "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-23T10:58:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-32056637"
+    },
+    {
+      "id": "80931ce7ed2fca1e",
+      "title": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
+      "excerpt": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
+      "url": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-23T10:53:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-19141656"
+    },
+    {
+      "id": "3f473db9be9bde8c",
+      "title": "This $99 phone has a vibe-codable OS",
+      "excerpt": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to",
+      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-23T10:39:56.000Z",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "76aeb9fbba6ae3ed",
+      "title": "Pet owners given more information on vet costs as reforms kick in",
+      "excerpt": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
+      "source": "BBC News",
+      "category": "Business",
+      "publishedAt": "2026-12-23T10:39:00.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg"
+    },
+    {
+      "id": "73329b85040aeb1d",
+      "title": "Travis Scott teases GTA 6 music video with Lucia actress",
+      "excerpt": "Travis Scott has teased a video for his GTA 6 track, featuring the actress who plays lead role Lucia.",
+      "url": "https://www.bbc.co.uk/news/articles/cwdrrj4pyg4yo",
+      "source": "BBC News",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T10:38:28.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3001/live/73cabfd0-febc-11f1-b629-6b90790b66f4.jpg"
+    },
+    {
+      "id": "c80e0f56abefaed3",
+      "title": "Dozens killed in second deadly mudslide in Peru in a week",
+      "excerpt": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo",
+      "source": "BBC News",
+      "category": "Science",
+      "publishedAt": "2026-12-23T10:18:51.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "id": "881238c387a632cd",
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "excerpt": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-23T10:15:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-81259084"
+    },
+    {
+      "id": "14d8eed0ad58b819",
+      "title": "‘Gondhal’ Review: India’s Beguiling Oscar Submission Follows an Overnight Ritual",
+      "excerpt": "With the winding 24-minute opening shot of “Gondhal,” director Santosh Davakhar displays remarkable aesthetic fortitude, through which the tonal inelegance of his debut feature begins to cohere in surprising ways. The",
+      "url": "https://variety.com/2026/film/news/gondhal-review-1236976010",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T10:08:42.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/still-03-gondhal-performance.avif"
+    },
+    {
+      "id": "a0fad514dae86442",
+      "title": "Women are becoming grandmothers later. What that means for families",
+      "excerpt": "New research finds older grandmotherhood can mean less time to help care for grandkids and share family history. It's happening as more families rely on grandparents to avoid expensive childcare.",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare",
+      "source": "NPR",
+      "category": "Health",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3832x5109+0+0/resize/3832x5109!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F71%2F47%2F69fe4b914e249d6c72234de4a0e7%2Fimg-5926.jpg"
+    },
+    {
+      "id": "81c97c153d30f7b8",
+      "title": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
+      "excerpt": "A new survey finds most parents are uncomfortable with AI toys claiming to be their child's friend and confidante. Meanwhile, New York and California have already suspended sales of such toys.",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
+      "source": "NPR",
+      "category": "Health",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/9504x6336+0+0/resize/9504x6336!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F69%2Ff3%2Fc98f86254e76a50bcabf12b209e5%2Fdsc07249.jpeg"
+    },
+    {
+      "id": "dcbce925460ffe2e",
+      "title": "Before patients can get psychedelics, the DEA has to relax its regulations",
+      "excerpt": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain.",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
+      "source": "NPR",
+      "category": "Health",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb0%2F24%2F7916ac214b89b0c171e17c3dca97%2Fgettyimages-2198739378.jpg"
+    },
+    {
+      "id": "e4a09f219e5b5ba2",
+      "title": "Retired MLB star Clay Buchholz relists his Texas megamansion for a reduced $10.5 million",
+      "excerpt": "Former MLB star Clay Buchholz has renewed his efforts to effort to move his waterfront mansion in Austin, Texas, offering the property for $10.25 million after more than two years of trying to sell.",
+      "url": "https://www.marketwatch.com/story/retired-mlb-star-clay-buchholz-relists-his-texas-megamansion-for-a-reduced-10-5-million-8941c2d7?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-23T09:59:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-69378103"
+    },
+    {
+      "id": "c0e4795252a06071",
+      "title": "The S&P 500 would be trading at 3,290 — if you take out all Fed decision days",
+      "excerpt": "The S&P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days, and the trading day before, were removed.",
+      "url": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-23T09:59:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-21330584"
+    },
+    {
+      "id": "fa92e49588a784e7",
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "excerpt": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
+      "source": "BBC News",
+      "category": "Business",
+      "publishedAt": "2026-12-23T09:57:01.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg"
+    },
+    {
+      "id": "ba70820ef1531d1e",
+      "title": "CDC unveils plan to regain measles eliminations status in the U.S.",
+      "excerpt": "CDC announced a plan to regain measles elimination status in the U.S. Public health experts say the plan is encouraging but comes a little late in the resurgence of the virus.",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6089087/cdc-unveils-plan-to-regain-measles-eliminations-status-in-the-u-s",
+      "source": "NPR",
+      "category": "Health",
+      "publishedAt": "2026-12-23T09:41:55.000Z",
+      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6089087"
+    },
+    {
+      "id": "c9653cf9f09baf6b",
+      "title": "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S.",
+      "excerpt": "“Not only is this risky for Japan, but also its system has global reverberations,” writes STAT Lab Dish columnist Paul Knoepfler.",
+      "url": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk",
+      "source": "STAT",
+      "category": "Health",
+      "publishedAt": "2026-12-23T09:30:00.000Z",
+      "imageUrl": "https://www.statnews.com/wp-content/uploads/2026/12/LabDish_Frame_-risky-experiment-1024x576.jpg"
+    },
+    {
+      "id": "03823e616f851c81",
+      "title": "Opinion: Your AI remembers your health history. Can you take it with you?",
+      "excerpt": "Your AI remembers your health history. You should be able to take it with you, writes Kenneth D. Mandl.",
+      "url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai",
+      "source": "STAT",
+      "category": "Health",
+      "publishedAt": "2026-12-23T09:30:00.000Z",
+      "imageUrl": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_606224308-1024x576.jpeg"
+    },
+    {
+      "id": "ba8beb53d00f4d9d",
+      "title": "Alan Behm had health insurance through his truck driving job. It failed him when he needed it most",
+      "excerpt": "Despite having health insurance, a Minnesota couple lost their savings, inheritance, and retirement plans to medical debt.",
+      "url": "https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series",
+      "source": "STAT",
+      "category": "Health",
+      "publishedAt": "2026-12-23T09:30:00.000Z",
+      "imageUrl": "https://www.statnews.com/wp-content/uploads/2026/12/haley-friesen-stat-lowry-02-74a0093-review-1024x576.jpg"
+    },
+    {
+      "id": "41f5a24af4d48592",
+      "title": "3 numbers to watch in the struggle against chronic disease",
+      "excerpt": "Robert F. Kennedy Jr. has two more years to press his promise to end the chronic disease epidemic.",
+      "url": "https://www.statnews.com/2026/12/23/chronic-disease-trends-2027-key-metrics-3-to-watch",
+      "source": "STAT",
+      "category": "Health",
+      "publishedAt": "2026-12-23T09:30:00.000Z",
+      "imageUrl": "https://www.statnews.com/wp-content/uploads/2026/12/3towatch-chronicillness-1024x576.jpg"
+    },
+    {
+      "id": "c524f69717ac1ced",
+      "title": "STAT’s most memorable photos of 2026",
+      "excerpt": "This is certainly the first year that a STAT photographer has documented a small business owner dressed as a chicken in a bikini. Check out our most memorable photos of…",
+      "url": "https://www.statnews.com/2026/12/23/2026-photos-of-the-year-stat-news",
+      "source": "STAT",
+      "category": "Health",
+      "publishedAt": "2026-12-23T09:30:00.000Z",
+      "imageUrl": "https://www.statnews.com/wp-content/uploads/2026/12/05-20260216-STAT-Plotkin18-1024x576.jpg"
+    },
+    {
+      "id": "037e5eb888f2a904",
+      "title": "Final supermoon of 2026 to brighten UK skies tonight",
+      "excerpt": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.",
+      "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o",
+      "source": "BBC News",
+      "category": "Science",
+      "publishedAt": "2026-12-23T09:18:38.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1b8/live/e1234b20-ee35-11f1-9d3a-1beaa81e5006.jpg"
+    },
+    {
+      "id": "23201e3c55021b6f",
+      "title": "Nobody Wore Denim Quite Like Clint Eastwood",
+      "excerpt": "From the spaghetti Westerns that made him a star to his final appearance on screen, Clint Eastwood had a lifelong affinity for America's most democratic fabric.",
+      "url": "https://www.vogue.com/article/the-enduring-cool-of-clint-eastwoods-denim-2026-12-23",
+      "source": "Vogue",
+      "category": "Lifestyle",
+      "publishedAt": "2026-12-23T09:05:18.000Z",
+      "imageUrl": "https://assets.vogue.com/photos/6b2b38625264b3caee7ad916/master/pass/GettyImages-524192136.jpg"
+    },
+    {
+      "id": "3c60377747d8ea4d",
+      "title": "12 International Series to Binge-Watch Over the Holidays",
+      "excerpt": "Enjoy some holiday downtime with this sampling of the best international series on streaming, including an ice-cold Nordic Noir, an anime epic, and an unclassifiable Spanish series from the 'La Bola Negra' duo.",
+      "url": "https://www.hollywoodreporter.com/lists/international-series-binge-watch-holidays-2026-2027",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T09:00:00.000Z"
+    },
+    {
+      "id": "f4d6fd28400e6219",
+      "title": "Tributes paid after death of Robert Bell, founding member of The Blue Nile",
+      "excerpt": "The musician and songwriter co-founded the Glasgow band whose Tinseltown in the Rain is associated with the city.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy443eqk4y0o",
+      "source": "BBC News",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T08:56:31.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44e8/live/263b62b0-fe9e-11f1-a986-a1980be45793.jpg"
+    },
+    {
+      "id": "c5c1e6269eb625af",
+      "title": "Bollywood Star Govinda Confirmed for ‘Alliance’ Season 2 as Prime Video Unveils First Look (EXCLUSIVE)",
+      "excerpt": "Prime Video has confirmed Bollywood star Govinda for the second season of its daily Indian reality series “Alliance” and unveiled a first look at the actor in the show ahead of its Jan. 14 premiere. Govinda is the first",
+      "url": "https://variety.com/2026/tv/news/govinda-alliance-season-2-first-look-1236983512",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T08:16:59.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Govinda-Alliance.jpg"
+    },
+    {
+      "id": "0d339e3430ac02cd",
+      "title": "A$AP Rocky Chanel-ifies Christmas Dressing",
+      "excerpt": "From candy cane stripes to a double-C-emblazoned scarf, A$AP Rocky puts a Matthieu Blazy-approved spin on festive dressing.",
+      "url": "https://www.vogue.com/article/asap-rocky-chanel-ifies-christmas-dressing-2026-12-23",
+      "source": "Vogue",
+      "category": "Lifestyle",
+      "publishedAt": "2026-12-23T08:12:49.000Z",
+      "imageUrl": "https://assets.vogue.com/photos/6b2b823fb9100fa5afd06838/master/pass/BGUS_3766024_001.jpg"
+    },
+    {
+      "id": "c4fb9c6aab70c59d",
+      "title": "Clint Eastwood Was the Rare Hollywood Bipartisan — Until He Wasn’t",
+      "excerpt": "It can be easy to forget, but Eastwood managed to win the favor of Republicans and Democrats for decades. Then something changed.",
+      "url": "https://www.hollywoodreporter.com/news/general-news/clint-eastwood-political-views-movies-democrat-republican-1236782999",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T08:00:21.000Z"
+    },
+    {
+      "id": "3c859c054757caba",
+      "title": "Donald Trump Pays Tribute to Clint Eastwood By Resharing His Infamous Empty Chair Speech",
+      "excerpt": "Donald Trump is remembering Clint Eastwood, the Hollywood icon who died Dec. 22 at 96 years old, albeit not in the traditional way. The U.S. president took to his Truth Social page Tuesday night to share a clip of",
+      "url": "https://variety.com/2026/film/news/donald-trump-clint-eastwood-death-1236983393",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T06:34:32.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/The-U.S.-Hosts-The-G20-Leaders-Summit-In-Doral-Florida-CinemaCon-2015-CinemaCon-And-Warner-Bros.-Pictures-Present-The-Legend-Of-Cinema-Luncheon-A-Salute-To-Clint-Eastwood-1000.jpg"
+    },
+    {
+      "id": "53851c3848014086",
+      "title": "We dreamed of a baby this Christmas - but I'll be leaving a wrapped blanket under the tree",
+      "excerpt": "Kacey Lukins says her dream of having a baby this year was \"ripped away\" by her eighth miscarriage.",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2x24j1y1o",
+      "source": "BBC News",
+      "category": "Health",
+      "publishedAt": "2026-12-23T06:32:54.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0946/live/7962d4f0-feb2-11f1-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "id": "1eae5f7a312883aa",
+      "title": "Cost of living squeeze hitting foodbank donations",
+      "excerpt": "Foodbank bosses in Worthing and Uckfield say they have seen fewer donations and higher demand.",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o",
+      "source": "BBC News",
+      "category": "Business",
+      "publishedAt": "2026-12-23T06:09:08.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fe7/live/59fd1ac0-fe04-11f1-8035-77e944f4cbcf.jpg"
+    },
+    {
+      "id": "33d4ebc6689e6011",
+      "title": "Christmas Eve supermoon set to light up sky",
+      "excerpt": "December’s full Moon, known as the Cold Moon, will reach peak fullness at 01:28 in the morning in the UK on Christmas Eve.",
+      "url": "https://www.bbc.co.uk/news/videos/cw62pm50vpl6o",
+      "source": "BBC News",
+      "category": "Science",
+      "publishedAt": "2026-12-23T06:06:07.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/081c/live/78e2b490-f7c4-11f1-a11e-7d1d67700488.jpg"
+    },
+    {
+      "id": "2bf1bdf5a93102fe",
+      "title": "Mistletoe claims world record for its super-sized genome",
+      "excerpt": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order.",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo",
+      "source": "BBC News",
+      "category": "Science",
+      "publishedAt": "2026-12-23T06:00:05.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7131/live/021d8bf0-f940-11f1-8195-9b194497d3ab.jpg"
+    },
+    {
+      "id": "ec522ad90d7ffbfc",
+      "title": "Kevin McKidd 'back where it began' for new gang drama The Young Team",
+      "excerpt": "The actor made his film debut 30 years ago in Small Faces - now he's returned to Scotland to film a new BBC series.",
+      "url": "https://www.bbc.co.uk/news/articles/c64ggl8r3z20o",
+      "source": "BBC News",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T05:58:09.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/979b/live/1cd0b070-fe55-11f1-ba8e-a9e6b7c2da96.jpg"
+    },
+    {
+      "id": "e2db393aaf10e081",
+      "title": "Clint Eastwood Was the Last of the Hollywood Demigods",
+      "excerpt": "He was a movie star and an icon, a hero and an antihero. He was a director, a mythmaker, a Hollywood player and a ruthlessly independent outsider. He arrived just as the studio system was fading, yet he probably did",
+      "url": "https://variety.com/2026/film/columns/clint-eastwood-dead-tribute-director-hollywood-demigods-1236983446",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T05:53:27.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2021/09/Clint-Eastwood-The-Good-The-Bad-and-The-Ugly.jpg"
+    },
+    {
+      "id": "e4a3240859d221a1",
+      "title": "The Most-Read Vogue Business Stories of 2026",
+      "excerpt": "Ferritin face, fashion schools, trend predictions, and the rise of Gen Alpha: here’s what Vogue Business readers clicked on this year.",
+      "url": "https://www.vogue.com/article/the-most-read-vogue-business-stories-of-2026",
+      "source": "Vogue",
+      "category": "Lifestyle",
+      "publishedAt": "2026-12-23T05:30:00.000Z",
+      "imageUrl": "https://assets.vogue.com/photos/6b2a5f0e43efbf26d79f9392/master/pass/-story%20(4).jpg"
+    },
+    {
+      "id": "6b13a8a472af2f37",
+      "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
+      "excerpt": "After starting out as 6'4\" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.",
+      "url": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego",
+      "source": "BBC News",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T05:21:15.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae51/live/b2cb4150-fe80-11f1-903c-8ff8f294da8d.jpg"
+    },
+    {
+      "id": "786ec013e4770ed8",
+      "title": "Clint Eastwood Remembered by Hollywood Following His Death at 96: “One of the Greatest Filmmakers and Stars of All Time”",
+      "excerpt": "The prolific actor and four-time Oscar-winning director died Tuesday.",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-dead-tributes-hollywood-reactions-1236782675",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T05:09:00.000Z"
+    },
+    {
+      "id": "988c4b7e1b974968",
+      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+      "excerpt": "APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7",
+      "source": "NASA",
+      "category": "Science",
+      "publishedAt": "2026-12-23T05:05:00.000Z",
+      "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png?w=1500&h=2048&fit=clip"
+    },
+    {
+      "id": "39f879d53a526b2a",
+      "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
+      "excerpt": "Peers remember Eastwood's prolific career spanning seven decades – and his friendship behind the scenes.",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
+      "source": "BBC News",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T04:51:32.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d327/live/50eff320-febe-11f1-b629-6b90790b66f4.jpg"
+    },
+    {
+      "id": "9dc989d4fc734f40",
+      "title": "From the Archives: On Set With Clint Eastwood",
+      "excerpt": "“Cool Clint,” by Georgina Howell, was originally published in the February 1993 issue of Vogue.",
+      "url": "https://www.vogue.com/article/from-the-archives-on-set-with-clint-eastwood-vogue-october-1993",
+      "source": "Vogue",
+      "category": "Lifestyle",
+      "publishedAt": "2026-12-23T04:45:16.000Z",
+      "imageUrl": "https://assets.vogue.com/photos/6b2b4f7af9d36d4b0ab86a6a/master/pass/CN00164974_largeNoWatermark.jpg"
+    },
+    {
+      "id": "59c3f84f401ee183",
+      "title": "Charli XCX on Sky Ferreira Songwriting Claims: “Hurtful and Destructive”",
+      "excerpt": "\"I take songwriting credits seriously and have always tried to be fair and thorough in these conversations,\" Charli wrote on Tuesday.",
+      "url": "https://www.hollywoodreporter.com/music/music-industry-news/charli-xcx-sky-fereirra-claims-wuthering-heights-1236782803",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T04:38:09.000Z"
+    },
+    {
+      "id": "f48bd57c60bee0ca",
+      "title": "Lily Collins hints Emily in Paris could return after final series",
+      "excerpt": "After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season.",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkg3pj5157o",
+      "source": "BBC News",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T04:06:40.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3be1/live/488bdf10-fdff-11f1-b16b-6d56b4275ee4.png"
+    },
+    {
+      "id": "0060ff66f648aef5",
+      "title": "Charli xcx Denies Sky Ferreira’s Claims Over ‘Chains of Love’ Song Origins: ‘It’s Hurtful and Destructive’",
+      "excerpt": "Charli xcx and Sky Ferreira engaged in a back-and-forth on Tuesday over original credits for the former’s “Wuthering Heights” soundtrack, with each party laying claim to the song “Chains of Love.” The dispute originated",
+      "url": "https://variety.com/2026/music/news/charli-xcx-denies-sky-ferreira-claims-chains-of-love-origin-1236983367",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T03:57:59.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/charli-sky.jpg"
+    },
+    {
+      "id": "5e26065c19210e18",
+      "title": "Severe weather threatens busy US holiday travel",
+      "excerpt": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o",
+      "source": "BBC News",
+      "category": "Science",
+      "publishedAt": "2026-12-23T03:45:09.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/611b/live/91704330-fe48-11f1-8cef-45f1626873d5.jpg"
+    },
+    {
+      "id": "89df693891c7f071",
+      "title": "Inside ‘Timberlake’: How Fisher Stevens Convinced Justin Timberlake to Open Up About Britney Spears, Janet Jackson and His Most Private Experiences",
+      "excerpt": "Before he first worked with him, Fisher Stevens admittedly didn’t care for Justin Timberlake. He had seen him in “The Social Network” and “Inside Llewyn Davis” and was impressed by his acting skills, but that’s about as",
+      "url": "https://variety.com/2026/music/news/timberlake-director-justin-trust-sexual-abuse-dui-1236983147",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T03:45:00.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Timberlake.MAIN_.jpg"
+    },
+    {
+      "id": "66354bd7371a006c",
+      "title": "Steven Spielberg Pays Tribute to “My Pal” Clint Eastwood: “He Made Some of the Best Movies of the Past 55 Years”",
+      "excerpt": "The pair produced the Oscar-nominated World War II dramas ‘Flags of Our Fathers’ and ‘Letters From Iwo Jima.’",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/steven-spielberg-remembers-clint-eastwood-tribute-1236782792",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T03:37:13.000Z"
+    },
+    {
+      "id": "678f34d2c16a2ad0",
+      "title": "Clint Eastwood’s 15 Most Memorable Films",
+      "excerpt": "'The Good, the Bad and the Ugly,' 'Unforgiven' and 'Million Dollar Baby' are among the best films of the actor-director-producer's career.",
+      "url": "https://www.hollywoodreporter.com/lists/clint-eastwood-most-memorable-films",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T03:06:46.000Z"
+    },
+    {
+      "id": "3213835ce3b1cda1",
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "excerpt": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o",
+      "source": "BBC News",
+      "category": "Business",
+      "publishedAt": "2026-12-23T03:03:02.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "id": "4353e409fc883160",
+      "title": "Clint Eastwood Dies: Tributes From Spielberg, Schwarzenegger, Hilary Swank and More Praise ‘One of the Greatest Stars of All Time’",
+      "excerpt": "Hollywood is paying tribute to legendary director and actor Clint Eastwood, who died Tuesday at the age of 96. Arnold Schwarzenegger, a longtime friend of Eastwood, shared that before he “ever set foot in America, I",
+      "url": "https://variety.com/2026/film/news/clint-eastwood-dies-tributes-spielberg-schwarzenegger-1236983371",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T02:56:45.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/11/Clint-Eastwood-The-Good-The-Bad-and-the-Ugly.jpg"
+    },
+    {
+      "id": "060682ad8d93a3d1",
+      "title": "Actor and Director Clint Eastwood Has Died at 96",
+      "excerpt": "Clint Eastwood, the Oscar-winning director and producer whose body of work left an indelible mark on American culture, died on Tuesday at his Carmel, California, home, according to a statement from his family",
+      "url": "https://www.vogue.com/slideshow/clint-eastwood-vintage-pictures",
+      "source": "Vogue",
+      "category": "Lifestyle",
+      "publishedAt": "2026-12-23T02:41:40.000Z",
+      "imageUrl": "https://assets.vogue.com/photos/6b2b348a42eaafc7ce91148a/master/pass/1151213368"
+    },
+    {
+      "id": "05f87278a6aca55c",
+      "title": "In pictures: Clint Eastwood's life on screen and off",
+      "excerpt": "See images from his most famous films and a life that took him from the Oscars to the White House.",
+      "url": "https://www.bbc.co.uk/news/articles/cly2nxk1dxgo",
+      "source": "BBC News",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T02:35:21.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0e9e/live/d6a41d10-fe7e-11f1-bcda-35d98c13ee31.jpg"
+    },
+    {
+      "id": "a66581ef0525564d",
+      "title": "Clint Eastwood: The Man With No Name who became a giant of American cinema",
+      "excerpt": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
+      "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o",
+      "source": "BBC News",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T02:27:39.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea80/live/0cf7f900-fea6-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "id": "af39e0f386c055e9",
+      "title": "Clint Eastwood’s Career in Photos: From ‘Fistful of Dollars,‘ ’Dirty Harry’ and More",
+      "excerpt": "Across eight decades, from the 1950s to the 2020s, Clint Eastwood — who died Tuesday at the age of 96 — played some of the most macho and memorable characters on screen. From The Man With No Name to “Dirty” Henry",
+      "url": "https://variety.com/lists/clint-eastwood-career-photos-fistful-of-dollars-dirty-harry",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T02:16:42.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2022/11/ClintEastwood1.jpg"
+    },
+    {
+      "id": "ece997b43ae6b34f",
+      "title": "Starz, MGM+, AMC+ and More Streamers Down to $1.99/Month With This Prime Video Deal",
+      "excerpt": "Just in time for the holiday break, Amazon is slashing prices on dozens of streaming services as part of Prime Video’s annual Digital Deals Week, which runs from Dec. 22 through Jan. 2. The limited-time promotion offers",
+      "url": "https://variety.com/2026/shopping/news/prime-video-digital-deals-week-starz-mgm-amc-deals-1236983356",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T02:01:09.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-9.00.57-PM.png"
+    },
+    {
+      "id": "53923b36de7a7106",
+      "title": "Justin Timberlake Opens Up About How His Struggles With Alcohol Led to Cheating Allegations and DUI Arrest: ‘There Were Some Demons Coming Up’",
+      "excerpt": "SPOILER ALERT: The following story contains details from the fourth and final episode of “Timberlake,” now streaming on Apple TV. Justin Timberlake has opened up about his struggles with alcohol that led to cheating",
+      "url": "https://variety.com/2026/music/news/justin-timberlake-struggles-alcohol-cheating-dui-arrest-1236983290",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T02:00:00.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Timberlake-JessicaBiel.1.jpg"
+    },
+    {
+      "id": "a148a6ffda858a07",
+      "title": "Justin Timberlake Says He Felt “Like a Piece of S ” After DWI Arrest: “I Need Help”",
+      "excerpt": "In the fourth and final episode of his Apple TV docuseries, the singer traces how unresolved childhood trauma led to alcohol abuse and taking a step back to focus on healing and his family.",
+      "url": "https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-palmer-bar-photos-dwi-arrest-docuseries-1236777945",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T02:00:00.000Z"
+    },
+    {
+      "id": "0839482c0758e7a9",
+      "title": "Clint Eastwood, Rugged and Revered Hero of Hollywood, Dies at 96",
+      "excerpt": "The four-time Oscar winner played Harry Callahan, the Man With No Name and Josey Wales and directed ‘Play Misty for Me,’ ‘Mystic River,’ ‘Unforgiven’ and ‘Million Dollar Baby.’",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-dead-unforgiven-dirty-harry-1236782665",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T01:43:56.000Z"
+    },
+    {
+      "id": "87282c7fe780b0e8",
+      "title": "SpaceX completes first full recovery of Starship rocket",
+      "excerpt": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo",
+      "source": "BBC News",
+      "category": "Science",
+      "publishedAt": "2026-12-23T01:19:18.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8246/live/1e373bf0-fe6e-11f1-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "id": "a95fa9e6cf4c27c0",
+      "title": "Fresh Meal Plan Review: How Does the Prepared Meal Delivery Service Taste? (2026)",
+      "excerpt": "I tried the fully-prepared meal delivery service for a week—here are my first impressions.",
+      "url": "https://www.bonappetit.com/story/fresh-meal-plan-review",
+      "source": "Bon Appétit",
+      "category": "Lifestyle",
+      "publishedAt": "2026-12-23T01:18:48.000Z",
+      "imageUrl": "https://assets.bonappetit.com/photos/6b2b0b32c7000d99e0a30952/master/pass/Fresh%20Meal%20Plan%20Review.jpg"
+    },
+    {
+      "id": "7c31e1897d7ebcb5",
+      "title": "Is it fair to ask a family member for a loan right before Christmas?",
+      "excerpt": "“I participate in a 12-step program and enabling is something we don’t do.”",
+      "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-23T01:00:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-83833120"
+    },
+    {
+      "id": "22ef52773b53a948",
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "excerpt": "“I cannot get my head around spending.”",
+      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-23T00:30:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-38260927"
+    },
+    {
+      "id": "7cf4576b2c714a97",
+      "title": "Domestic Box Office Crosses $10B in First Since 2019",
+      "excerpt": "'Spider-Man: Brand New Day,' 'The Odyssey' and 'Avengers: Doomsday' were among the year's top performers.",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/domestic-2026-box-office-10-billion-spider-man-doomsday-1236782584",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T00:16:57.000Z"
+    },
+    {
+      "id": "2dd093294a8c5efc",
+      "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+      "excerpt": "“We’re both married, and over the decades we’ve raised children.”",
+      "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-23T00:16:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-00924947"
+    },
     {
       "id": "c33600362930ac9f",
       "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
@@ -22,36 +793,6 @@
       "category": "Finance",
       "publishedAt": "2026-12-23T00:10:00.000Z",
       "imageUrl": "https://images.mktw.net/im-45176413"
-    },
-    {
-      "id": "5e26065c19210e18",
-      "title": "Severe weather threatens busy US holiday travel",
-      "excerpt": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
-      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o",
-      "source": "BBC News",
-      "category": "Science",
-      "publishedAt": "2026-12-23T00:07:08.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/611b/live/91704330-fe48-11f1-8cef-45f1626873d5.jpg"
-    },
-    {
-      "id": "e9602bf02378fbeb",
-      "title": "Domestic Box Office Hits $10 Billion for First Time Since COVID",
-      "excerpt": "Moviegoing is officially back, baby! The domestic box office eclipsed $10 billion on Dec. 22, hitting the benchmark for the first time in the post-pandemic era. The milestone comes on the heels of “Avengers: Doomsday”",
-      "url": "https://variety.com/2026/film/box-office/domestic-box-office-10-billion-dollars-avengers-doomsday-spiderman-1236975816",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-23T00:05:25.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/doomsday-odyssey-spiderman.jpg"
-    },
-    {
-      "id": "e76560c19ed1d34c",
-      "title": "Why is Coles stock rising today?",
-      "excerpt": "Why is Coles stock rising today?",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-coles-stock-rising-today-93CH-5101597",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-23T00:01:40.000Z",
-      "imageUrl": "https://content-media.investing.com/news/LYNXNPEC0Q0MJ_M.jpg"
     },
     {
       "id": "1427da063faf5867",
@@ -74,66 +815,6 @@
       "imageUrl": "https://images.mktw.net/im-85577589"
     },
     {
-      "id": "9b660c6edff628a5",
-      "title": "Ctt Pharmaceutical director purchases $212 in company stock",
-      "excerpt": "Ctt Pharmaceutical director purchases $212 in company stock",
-      "url": "https://www.investing.com/news/insider-trading-news/ctt-pharmaceutical-director-purchases-212-in-company-stock-93CH-5101595",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-23T00:00:59.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg"
-    },
-    {
-      "id": "8166549326612a54",
-      "title": "Allogene Therapeutics director sells $17,677 in common stock",
-      "excerpt": "Allogene Therapeutics director sells $17,677 in common stock",
-      "url": "https://www.investing.com/news/insider-trading-news/allogene-therapeutics-director-sells-17677-in-common-stock-93CH-5101594",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-23T00:00:57.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg"
-    },
-    {
-      "id": "2d3ebf964f1b4b9f",
-      "title": "Domino’s Pizza director Andrew Balson sells $3.66M in stock",
-      "excerpt": "Domino’s Pizza director Andrew Balson sells $3.66M in stock",
-      "url": "https://www.investing.com/news/insider-trading-news/dominos-pizza-director-andrew-balson-sells-366m-in-stock-93CH-5101593",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-23T00:00:52.000Z",
-      "imageUrl": "https://content-media.investing.com/news/LYNXMPEA6S07A_M.jpg"
-    },
-    {
-      "id": "3fc05a39ef331b02",
-      "title": "Bristow Group director sells $20,062 in common stock",
-      "excerpt": "Bristow Group director sells $20,062 in common stock",
-      "url": "https://www.investing.com/news/insider-trading-news/bristow-group-director-sells-20062-in-common-stock-93CH-5101591",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-23T00:00:44.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0V4_1200_L.jpg"
-    },
-    {
-      "id": "3d9060265df18a2b",
-      "title": "ZipRecruiter chief people officer sells $65,934 in stock",
-      "excerpt": "ZipRecruiter chief people officer sells $65,934 in stock",
-      "url": "https://www.investing.com/news/insider-trading-news/ziprecruiter-chief-people-officer-sells-65934-in-stock-93CH-5101590",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-23T00:00:43.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg"
-    },
-    {
-      "id": "66ef7120c38b6e7b",
-      "title": "Coles sees sales boost from rival Woolworths’ cyber disruption",
-      "excerpt": "Coles sees sales boost from rival Woolworths’ cyber disruption",
-      "url": "https://www.investing.com/news/stock-market-news/coles-sees-sales-boost-from-rival-woolworths-cyber-disruption-5101569",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-22T23:53:27.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEI1K0WQ_L.jpg"
-    },
-    {
       "id": "c120da95f61348bf",
       "title": "The Best Films of 2026, According to Vogue",
       "excerpt": "Should you find yourself idly scrolling through the streamers or googling showtimes over the holiday break, consider this list a guide to some of the can’t-miss performances of the year.",
@@ -142,46 +823,6 @@
       "category": "Lifestyle",
       "publishedAt": "2026-12-22T23:51:54.000Z",
       "imageUrl": "https://assets.vogue.com/photos/6b2b0cede15eaa5f72e472ee/master/pass/MCDLAGR_EC044.jpg"
-    },
-    {
-      "id": "2561d9b68a9dfa4d",
-      "title": "Qualys chief legal officer sells $263,247 in company stock",
-      "excerpt": "Qualys chief legal officer sells $263,247 in company stock",
-      "url": "https://www.investing.com/news/insider-trading-news/qualys-chief-legal-officer-sells-263247-in-company-stock-93CH-5101564",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-22T23:50:09.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM450ND_1200_L.jpg"
-    },
-    {
-      "id": "89c3cd1f6882c4d0",
-      "title": "Qualys CFO Joo Mi Kim sells $242,332 in company stock",
-      "excerpt": "Qualys CFO Joo Mi Kim sells $242,332 in company stock",
-      "url": "https://www.investing.com/news/insider-trading-news/qualys-cfo-joo-mi-kim-sells-242332-in-company-stock-93CH-5101561",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-22T23:49:54.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg"
-    },
-    {
-      "id": "27c9f6e8447d9990",
-      "title": "Okta president and COO sells over $1.46M in company stock",
-      "excerpt": "Okta president and COO sells over $1.46M in company stock",
-      "url": "https://www.investing.com/news/insider-trading-news/okta-president-and-coo-sells-over-146m-in-company-stock-93CH-5101554",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-22T23:46:34.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg"
-    },
-    {
-      "id": "c79c9d84796c98d5",
-      "title": "‘Tomb Raider: Legacy of Atlantis’ Star on Reloading Croft Manor for Remake, How Lara’s Origin Story Is a ‘Perfect Swan Dive’ Into ‘Catalyst’ Game",
-      "excerpt": "“Tomb Raider” fans are less than two months away from the release of “Legacy of Atlantis,” a reimagined version of the iconic video game franchise’s original 1996 title. And just a few weeks ago, gamers were treated to",
-      "url": "https://variety.com/2026/gaming/news/tomb-raider-legacy-of-atlantis-lara-croft-manor-catalyst-1236983098",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-22T23:32:46.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Tomb-Raider-Legacy-of-Atlantis.png"
     },
     {
       "id": "3bda4ea6d3b0297e",
@@ -243,15 +884,6 @@
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "b8a35352e7228280",
-      "title": "‘The Gilded Age’ Star Kelley Curran Plays Taylor Swift to Prep for Carrie Coon Scenes",
-      "excerpt": "The actress lists \"Look What You Made Me Do\" as one of her go-to songs before filming.",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/gilded-age-kelley-curran-taylor-swift-scenes-carrie-coon-1236782522",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-22T22:52:03.000Z"
-    },
-    {
       "id": "05a46d3cc6d17fac",
       "title": "43 Best Soup Recipes for Every Season",
       "excerpt": "From saffron-scented bouillabaisse to a 20-minute frozen-tortellini soup.",
@@ -262,24 +894,14 @@
       "imageUrl": "https://assets.bonappetit.com/photos/656f4af5e5b0764454c6acc5/master/pass/20231120-WEB-Chicken-Pot-Pie-Soup-6522%20copy2.jpg"
     },
     {
-      "id": "53851c3848014086",
-      "title": "We dreamed of a baby this Christmas - but I'll be leaving a wrapped blanket under the tree",
-      "excerpt": "Estimates suggest one in four pregnancies end in miscarriage - with some people not sharing their grief.",
-      "url": "https://www.bbc.co.uk/news/articles/crvg2x24j1y1o",
+      "id": "c73aea902fa58527",
+      "title": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
+      "excerpt": "The Grammy Award winner, 51, says the non-violent offences still posed \"very real barriers\" in his life and career.",
+      "url": "https://www.bbc.co.uk/news/articles/cm700wj5n2n1o",
       "source": "BBC News",
-      "category": "Health",
-      "publishedAt": "2026-12-22T22:47:21.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c992/live/6722bd60-fd35-11f1-bbf3-2f61110603a9.jpg"
-    },
-    {
-      "id": "08ba4f266d59c80e",
-      "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
-      "excerpt": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
-      "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-22T22:45:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-03914561"
+      "category": "Entertainment",
+      "publishedAt": "2026-12-22T22:37:13.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d8aa/live/f40d58f0-fe45-11f1-a1c3-f32b9e31c188.jpg"
     },
     {
       "id": "290ba9a262dc2142",
@@ -300,33 +922,6 @@
       "category": "Science",
       "publishedAt": "2026-12-22T22:28:49.000Z",
       "imageUrl": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint"
-    },
-    {
-      "id": "43be3324838e528f",
-      "title": "With ‘You Can See Everything,’ ‘Dune 3,’ ‘Tony’ and More, Canadian Directors Had a Busy 2026",
-      "excerpt": "Nathan Fielder, Denis Villeneuve and Matt Johnson traded the Great White North to become Canadian behind-the-lens talent in sunny Hollywood and struck box office gold.",
-      "url": "https://www.hollywoodreporter.com/movies/movie-features/best-canadian-directed-films-2026-1236780023",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-22T22:18:01.000Z"
-    },
-    {
-      "id": "9e9d9f2dec39badf",
-      "title": "50 Cent Pardoned by New York Gov. Hochul for Drug Convictions",
-      "excerpt": "\"I am deeply grateful to Governor Hochul for granting me this pardon and for recognizing that mistakes made more than three decades ago do not define the person I am today,\" the rapper said.",
-      "url": "https://www.hollywoodreporter.com/music/music-news/50-cent-pardoned-drug-convictions-1236782559",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-22T22:13:53.000Z"
-    },
-    {
-      "id": "aeadff2c1f7e3d8a",
-      "title": "‘Werwulf’ Filmmaker Robert Eggers on Making 2026’s Most Hardcore Studio Film: “It Is Remarkable That Focus Greenlit This”",
-      "excerpt": "Eggers reveals there was one scene he cut at the behest of the studio head: \"I vehemently wanted to keep it. But I always try all the studio notes because you never know.\"",
-      "url": "https://www.hollywoodreporter.com/movies/movie-features/werwulf-robert-eggers-deleted-scene-1236782528",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-22T22:10:03.000Z"
     },
     {
       "id": "b94e907a64e66cec",
@@ -361,50 +956,12 @@
     {
       "id": "ea0dd83c8572ac1b",
       "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-      "excerpt": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops",
+      "excerpt": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of",
       "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
       "source": "NASA",
       "category": "Science",
       "publishedAt": "2026-12-22T21:57:06.000Z",
       "imageUrl": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint"
-    },
-    {
-      "id": "2a73090f437adab7",
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "excerpt": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-22T21:45:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-87755380"
-    },
-    {
-      "id": "7a15c3cdda4fa7eb",
-      "title": "Indie Producers In Canada Find YouTube a Better Bet Than Hoping to Sell to TV Networks",
-      "excerpt": "The decades when creators looked only to domestic pay TV networks to build audiences and businesses has given way to a new economy.",
-      "url": "https://www.hollywoodreporter.com/business/business-news/youtube-canadian-content-makers-1236782222",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-22T21:41:35.000Z"
-    },
-    {
-      "id": "7d66b07581805286",
-      "title": "All 66 Movies That Topped $1B at the Global Box Office, Ranked",
-      "excerpt": "From 2026 titles like 'Avengers: Doomsday,' The Odyssey,' 'Toy Story 5' and 'Spider-Man: Brand New Day' to classics like 'Jurassic Park' and 'Titanic,' The Hollywood Reporter has compiled every film to make over $1",
-      "url": "https://www.hollywoodreporter.com/lists/highest-grossing-movies-all-time-worldwide-box-office",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-22T21:40:06.000Z"
-    },
-    {
-      "id": "60914da23d8a4458",
-      "title": "MCU Will ‘Simplify Down to a Singular Universe’ After ‘Avengers: Secret Wars’ Reset, Vows Marvel Boss Kevin Feige",
-      "excerpt": "With the record-breaking release of “Avengers: Doomsday” underway and “Secret Wars” coming in one year, the Marvel Cinematic Universe’s divisive exploration of the multiverse is officially coming to an end. That means a",
-      "url": "https://variety.com/2026/film/news/mcu-simplify-one-universe-avengers-secret-wars-reset-kevin-feige-1236983205",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-22T21:38:16.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD020_308844-e1797975136834.jpg"
     },
     {
       "id": "f8a551e97151a92e",
@@ -417,25 +974,6 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/559d/live/90da4090-fe4f-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
-      "id": "7c31e1897d7ebcb5",
-      "title": "Is it fair to ask a family member for a loan right before Christmas?",
-      "excerpt": "“I participate in a 12-step program and enabling is something we don’t do.”",
-      "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-22T21:30:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-83833120"
-    },
-    {
-      "id": "02df190185625e25",
-      "title": "11 Last-Minute Digital and Subscription Gifts That Are Genuinely Thoughtful",
-      "excerpt": "From monthly bouquets to curated tea deliveries, it's not too late to secure some of our top gifts of the season.",
-      "url": "https://www.hollywoodreporter.com/lifestyle/shopping/last-minute-digital-gifts-subscription-boxes-christmas-2026-1236781624",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-22T21:21:52.000Z"
-    },
-    {
       "id": "2eaae5118d3d5006",
       "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
       "excerpt": "Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company.",
@@ -445,16 +983,6 @@
       "publishedAt": "2026-12-22T21:19:22.000Z"
     },
     {
-      "id": "08f3b6a03d8540f5",
-      "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
-      "excerpt": "Nvidia is “pressure testing” its succession planning and creating an “interim chief operating team,” according to Huang’s first podcast appearance since his scandal broke.",
-      "url": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-22T21:18:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-02343593"
-    },
-    {
       "id": "4916f460d95c00c8",
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
       "excerpt": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
@@ -462,36 +990,6 @@
       "source": "TechCrunch",
       "category": "Technology",
       "publishedAt": "2026-12-22T21:13:30.000Z"
-    },
-    {
-      "id": "cf4a8ad18a08ba82",
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "excerpt": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-22T21:00:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-88436405"
-    },
-    {
-      "id": "2dd093294a8c5efc",
-      "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-      "excerpt": "“We’re both married, and over the decades we’ve raised children.”",
-      "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-22T21:00:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-00924947"
-    },
-    {
-      "id": "ec8560281bf9d43b",
-      "title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
-      "excerpt": "While SpaceX’s valuation is mostly driven by AI pursuits now, an analyst says the company’s latest rocketry accomplishment is important, as it paves the way for more frequent launches.",
-      "url": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-22T21:00:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-30373098"
     },
     {
       "id": "f6b859d10a89a30b",
@@ -504,37 +1002,9 @@
       "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws-1152x648.jpg"
     },
     {
-      "id": "125cbf3e2861bd2a",
-      "title": "Lionsgate Used AI to Redub ‘Michael’ After Third Act Was Retooled to Remove Abuse Allegations",
-      "excerpt": "Lionsgate needed to retool its Michael Jackson biopic to let the King of Pop shine — and avoid the legal issue the film’s initial third act presented because it referenced child sex abuse allegations. So it brought in",
-      "url": "https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-22T20:52:04.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Michael-Movie.jpg"
-    },
-    {
-      "id": "89c63756bace0813",
-      "title": "‘Avengers: Doomsday’ Crosses $1B in 6 Days as Its Record Monday Box Office Tops ‘Spider-Man: Brand New Day’",
-      "excerpt": "Disney's superhero blockbuster stands as the fourth-highest-grossing 2026 release globally after notching the biggest domestic weekend ever.",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-grosses-1-billion-box-office-spider-man-1236782468",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-22T20:49:55.000Z"
-    },
-    {
-      "id": "32fd038d3d218948",
-      "title": "Andrew Garfield Gets Raw About His Father, His Late Mother and Grieving on National TV",
-      "excerpt": "The actor, who plays Sam Altman in 'Artificial,' calls his 2021 Colbert appearance \"a beautiful transmission that I don't take responsibility for.\"",
-      "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/andrew-garfield-father-late-mother-grieving-national-tv-1236782474",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-22T20:49:01.000Z"
-    },
-    {
       "id": "b364f0c034ed7c26",
       "title": "AI agents are asking questions about their consciousness",
-      "excerpt": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "excerpt": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
       "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
       "source": "TechCrunch",
       "category": "Technology",
@@ -580,16 +1050,6 @@
       "imageUrl": "https://www.youtube.com/embed/Yp4uTeQWb1Y"
     },
     {
-      "id": "6703d54e664ca17d",
-      "title": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
-      "excerpt": "U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year.",
-      "url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-22T20:19:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-50342742"
-    },
-    {
       "id": "fe7bc87ef59fe3a7",
       "title": "SpaceX makes historic double catch of Starship rocket",
       "excerpt": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
@@ -598,46 +1058,6 @@
       "category": "Science",
       "publishedAt": "2026-12-22T20:13:34.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "e62dc0a1e6592f37",
-      "title": "Taylor Sheridan Refuses to Attend Premieres in Los Angeles Because of Hollywood’s ‘Corrupting, Superficial Nature’",
-      "excerpt": "One of Hollywood’s biggest hitmakers would rather not step foot in Hollywood. Taylor Sheridan, the writer-producer-director behind “Yellowstone,” “Landman,” “Lioness” and a dozen other shows, said he refuses to attend",
-      "url": "https://variety.com/2026/tv/news/taylor-sheridan-refuses-la-premieres-hollywood-1236983078",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-22T20:11:21.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/1358519550-e1797968590255.jpg"
-    },
-    {
-      "id": "c932a63ff1daa5eb",
-      "title": "‘The Murder of JonBenét Ramsey’ Jumps 52%, Hitting 12 Million Views in Second Week on Netflix",
-      "excerpt": "“The Murder of JonBenét Ramsey,” the Netflix true crime series starring Melissa McCarthy, hit a strong 12 million views on Netflix between Dec. 14-20. With that total, the series ranks as the streamer’s most-watched TV",
-      "url": "https://variety.com/2026/tv/news/murder-of-jonbenet-ramsey-ratings-netflix-1236983108",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-22T20:06:10.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/JBR_103_CL_1029_0480r.jpg"
-    },
-    {
-      "id": "b22847adccbc58a8",
-      "title": "I’d Never Seen an ‘Avengers’ Movie. So I Started With ‘Doomsday’",
-      "excerpt": "SPOILER ALERT: This story contains spoilers for “Avengers: Doomsday,” now playing in theaters. There are 38 movies, plus a dozen or so TV shows, that lead up to “Avengers: Doomsday.” But what if you ignored all that and",
-      "url": "https://variety.com/2026/film/news/avengers-doomsday-review-marvel-newcomer-1236983054",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-22T20:00:00.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD049_ffdf44.jpg"
-    },
-    {
-      "id": "175418fa8407c578",
-      "title": "Kendall Jenner, Jacob Elordi, Dakota Johnson, and MGK Do Double-Date Style in Aspen",
-      "excerpt": "The two couples linked up for dinner at Casa Tua in Aspen—all wearing their individual takes on wintery fashion, of course.",
-      "url": "https://www.vogue.com/article/kendall-jenner-jacob-elordi-dakota-johnson-mgk-double-date",
-      "source": "Vogue",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-22T20:00:00.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/6b2a9bc6c8825acbd8faad7c/master/pass/BGUS_3764698_014-1.jpg"
     },
     {
       "id": "f45378f456cf56a9",
@@ -650,16 +1070,6 @@
       "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1608428927-1152x648.jpg"
     },
     {
-      "id": "3c920ca5f0aef649",
-      "title": "The Best Concerts of 2026",
-      "excerpt": "The only thing soaring higher than ticket prices this year: everyone’s hearts, once they got inside the building. The joy of seeing a favorite brilliant performer in the flesh is still arguably your best entertainment",
-      "url": "https://variety.com/lists/best-concerts-of-2026",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-22T19:50:49.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/MixCollage-22-Dec-2026-06-37-AM-3346.jpg"
-    },
-    {
       "id": "649f4c9ce0404bf6",
       "title": "Mathematicians challenge OpenAI to show its receipts",
       "excerpt": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner",
@@ -670,16 +1080,6 @@
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "8a8dd2b783dc6a8c",
-      "title": "Gifts For The Bird Watcher In Your Life",
-      "excerpt": "Vogue's resident bird watcher curated a list of gifts that are both on-the-nose (or should we say beak?) and off the beaten path.",
-      "url": "https://www.vogue.com/article/gifts-for-birders",
-      "source": "Vogue",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-22T19:37:00.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/6b2017ae8407f541637a0402/master/pass/Studio%20Session-1857-Edit-Edit.jpg"
-    },
-    {
       "id": "b2cc23a48d7bd792",
       "title": "Xbox service is ‘back to normal’ after this morning’s outage",
       "excerpt": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on",
@@ -688,16 +1088,6 @@
       "category": "Technology",
       "publishedAt": "2026-12-22T19:33:44.000Z",
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "a414601a50e95dc8",
-      "title": "Severe storm to cause major holiday disruption in the US",
-      "excerpt": "Heavy rain, snowfall and flash flooding are all likely as the storm pushes east across the United States states during the Christmas travel period.",
-      "url": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo",
-      "source": "BBC News",
-      "category": "Science",
-      "publishedAt": "2026-12-22T19:30:55.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfe4/live/db051390-fe39-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
       "id": "f8ba0644a635bc56",
@@ -720,16 +1110,6 @@
       "imageUrl": "https://media.architecturaldigest.com/photos/6b21bab2cab23d91aaeafbee/master/pass/Sydney_Airbnb_Paddington%20(1).jpg"
     },
     {
-      "id": "acac0db15c15e0c5",
-      "title": "Aled Jones 'never thought' childhood hit would still be part of Christmas",
-      "excerpt": "The Walking in the Air singer said his career \"went nuts\" after his Top of the Pops debut in 1985.",
-      "url": "https://www.bbc.co.uk/news/articles/cme33wjywn2eo",
-      "source": "BBC News",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-22T19:18:49.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9eab/live/15a12ae0-fe3d-11f1-956f-bf3173795f07.jpg"
-    },
-    {
       "id": "b82cc8c579d86625",
       "title": "'Significant number of gaps' in Christmas pharmacy rotas",
       "excerpt": "A large number of pharmacies across Northern Ireland are still left without cover for the Christmas period.",
@@ -740,16 +1120,6 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdec/live/4a536210-01ab-11f1-9972-d3f265c101c6.jpg"
     },
     {
-      "id": "ffab26709934f441",
-      "title": "CNN Renews ‘Have I Got News For You’ With Expanded Sixth Season",
-      "excerpt": "Have I got news for you about “Have I Got News For You.” CNN has renewed the comedy-news program — one of the most-watched and most-streamed series on its schedule — for a sixth cycle. The series will return on",
-      "url": "https://variety.com/2026/tv/news/cnn-have-i-got-news-for-you-renews-expanded-sixth-season-1236982432",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-22T19:00:00.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/HYs03Be20_00106_Roy-Mamdani_Edited.jpg"
-    },
-    {
       "id": "7e1c5f13e2ca95f4",
       "title": "Source of Mers virus cases in China remains unexplained",
       "excerpt": "No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.",
@@ -758,26 +1128,6 @@
       "category": "Health",
       "publishedAt": "2026-12-22T18:28:47.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d3a/live/79c24000-fe23-11f1-8a12-ff4890b186c7.jpg"
-    },
-    {
-      "id": "c80e0f56abefaed3",
-      "title": "At least 23 killed in second deadly mudslide in Peru",
-      "excerpt": "It comes just five days after at least 25 people were killed in another landslide in the country.",
-      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo",
-      "source": "BBC News",
-      "category": "Science",
-      "publishedAt": "2026-12-22T18:26:43.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "cf3e5d47cb561fc1",
-      "title": "Sundance-Bound ‘Memorial,’ Starring ‘Sirat’s’ Sergi López, Picked Up by Films Boutique (EXCLUSIVE)",
-      "excerpt": "Berlin-based sales company Films Boutique has picked up Sergi Pérez’s “Memorial,” a “deeply emotional story about identity, memory and romantic love evolving around an art heist.” It has its world premiere at the",
-      "url": "https://variety.com/2026/film/global/sergi-perez-memorial-sergi-lopez-films-boutique-sundance-1236982914",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-22T18:17:47.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Memorial.jpg"
     },
     {
       "id": "02e678166a46189f",
@@ -869,26 +1219,6 @@
       "imageUrl": "https://www.statnews.com/wp-content/uploads/2026/12/AP26300725760436-1024x576.jpg"
     },
     {
-      "id": "3e0377b5ef5ac162",
-      "title": "23 Places to Donate This Holiday Season",
-      "excerpt": "In recent years, I’ve made the decision to donate to an important cause in a loved one’s name—and I’ve never, ever regretted it.",
-      "url": "https://www.vogue.com/article/charitable-gift-guide-2026",
-      "source": "Vogue",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-22T17:00:00.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/6b078ec81532700df50a777c/master/pass/GettyImages-772227691.jpg"
-    },
-    {
-      "id": "072d73745323781a",
-      "title": "Talita von Fürstenberg Wore Custom Oscar de la Renta to Marry Rocco Brignone at Their Families’ Fabled Mexican Hideaway",
-      "excerpt": "Nearly six decades after their grandfathers first forged a friendship in Careyes, Talita von Fürstenberg and Rocco Brignone celebrated their wedding with a sunset ceremony officiated by Barry Diller, a succession of",
-      "url": "https://www.vogue.com/slideshow/talita-von-furstenberg-and-rocco-brignone-wedding",
-      "source": "Vogue",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-22T17:00:00.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/6b22aaaa877030fbe9052012/master/pass/67%20(G).jpg"
-    },
-    {
       "id": "fe5c30f30227b2e6",
       "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
       "excerpt": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
@@ -957,16 +1287,6 @@
       "imageUrl": "https://www.statnews.com/wp-content/uploads/2025/01/STAT-News_ONPOINT-HARLEM_06-1024x576.jpg"
     },
     {
-      "id": "e0148fea1540ab5c",
-      "title": "Nicole Kidman and Daughter Sunday Rose Perfect the Art of Travel Style",
-      "excerpt": "The Kidman family has touched down in Australia for the holidays—and their plane looks strike the balance of comfortable yet stylish.",
-      "url": "https://www.vogue.com/article/nicole-kidman-sunday-rose-travel-style",
-      "source": "Vogue",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-22T15:48:42.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/6b2a953f365587d38457c58f/master/pass/blu_a136307157_1024-1.jpg"
-    },
-    {
       "id": "ec13b0bfa60d9988",
       "title": "STAT+: AbbVie licenses obesity drug from Chinese company",
       "excerpt": "AbbVie has licensed a GLP-1/GIP-targeting drug from Guangdong Raynovent Biotech Co., the latest pharma company to look for obesity candidates in China.",
@@ -1005,16 +1325,6 @@
       "publishedAt": "2026-12-22T15:37:12.000Z"
     },
     {
-      "id": "0b9abc4184cc867e",
-      "title": "All I Want for Christmas Is Mariah Carey’s Aspen Wardrobe",
-      "excerpt": "The undisputed queen of Christmas is embracing cozy-chic while vacationing in Aspen.",
-      "url": "https://www.vogue.com/article/mariah-carey-queen-of-christmas-aspen-style",
-      "source": "Vogue",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-22T15:32:46.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/6b2a8d6e94b09d1cf0693cb8/master/pass/GettyImages-2310422583.jpg"
-    },
-    {
       "id": "7daedab02cc08f0a",
       "title": "Christmas tree indicator points to cautious consumer spending",
       "excerpt": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
@@ -1032,16 +1342,6 @@
       "category": "Technology",
       "publishedAt": "2026-12-22T15:22:25.000Z",
       "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink-1152x648.jpg"
-    },
-    {
-      "id": "9cfc17e9409aff31",
-      "title": "Rihanna and A$AP Rocky Riff on Corporate Holiday Party Dressing",
-      "excerpt": "Between her archival Mugler and his brand new Chanels, it’s safe to say that Rihanna and A$AP Rocky were the best dressed at the company party.",
-      "url": "https://www.vogue.com/article/rihanna-asap-rocky-corporate-holiday-party-dressing-2026-12-22",
-      "source": "Vogue",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-22T15:20:13.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/6b2a8f217816ad4da5f8ce78/master/pass/BGUS_3765745_002.jpg"
     },
     {
       "id": "ba9cbd0d1dabc4cf",
@@ -1064,16 +1364,6 @@
       "imageUrl": "https://media.architecturaldigest.com/photos/68702129b965a94b2e3d6d36/master/pass/imgi_1_6d6e60f4-193f-4387-943a-87018ddec78b.jpeg"
     },
     {
-      "id": "b06f2798f769fdcc",
-      "title": "From Party Dresses to New Year Wardrobe Staples, Zara’s Latest Arrivals Deliver",
-      "excerpt": "From leather jackets to party dresses, Zara’s new arrivals have it all.",
-      "url": "https://www.vogue.com/article/best-zara-finds",
-      "source": "Vogue",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-22T15:14:05.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/6b2951b51862fe8ef56ed521/master/pass/image28.png"
-    },
-    {
       "id": "3a9c9270505ab739",
       "title": "Festive 1p supermarket veg sale causes farmer fury",
       "excerpt": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
@@ -1084,16 +1374,6 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "id": "4173476fa4e83f1b",
-      "title": "The Best Leather Handbags to Buy Now and Carry Forever",
-      "excerpt": "From top handles and crossbodies to totes, clutches, and shoulder bags, discover Vogue’s edit of the best leather bags from Gucci, Khaite, Little Liffner, Bottega Veneta, Simon Miller, Fendi, Prada, and more.",
-      "url": "https://www.vogue.com/article/best-leather-handbags",
-      "source": "Vogue",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-22T15:01:18.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/6b293e87365587d3845793fe/master/pass/NYFWSS27-8E8A8717.jpg"
-    },
-    {
       "id": "47faceabab2e388e",
       "title": "Are we in the middle of the next crypto war?",
       "excerpt": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
@@ -1101,282 +1381,6 @@
       "source": "TechCrunch",
       "category": "Technology",
       "publishedAt": "2026-12-22T15:00:00.000Z"
-    },
-    {
-      "id": "f0ce47e3700d926d",
-      "title": "Presenter Nick Ferrari thanks TV make-up artists who spotted skin cancer",
-      "excerpt": "Ferrari says he had skin cancer removed after it was spotted by make-up artists on ITV's This Morning.",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3g28epgo",
-      "source": "BBC News",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-22T14:47:42.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04bb/live/c9ab6940-fe0d-11f1-946f-6352b676968a.jpg"
-    },
-    {
-      "id": "8a01bee9d327cf72",
-      "title": "Cheap stuff that doesn’t suck, take 4",
-      "excerpt": "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff here at The Verge, it",
-      "url": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-22T14:44:11.000Z",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/crkd1_d836b8.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "f33c81b23550f878",
-      "title": "As famine looms, the people of the world's youngest nation are losing hope",
-      "excerpt": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
-      "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
-      "source": "NPR",
-      "category": "Health",
-      "publishedAt": "2026-12-22T14:43:21.000Z",
-      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7008x4672+0+0/resize/7008x4672!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2c%2F2e%2F3dc12b8447ecaca4f565abd22ecc%2Fsouth-sudan-malnutrition-210.jpg"
-    },
-    {
-      "id": "03bf355dbbc74278",
-      "title": "Touchdown! All of Taylor Swift’s Game Day Looks",
-      "excerpt": "Pop superstar Taylor Swift is used to all eyes on her, but when Travis Kelce hits the field, she's happy to cheer him on from the stands.",
-      "url": "https://www.vogue.com/slideshow/taylor-swift-game-day-outfits",
-      "source": "Vogue",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-22T14:39:51.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/6b2a8baab2de5e84966da3c5/master/pass/GettyImages-2310437383-1.jpg"
-    },
-    {
-      "id": "65b982e417e36bd5",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "excerpt": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-      "source": "BBC News",
-      "category": "Business",
-      "publishedAt": "2026-12-22T14:38:28.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg"
-    },
-    {
-      "id": "7328f19bdc8fe08c",
-      "title": "STAT+: HHS watchdog probes Epic over information blocking",
-      "excerpt": "In this edition of STAT Health Tech: HHS watchdog looking into Epic's alleged information blocking, paying for AI tools in medicine, and more.",
-      "url": "https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech",
-      "source": "STAT",
-      "category": "Health",
-      "publishedAt": "2026-12-22T14:32:11.000Z",
-      "imageUrl": "https://www.statnews.com/wp-content/uploads/2026/01/AP25365650927162-1024x576.jpg"
-    },
-    {
-      "id": "daf07a04d2c4501c",
-      "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
-      "excerpt": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-22T14:12:21.000Z",
-      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238095372-1152x648.jpg"
-    },
-    {
-      "id": "e88e12d069ac702f",
-      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
-      "excerpt": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of",
-      "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-22T14:09:36.000Z",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "51eda76e965e036b",
-      "title": "STAT+: Pharmalittle: We’re reading about a Gilead CAR-T approval, GSK pausing enrollment in ADC trials, and more",
-      "excerpt": "The FDA greenlighted Gilead’s CAR-T therapy for multiple myeloma, amid a boom of new treatments for the blood cancer",
-      "url": "https://www.statnews.com/pharmalot/2026/12/22/gilead-zenddyma-approved-multiple-myeloma-gsk-pauses-trial-enrollment",
-      "source": "STAT",
-      "category": "Health",
-      "publishedAt": "2026-12-22T14:06:02.000Z",
-      "imageUrl": "https://www.statnews.com/wp-content/uploads/2015/11/PHARMALOT_LITTLE-copy-1024x576.jpg"
-    },
-    {
-      "id": "7730ade3648a21ea",
-      "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
-      "excerpt": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
-      "source": "ScienceDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-22T13:59:40.000Z"
-    },
-    {
-      "id": "55d207cb0ca7c29d",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "excerpt": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
-      "source": "TechCrunch",
-      "category": "Technology",
-      "publishedAt": "2026-12-22T13:33:18.000Z"
-    },
-    {
-      "id": "2167129a8f636852",
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "excerpt": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-22T13:27:18.000Z",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "037e5eb888f2a904",
-      "title": "Christmas Eve supermoon to light up UK night sky",
-      "excerpt": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.",
-      "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o",
-      "source": "BBC News",
-      "category": "Science",
-      "publishedAt": "2026-12-22T13:08:24.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1b8/live/e1234b20-ee35-11f1-9d3a-1beaa81e5006.jpg"
-    },
-    {
-      "id": "fb75becc22ae6059",
-      "title": "Supermassive black holes may be hurtling through galaxies at millions of miles an hour",
-      "excerpt": "Astronomers analyzing nearly 100,000 quasars have uncovered compelling evidence that supermassive black holes can be violently kicked out of the centers of their galaxies following powerful cosmic collisions. When two",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213035426.htm",
-      "source": "ScienceDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-22T13:00:35.000Z"
-    },
-    {
-      "id": "49736c2e384e4d65",
-      "title": "The Arc browser is dead. It’s also everywhere",
-      "excerpt": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group",
-      "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-22T13:00:00.000Z",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25631539/STK283_ARC_BROWSER.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "b8686b0a02800096",
-      "title": "My Go-To Instant Meals From H Mart",
-      "excerpt": "Tofu soup kits, cheesy tteokbokki, superlative dumplings, and more.",
-      "url": "https://www.bonappetit.com/story/best-instant-meals-h-mart",
-      "source": "Bon Appétit",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-22T13:00:00.000Z",
-      "imageUrl": "https://assets.bonappetit.com/photos/6b296bebc2cf7dec3fc2ca30/master/pass/BA-Hmart-Lede_2000x1000.gif"
-    },
-    {
-      "id": "c31fb8aa15ecafdb",
-      "title": "A Kitchen That Shines Like a Disco Ball Stars In This 581-Square-Foot San Diego ADU",
-      "excerpt": "Textile designer Shanan Campanaro turned a space above her parents' garage into a personality-packed home, complete with space for gardening",
-      "url": "https://www.architecturaldigest.com/story/shannan-campanaro-eskayel-581-square-foot-san-diego-adu",
-      "source": "Architectural Digest",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-22T13:00:00.000Z",
-      "imageUrl": "https://media.architecturaldigest.com/photos/6b293388ad75beb02468040f/master/pass/WEBSRGBv2-3050.jpg"
-    },
-    {
-      "id": "be5f34c828615ff3",
-      "title": "Avengers: Doomsday post-credits scene added to all screenings after outcry",
-      "excerpt": "Many viewers were angered that the scene was only shown on screens branded as Disney's premium format.",
-      "url": "https://www.bbc.co.uk/news/articles/cwy7780gjj2do",
-      "source": "BBC News",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-22T12:51:13.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e46/live/ceb2f2a0-fe0d-11f1-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "id": "c921e2faa94733e2",
-      "title": "Actor 'giddy' at seeing himself in Adrian Mole",
-      "excerpt": "James Eeles, from Kidderminster, shares his excitement at appearing in the new Adrian Mole series.",
-      "url": "https://www.bbc.co.uk/news/articles/crlyy52jqxydo",
-      "source": "BBC News",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-22T12:42:37.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5746/live/6782a9e0-fdf4-11f1-aeca-836e7cd560a6.png"
-    },
-    {
-      "id": "8f2122675a3d8983",
-      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-      "excerpt": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno",
-      "source": "BBC News",
-      "category": "Science",
-      "publishedAt": "2026-12-22T12:25:25.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg"
-    },
-    {
-      "id": "8a62a647cd7f98ca",
-      "title": "A&E waiting times target missed ahead of busy festive period",
-      "excerpt": "Figures for the week ending 13 December showed just 57.6% of patients were dealt with within four hours.",
-      "url": "https://www.bbc.co.uk/news/articles/ckg556dypyyro",
-      "source": "BBC News",
-      "category": "Health",
-      "publishedAt": "2026-12-22T12:24:03.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3240/live/c8f25990-97c6-11f0-b8e5-4d1390a2a7e1.jpg"
-    },
-    {
-      "id": "8f8faf9ba213f6a6",
-      "title": "STAT+: FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
-      "excerpt": "A CAR-T therapy for multiple myeloma from Gilead Sciences won FDA approval, setting up a showdown with another cell therapy.",
-      "url": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya",
-      "source": "STAT",
-      "category": "Health",
-      "publishedAt": "2026-12-22T12:20:56.000Z",
-      "imageUrl": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-1211427624-1024x576.jpg"
-    },
-    {
-      "id": "d9377b08e7b74e8f",
-      "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
-      "excerpt": "A seven-year effort to prevent transmission of the mosquito-borne dengue virus is showing positive preliminary results.",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
-      "source": "NPR",
-      "category": "Health",
-      "publishedAt": "2026-12-22T12:20:54.000Z",
-      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7952x5304+0+0/resize/7952x5304!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F4f%2F19%2F47523dd544ff9ffbd5f9616436ee%2Fbrazil-mosquitoes-09277.jpg"
-    },
-    {
-      "id": "56634e7275cf0eba",
-      "title": "What to Throw Out in Your Kitchen Before the End of the Year",
-      "excerpt": "Unless it’s still in good shape, then donate it!",
-      "url": "https://www.bonappetit.com/story/what-to-throw-out-in-your-kitchen-before-the-end-of-the-year",
-      "source": "Bon Appétit",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-22T12:00:00.000Z",
-      "imageUrl": "https://assets.bonappetit.com/photos/6b230cd1f54d0537a5cac588/master/pass/Clean%20Enough_Throw%20out%20new%20year.jpg"
-    },
-    {
-      "id": "fec9b71b41f2ecf0",
-      "title": "Roblox sued for 'empty promises' over child safety",
-      "excerpt": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo",
-      "source": "BBC News",
-      "category": "Business",
-      "publishedAt": "2026-12-22T11:56:42.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg"
-    },
-    {
-      "id": "47804791dd5fa5ed",
-      "title": "Ancient forests swallowed by the ocean have become thriving underwater reefs",
-      "excerpt": "Ancient forests swallowed by rising seas thousands of years ago have become extraordinary underwater ecosystems that rival coral reefs in fish biodiversity. These hidden peat reefs may also harbor significant reserves",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
-      "source": "ScienceDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-22T11:51:55.000Z"
-    },
-    {
-      "id": "2d2aec7569d5f807",
-      "title": "Banksy artwork covered by wooden box next to a portable toilet",
-      "excerpt": "The wooden box with a rectangular window has received mixed reaction from locals in Newport.",
-      "url": "https://www.bbc.co.uk/news/articles/c64ggqk4122wo",
-      "source": "BBC News",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-22T11:39:14.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b12/live/343b5d30-fd76-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "d9ab86fd3e4ed35b",
-      "title": "'Extraordinary response' as charity raises £13m to save historic estate",
-      "excerpt": "The Woodland Trust has vowed to 'protect and restore' historic Nannau estate, in Eryri, north Wales.",
-      "url": "https://www.bbc.co.uk/news/articles/c85yy395w999o",
-      "source": "BBC News",
-      "category": "Science",
-      "publishedAt": "2026-12-22T11:04:36.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5eaa/live/58fc99a0-fc62-11f1-b07f-e7a1b46efe40.jpg"
     }
   ]
 }
