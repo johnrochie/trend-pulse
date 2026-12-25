@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T23:59:02.930Z",
+  "updatedAt": "2026-12-25T05:45:02.345Z",
   "feedCount": 21,
   "itemCount": 140,
   "items": [
@@ -10,7 +10,7 @@
       "url": "https://www.vogue.com/fashion-shows/spring-1996-ready-to-wear/romeo-gigli",
       "source": "Vogue",
       "category": "Lifestyle",
-      "publishedAt": "2026-12-24T23:56:46.000Z",
+      "publishedAt": "2026-12-25T05:43:52.000Z",
       "imageUrl": "https://assets.vogue.com/photos/6b25120831fbcb3e440c1e47/master/pass/00008-romeo-gigli-spring-1996-ready-to-wear-CN10074053.jpg"
     },
     {
@@ -20,8 +20,48 @@
       "url": "https://www.vogue.com/fashion-shows/fall-2027-menswear/masu",
       "source": "Vogue",
       "category": "Lifestyle",
-      "publishedAt": "2026-12-24T23:56:46.000Z",
+      "publishedAt": "2026-12-25T05:43:52.000Z",
       "imageUrl": "https://assets.vogue.com/photos/6b2b95722526cb8c9c73915f/master/pass/00001-masu-fall-2027-menswear-credit-brand.jpg"
+    },
+    {
+      "id": "79dfc19fb2b16d6d",
+      "title": "Why is Japan Tobacco stock rising today?",
+      "excerpt": "Why is Japan Tobacco stock rising today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-japan-tobacco-stock-rising-today-93CH-5104064",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-25T05:32:11.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXNPEC0D0AP_M.jpg"
+    },
+    {
+      "id": "67f3996bd19cba7d",
+      "title": "Why is Toyo Engineering stock surging today?",
+      "excerpt": "Why is Toyo Engineering stock surging today?",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-toyo-engineering-stock-surging-today-93CH-5104065",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-25T05:31:07.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXNPEC0Q1B5_M.jpg"
+    },
+    {
+      "id": "7945b524e1af2f2d",
+      "title": "What has Trump said on bill passed by Congress to restrict China’s access to AI chips?",
+      "excerpt": "What has Trump said on bill passed by Congress to restrict China’s access to AI chips?",
+      "url": "https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-25T05:12:22.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBO04Q_L.jpg"
+    },
+    {
+      "id": "48fad794cbea0cd1",
+      "title": "Investors eye Fed minutes to close out volatile US stocks year",
+      "excerpt": "Investors eye Fed minutes to close out volatile US stocks year",
+      "url": "https://www.investing.com/news/economy-news/investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year-5103739",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-25T05:06:34.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBN0JJ_L.jpg"
     },
     {
       "id": "e21afd4054ce3ecf",
@@ -30,38 +70,96 @@
       "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
       "source": "Investing.com",
       "category": "Finance",
-      "publishedAt": "2026-12-24T23:48:19.000Z",
+      "publishedAt": "2026-12-25T05:00:21.000Z",
       "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBN0YM_L.jpg"
     },
     {
-      "id": "8c979488cdf7338d",
-      "title": "Tips for unplugging during the holidays",
-      "excerpt": "The holidays are a time when families are hoping to be present with one another, but our devices can often get in the way of that connection. Here are some ways to help yourself unplug.",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6088083/tips-for-unplugging-during-the-holidays",
-      "source": "NPR",
-      "category": "Health",
-      "publishedAt": "2026-12-24T23:46:17.000Z",
-      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6088083"
-    },
-    {
-      "id": "7be0b1a7691aee50",
-      "title": "Core inflation in Japan’s capital accelerates, cements case for more BOJ hikes",
-      "excerpt": "Core inflation in Japan’s capital accelerates, cements case for more BOJ hikes",
-      "url": "https://www.investing.com/news/economy-news/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes-5104047",
+      "id": "4cbbfdec82fe6299",
+      "title": "China plans to boost spending next year to prop up economy",
+      "excerpt": "China plans to boost spending next year to prop up economy",
+      "url": "https://www.investing.com/news/economy-news/china-plans-to-boost-spending-next-year-to-prop-up-economy-5104062",
       "source": "Investing.com",
       "category": "Finance",
-      "publishedAt": "2026-12-24T23:42:23.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBN169_L.jpg"
+      "publishedAt": "2026-12-25T04:36:17.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBO04D_L.jpg"
+    },
+    {
+      "id": "61d7e6b44b3c6c31",
+      "title": "Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk",
+      "excerpt": "Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk",
+      "url": "https://www.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5104061",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-25T04:24:49.000Z",
+      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM130RV_1200_L.jpg"
+    },
+    {
+      "id": "f32d6a6b6fc83068",
+      "title": "Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg",
+      "excerpt": "Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg",
+      "url": "https://www.investing.com/news/stock-market-news/softbank-puts-ai-data-center-ipo-plans-on-hold-amid-funding-questions-bloomberg-5104060",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-25T03:52:05.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXMPEA720CV_M.jpg"
+    },
+    {
+      "id": "32fdcdaee955e6a8",
+      "title": "Japan agrees record $10 billion in US troop hosting payment",
+      "excerpt": "Japan agrees record $10 billion in US troop hosting payment",
+      "url": "https://www.investing.com/news/economy-news/japan-agrees-record-10-billion-in-us-troop-hosting-payment-5104056",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-25T03:48:03.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXMPEM0J115_1200_L.jpg"
+    },
+    {
+      "id": "4bb5ac2c52327118",
+      "title": "Nikkei falls as chipmaking shares track U.S. declines; China stocks retreat",
+      "excerpt": "Nikkei falls as chipmaking shares track U.S. declines; China stocks retreat",
+      "url": "https://www.investing.com/news/stock-market-news/nikkei-falls-as-chipmaking-shares-track-us-declines-china-stocks-retreat-5104059",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-25T03:20:03.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXMPEB40170_M.jpg"
+    },
+    {
+      "id": "2792511af22503f4",
+      "title": "When and Where to Watch ‘Harry Potter and the Philosopher’s Stone’ TV Reboot",
+      "excerpt": "The adaptation's inaugural season pulls from the first of seven 'Harry Potter' books.",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-harry-potter-tv-series-2026-hbo-max-free-trial-1236783857",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-25T02:56:45.000Z"
     },
     {
       "id": "243f9e09c556cfc0",
-      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
       "excerpt": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
       "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
       "source": "BBC News",
       "category": "Science",
-      "publishedAt": "2026-12-24T23:14:29.000Z",
+      "publishedAt": "2026-12-25T01:21:15.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg"
+    },
+    {
+      "id": "14456e3076d16227",
+      "title": "Please Stop Messing With ‘Fairytale of New York’",
+      "excerpt": "Most holiday covers are chill, but it’s time to go Scrooge on this trend.",
+      "url": "https://www.hollywoodreporter.com/music/music-news/fairytale-of-new-york-best-christmas-holiday-song-pogues-1236783842",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-25T01:16:16.000Z"
+    },
+    {
+      "id": "827c0b830c5e7766",
+      "title": "What it's like to work the Christmas shift - by those on the NHS front line",
+      "excerpt": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o",
+      "source": "BBC News",
+      "category": "Health",
+      "publishedAt": "2026-12-25T00:06:55.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44d9/live/e3e56c70-fa2a-11f1-89f2-4ff09550d950.jpg"
     },
     {
       "id": "c3e52b78650e67a6",
@@ -71,7 +169,7 @@
       "source": "BBC News",
       "category": "Science",
       "publishedAt": "2026-12-24T23:14:26.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22d/live/ad377900-ffea-11f1-83aa-1be806eb3ef7.png"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
       "id": "8862e61d11bf654b",
@@ -132,36 +230,6 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e59/live/7802c5b0-ffe4-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "id": "950f5940b3986be2",
-      "title": "Dollar eases as China trade truce lifts yuan, inflation limits losses",
-      "excerpt": "Dollar eases as China trade truce lifts yuan, inflation limits losses",
-      "url": "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-24T22:26:04.000Z",
-      "imageUrl": "https://content-media.investing.com/news/LYNXMPEM3R0Z9_1200_L.jpg"
-    },
-    {
-      "id": "70e232934b42eb64",
-      "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
-      "excerpt": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook",
-      "url": "https://www.investing.com/news/commodities-news/gold-prices-mixed-as-us-spending-data-fed-rate-outlook-keep-investors-cautious-5103650",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-24T22:21:47.000Z",
-      "imageUrl": "https://content-media.investing.com/news/LYNXNPEB8N174_M.jpg"
-    },
-    {
-      "id": "34218c5a3b447b3e",
-      "title": "Citi raises Celsius price target to $48, sees brand recovery and Alani Nu growth",
-      "excerpt": "Citi raises Celsius price target to $48, sees brand recovery and Alani Nu growth",
-      "url": "https://www.investing.com/news/stock-market-news/citi-raises-celsius-price-target-to-48-sees-brand-recovery-and-alani-nu-growth-5104042",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-24T22:15:37.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEL450ZT_L.jpg"
-    },
-    {
       "id": "a36a6a813017de8c",
       "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
       "excerpt": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
@@ -172,16 +240,6 @@
       "imageUrl": "https://images.mktw.net/im-62481411"
     },
     {
-      "id": "88da3d36eb64dca7",
-      "title": "Western Gold closes first tranche, raises CAD$1.56M",
-      "excerpt": "Western Gold closes first tranche, raises CAD$1.56M",
-      "url": "https://www.investing.com/news/company-news/western-gold-closes-first-tranche-raises-cad156m-93CH-5104041",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-24T22:04:30.000Z",
-      "imageUrl": "https://content-media.investing.com/news/LYNXMPEM1P0JL_1200_L.jpg"
-    },
-    {
       "id": "32ce33bb59a2dc04",
       "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
       "excerpt": "A Scots-based scientist is spending her Christmas Day working on Christmas Island.",
@@ -190,26 +248,6 @@
       "category": "Science",
       "publishedAt": "2026-12-24T22:02:12.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92ee/live/5a58e6b0-ffc2-11f1-b462-6bbda1ac84cb.png"
-    },
-    {
-      "id": "12ff64bb1edc217d",
-      "title": "Explainer-Here’s what’s in the China chip curbs bill Trump will sign",
-      "excerpt": "Explainer-Here’s what’s in the China chip curbs bill Trump will sign",
-      "url": "https://www.investing.com/news/stock-market-news/explainerheres-whats-in-the-china-chip-curbs-bill-trump-will-sign-5104039",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-24T21:54:52.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMB21BA_L.jpg"
-    },
-    {
-      "id": "9086c03ab00b5ea1",
-      "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-      "excerpt": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-24T21:42:16.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBN0LK_L.jpg"
     },
     {
       "id": "1ad9917f6af848c6",
@@ -232,16 +270,6 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26e2/live/d2f304d0-ffa3-11f1-ac92-95e673322aa2.jpg"
     },
     {
-      "id": "6a462957cde95ad2",
-      "title": "Mexico stocks higher at close of trade; S&P/BMV IPC up 0.07%",
-      "excerpt": "Mexico stocks higher at close of trade; S&P/BMV IPC up 0.07%",
-      "url": "https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-007-5104036",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-24T21:30:06.000Z",
-      "imageUrl": "https://content-media.investing.com/news/Mexican_Stock_Exchange_M_1440056303.jpg"
-    },
-    {
       "id": "36b84c5dd1dd1429",
       "title": "‘Jumanji: Open World’ to Lead New Christmas Box Office Options as ‘Doomsday’ Eyes Repeat Win",
       "excerpt": "'Werwulf,' 'Mr. Irrelevant' and 'The Angry Birds Movie 3' are among the newcomers for the holiday frame.",
@@ -249,16 +277,6 @@
       "source": "The Hollywood Reporter",
       "category": "Entertainment",
       "publishedAt": "2026-12-24T21:27:35.000Z"
-    },
-    {
-      "id": "c819b6abbf708ae9",
-      "title": "Colombia stocks higher at close of trade; COLCAP up 1.02%",
-      "excerpt": "Colombia stocks higher at close of trade; COLCAP up 1.02%",
-      "url": "https://www.investing.com/news/stock-market-news/colombia-stocks-higher-at-close-of-trade-colcap-up-102-5104035",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-24T21:25:06.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEHAT0R7_L.jpg"
     },
     {
       "id": "881238c387a632cd",
@@ -291,10 +309,10 @@
       "imageUrl": "https://images.mktw.net/im-84333710"
     },
     {
-      "id": "184c0e8fc95fc983",
+      "id": "365e03d1dd26d151",
       "title": "BBC Inside Science",
       "excerpt": "We explore the science and near-global impacts of the extreme weather phenomenon El Nino",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct978s",
+      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_south_asia",
       "source": "BBC News",
       "category": "Science",
       "publishedAt": "2026-12-24T21:00:00.000Z",
@@ -322,8 +340,8 @@
     },
     {
       "id": "3f33f18d5f8034a4",
-      "title": "‘Harry Potter’ Takes Over the HBO Max App With New Features, Profiles (EXCLUSIVE)",
-      "excerpt": "Revelio, HBO Max! Ahead of the launch of HBO’s $200 million adaptation of “Harry Potter,” the marketing team have given its streaming platform, HBO Max, a magical update. The app, which is available in 110 territories",
+      "title": "‘Harry Potter’ Takes Over the HBO Max App With New Features (EXCLUSIVE)",
+      "excerpt": "Revelio, HBO Max! Ahead of the launch of HBO’s $200 million adaptation of “Harry Potter,” the marketing team have given its streaming platform, HBO Max, a magical update. The app, which is available in 130 territories",
       "url": "https://variety.com/2026/tv/global/harry-potter-hbo-max-app-features-profiles-1236984298",
       "source": "Variety",
       "category": "Entertainment",
@@ -602,15 +620,6 @@
       "imageUrl": "https://variety.com/wp-content/uploads/2026/12/SRK-King-poster.jpg"
     },
     {
-      "id": "eba8467848b6a182",
-      "title": "Amazon Dropped ‘Artificial’ After CEO Andy Jassy Watched It",
-      "excerpt": "The Wall Street Journal reported that after Jassy saw a cut, he spoke to Prime Video chief Mike Hopkins about finding another option for the film, which it ultimately sold to Neon.",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/amazon-dropped-artificial-movie-after-ceo-andy-jassy-watched-1236783662",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-24T16:30:03.000Z"
-    },
-    {
       "id": "554bde8bbfc67fa6",
       "title": "Charter Sues L.A. Lakers Over $200 Million Spectrum SportsNet Deal",
       "excerpt": "The fight between cable giant Charter Communications and the Los Angeles Lakers just got litigious. Charter sued the NBA team Dec. 23 in the U.S. District Court for the Central District of California Western Division",
@@ -697,15 +706,6 @@
       "category": "Business",
       "publishedAt": "2026-12-24T15:28:06.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg"
-    },
-    {
-      "id": "dcf40ff0439b88e7",
-      "title": "Lakers’ Multibillion Dollar TV Rights Battle Gets Ugly",
-      "excerpt": "Charter filed a lawsuit against the NBA team, appearing to try to get out ahead of any legal action as it looks to avoid making a $200 million payment before the end of the year.",
-      "url": "https://www.hollywoodreporter.com/business/business-news/charter-lawsuit-lakers-1236783646",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-24T15:26:41.000Z"
     },
     {
       "id": "338d2cd685f1974f",
@@ -975,14 +975,14 @@
       "publishedAt": "2026-12-24T11:11:57.000Z"
     },
     {
-      "id": "616aeffcc8ab98c1",
-      "title": "The Best Shopping in NYC, According to Vogue Staffers",
-      "excerpt": "We at Vogue consider ourselves dedicated and discerning shoppers—and we’ve decided not to gatekeep our favorite spots in New York City.",
-      "url": "https://www.vogue.com/article/the-best-shopping-in-nyc-according-to-vogue-staffers",
+      "id": "64c4fa92b1f1d6a4",
+      "title": "The 5 Biggest Red Carpet Trends Of 2026",
+      "excerpt": "Naked dressing is still the norm and Carolyn Bessette-Kennedy was the muse of the year. These are the biggest red-carpet fashion trends of 2026.",
+      "url": "https://www.vogue.com/article/the-5-biggest-red-carpet-trends-of-2026",
       "source": "Vogue",
       "category": "Lifestyle",
       "publishedAt": "2026-12-24T11:00:00.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/6aa696c4fcd6536429f7301a/master/pass/_MG_0423.JPEG"
+      "imageUrl": "https://assets.vogue.com/photos/6b119e06f9979db0517cdccb/master/pass/AN-vogue-171126.gif"
     },
     {
       "id": "70fa4117427d2755",
