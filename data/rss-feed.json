@@ -1,8 +1,274 @@
 {
-  "updatedAt": "2026-12-25T15:33:58.038Z",
+  "updatedAt": "2026-12-25T21:11:23.956Z",
   "feedCount": 21,
   "itemCount": 140,
   "items": [
+    {
+      "id": "fdc2df7ea43ee337",
+      "title": "Romeo Gigli Spring 1999 Ready-to-Wear",
+      "excerpt": "Romeo Gigli Spring 1999 Ready-to-Wear",
+      "url": "https://www.vogue.com/fashion-shows/spring-1999-ready-to-wear/romeo-gigli",
+      "source": "Vogue",
+      "category": "Lifestyle",
+      "publishedAt": "2026-12-25T21:08:01.000Z",
+      "imageUrl": "https://assets.vogue.com/photos/6b23afc9a9a6ddfe68b26883/master/pass/00001-romeo-gigli-spring-1999-ready-to-wear-CN10074071.jpg"
+    },
+    {
+      "id": "940f2228768505b1",
+      "title": "Romeo Gigli Spring 1996 Ready-to-Wear",
+      "excerpt": "Romeo Gigli Spring 1996 Ready-to-Wear",
+      "url": "https://www.vogue.com/fashion-shows/spring-1996-ready-to-wear/romeo-gigli",
+      "source": "Vogue",
+      "category": "Lifestyle",
+      "publishedAt": "2026-12-25T21:08:01.000Z",
+      "imageUrl": "https://assets.vogue.com/photos/6b25120831fbcb3e440c1e47/master/pass/00008-romeo-gigli-spring-1996-ready-to-wear-CN10074053.jpg"
+    },
+    {
+      "id": "26836a25f18a55dd",
+      "title": "‘Harry Potter’ Star Nick Frost on Reimagining Hagrid, His 7’5” Body Double and Finding the Right ‘You’re a Wizard, Harry’ Delivery",
+      "excerpt": "SPOILER ALERT: This story contains plot details from the first two episodes of “Harry Potter and the Philosopher’s Stone,” now streaming on HBO Max. In the first episode of HBO’s “Harry Potter” series, Nick Frost’s",
+      "url": "https://variety.com/2026/tv/news/nick-frost-harry-potter-hagrid-body-double-youre-a-wizard-1236981679",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-25T21:00:00.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/nick-frost.jpg"
+    },
+    {
+      "id": "c11b92b689e77a75",
+      "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+      "excerpt": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+      "url": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-25T20:36:17.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBO0HC_L.jpg"
+    },
+    {
+      "id": "cf4a8ad18a08ba82",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "excerpt": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-25T20:30:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-88436405"
+    },
+    {
+      "id": "b1d7bd090eae3897",
+      "title": "‘Doomsday’ Conquers Second-Best Christmas Eve With $24M as ‘Jumanji’ Unboxes $5M in Previews",
+      "excerpt": "'Avengers: Doomsday' matches a historic pace to $500 million domestically as 'Werwulf' and 'Mr. Irrelevant' also debut as holiday newcomers.",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-christmas-jumanji-werwulf-1236783945",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-25T20:19:55.000Z"
+    },
+    {
+      "id": "fef75610c3febb1b",
+      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "excerpt": "“Her employer does not offer any retirement plan.”",
+      "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-25T20:12:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-85577589"
+    },
+    {
+      "id": "1c454ac7db7e1379",
+      "title": "Here’s Your First Look at ‘Bridgerton’ Season 5",
+      "excerpt": "The next season’s eight glorious, new episodes can’t come soon enough.",
+      "url": "https://www.vogue.com/article/first-look-bridgerton-season-5",
+      "source": "Vogue",
+      "category": "Lifestyle",
+      "publishedAt": "2026-12-25T19:56:32.000Z",
+      "imageUrl": "https://assets.vogue.com/photos/6b2ec8a402149ec0098c290e/master/pass/BRIDGERTON_503_Unit_04362R2.jpg"
+    },
+    {
+      "id": "71744c2c6239cafc",
+      "title": "Bitcoin nears $50k as crypto extends Christmas rebound",
+      "excerpt": "Bitcoin nears $50k as crypto extends Christmas rebound",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-25T19:46:21.000Z",
+      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEIB10GN_L.jpg"
+    },
+    {
+      "id": "a36a6a813017de8c",
+      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+      "excerpt": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
+      "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-25T19:15:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-62481411"
+    },
+    {
+      "id": "0e33b12482970689",
+      "title": "Goods trade balance and retail inventories among key data due Monday",
+      "excerpt": "Goods trade balance and retail inventories among key data due Monday",
+      "url": "https://www.investing.com/news/stock-market-news/goods-trade-balance-and-retail-inventories-among-key-data-due-monday-93CH-5104111",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-25T19:00:52.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXMPEBBR0PM_M.jpg"
+    },
+    {
+      "id": "f142fb31fb30d4fd",
+      "title": "Strictly Come Dancing crowns its Christmas champions",
+      "excerpt": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
+      "url": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o",
+      "source": "BBC News",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-25T18:38:38.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aaed/live/c925a140-fb09-11f1-a65e-c357c97eeb8b.jpg"
+    },
+    {
+      "id": "a1ca94012bfd4d88",
+      "title": "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
+      "excerpt": "“Avengers: Doomsday” dominated at the box office on Christmas Eve, with Disney’s Marvel sequel unwrapping $24.2 million on Thursday from 4,020 North American theaters. It’s the second-biggest Christmas Eve haul after",
+      "url": "https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-25T18:37:40.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD020_308844-e1797975136834.jpg"
+    },
+    {
+      "id": "7c31e1897d7ebcb5",
+      "title": "Is it fair to ask a family member for a loan right before Christmas?",
+      "excerpt": "“I participate in a 12-step program and enabling is something we don’t do.”",
+      "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-25T18:33:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-83833120"
+    },
+    {
+      "id": "dd698de7fb05a3a3",
+      "title": "Netflix Drops Christmas Day Look at ‘Bridgerton’ Season 5, Announces Premiere Date",
+      "excerpt": "The fifth season will center around the romance between Francesca Bridgerton and Michaela Stirling.",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/netflix-bridgerton-first-look-season-five-1236783922",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-25T18:08:37.000Z"
+    },
+    {
+      "id": "9593ec7c67da4b56",
+      "title": "Trump Tells Troops He Prefers ‘Home Alone 2’ to the Original Because ‘I’m in It’",
+      "excerpt": "Donald Trump was questioned about his favorite Christmas movie, and — surprise! — it’s the one in which he makes a cameo. On a phone call with a United States service member on Christmas Eve, Trump first said his",
+      "url": "https://variety.com/2026/film/news/trump-favorite-christmas-movie-home-alone-2-1236984431",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-25T18:02:34.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/2311439353.jpg"
+    },
+    {
+      "id": "35d367a4718e8050",
+      "title": "Harry Potter fans and critics give their verdicts on new TV show",
+      "excerpt": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo",
+      "source": "BBC News",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-25T17:42:42.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e978/live/150ff190-0065-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "id": "ca6d4edb351d3190",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "excerpt": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
+      "source": "BBC News",
+      "category": "Science",
+      "publishedAt": "2026-12-25T17:30:13.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png"
+    },
+    {
+      "id": "6e441054fbcb5e4c",
+      "title": "US military says no major long-range attacks reported during Ukraine ceasefire",
+      "excerpt": "US military says no major long-range attacks reported during Ukraine ceasefire",
+      "url": "https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-25T17:18:43.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXMPEM580RJ_1200_L.jpg"
+    },
+    {
+      "id": "03174817b1106a12",
+      "title": "Bo International Strengthens Essential Oil Production Portfolio For International Businesses",
+      "excerpt": "Bo International Strengthens Essential Oil Production Portfolio For International Businesses",
+      "url": "https://www.investing.com/news/press-releases/bo-international-strengthens-essential-oil-production-portfolio-for-international-businesses-5104108",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-25T17:06:19.000Z",
+      "imageUrl": "https://content-media.investing.com/news/1200_1_800x533_L_1783516233.jpg"
+    },
+    {
+      "id": "c9bd27e860853400",
+      "title": "‘Harry Potter’ Review: HBO Delivers a Whimsical, Magical Reentry Into the Wizarding World",
+      "excerpt": "It’s been nearly 30 years since J.K. Rowling’s novel “Harry Potter and the Philosopher’s Stone” debuted in the U.K., and quickly became a global sensation. Just four years later, Warner Bros. launched the film series",
+      "url": "https://variety.com/2026/tv/reviews/harry-potter-review-hbo-1236983071",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-25T16:57:22.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/split-image-1000_67d84a.jpg"
+    },
+    {
+      "id": "eb67ed3b381d4061",
+      "title": "Scott Eastwood Speaks Out After Father Clint Eastwood’s Death, Says “Family Can Feel” the “Love and Support”",
+      "excerpt": "Scott, who followed in his father's Hollywood footsteps, has appeared in four of Clint's movies.",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/scott-eastwood-pays-tribute-father-clint-eastwood-death-1236782815",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-25T16:43:06.000Z"
+    },
+    {
+      "id": "ca8c6e914873ab7e",
+      "title": "Scott Eastwood Thanks Fans for ‘Love and Support’ Following Dad Clint’s Death: ‘Our Family Can Feel It’",
+      "excerpt": "Scott Eastwood has spoken out publicly for the first time since his father, legendary actor and director Clint Eastwood, died Tuesday at 96. “Thanks for all the love and support, our family can feel it,” Eastwood wrote",
+      "url": "https://variety.com/2026/film/news/clint-eastwood-son-scott-eastwood-tribute-1236983427",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-25T16:36:57.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/GettyImages-72129563.jpg"
+    },
+    {
+      "id": "ac9846eb683d02fb",
+      "title": "Hackers stole payment data in cyber incident at Italy’s Nexi, company blog says",
+      "excerpt": "Hackers stole payment data in cyber incident at Italy’s Nexi, company blog says",
+      "url": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-25T16:36:23.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBO0FV_L.jpg"
+    },
+    {
+      "id": "5b1c819a38c23edd",
+      "title": "Projectile strikes tanker off Saudi Arabia’s Al Jubail, UKMTO says",
+      "excerpt": "Projectile strikes tanker off Saudi Arabia’s Al Jubail, UKMTO says",
+      "url": "https://www.investing.com/news/economy-news/projectile-strikes-tanker-off-saudi-arabias-al-jubail-ukmto-says-5104104",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-25T16:34:02.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXNPEC210AM_M.jpg"
+    },
+    {
+      "id": "4f2c7ca272168771",
+      "title": "Israel stocks lower at close of trade; TA 35 down 0.82%",
+      "excerpt": "Israel stocks lower at close of trade; TA 35 down 0.82%",
+      "url": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-082-5104103",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-25T15:55:04.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXMPED1K0VN_M.jpg"
+    },
+    {
+      "id": "a6f7375c64b8955e",
+      "title": "Green and Mean 60 Years On: How Dr. Seuss’ Animated Grinch Special Stole a Holiday and Hearts",
+      "excerpt": "Seuss Enterprises CEO Susan Brandt, the descendants of co-director Chuck Jones and star Boris Karloff and creatives behind Universal theme parks’ bicoastal “Grinchmas” unwrap how 1966's 'How the Grinch Stole Christmas!'",
+      "url": "https://www.hollywoodreporter.com/tv/tv-features/how-the-grinch-stole-christmas-tv-special-60th-anniversary-1236781434",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-25T15:45:00.000Z"
+    },
     {
       "id": "f3fbf924d9e28dbd",
       "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
@@ -13,24 +279,14 @@
       "publishedAt": "2026-12-25T15:33:18.000Z"
     },
     {
-      "id": "fdc2df7ea43ee337",
-      "title": "Romeo Gigli Spring 1999 Ready-to-Wear",
-      "excerpt": "Romeo Gigli Spring 1999 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-1999-ready-to-wear/romeo-gigli",
-      "source": "Vogue",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-25T15:30:17.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/6b23afc9a9a6ddfe68b26883/master/pass/00001-romeo-gigli-spring-1999-ready-to-wear-CN10074071.jpg"
-    },
-    {
-      "id": "940f2228768505b1",
-      "title": "Romeo Gigli Spring 1996 Ready-to-Wear",
-      "excerpt": "Romeo Gigli Spring 1996 Ready-to-Wear",
-      "url": "https://www.vogue.com/fashion-shows/spring-1996-ready-to-wear/romeo-gigli",
-      "source": "Vogue",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-25T15:30:17.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/6b25120831fbcb3e440c1e47/master/pass/00008-romeo-gigli-spring-1996-ready-to-wear-CN10074053.jpg"
+      "id": "c84a24a85121e5ef",
+      "title": "Turkey stocks lower at close of trade; BIST 100 down 0.19%",
+      "excerpt": "Turkey stocks lower at close of trade; BIST 100 down 0.19%",
+      "url": "https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-25T15:30:03.000Z",
+      "imageUrl": "https://content-media.investing.com/news/Istanbul_Stock_Exchange_M_1440056250.jpg"
     },
     {
       "id": "a74a490f5de4e5a2",
@@ -62,16 +318,6 @@
       "publishedAt": "2026-12-25T14:35:00.000Z"
     },
     {
-      "id": "7c31e1897d7ebcb5",
-      "title": "Is it fair to ask a family member for a loan right before Christmas?",
-      "excerpt": "“I participate in a 12-step program and enabling is something we don’t do.”",
-      "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-25T14:30:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-83833120"
-    },
-    {
       "id": "a3afd0b02bb3ccdc",
       "title": "NBA on Christmas Day: Celebrities Courtside Throughout the Years",
       "excerpt": "It's the most wonderful time of the year... to watch basketball. From Rihanna to Timothée Chalamet, The Hollywood Reporter rounds up stars who've spent the holiday at NBA games.",
@@ -98,16 +344,6 @@
       "category": "Finance",
       "publishedAt": "2026-12-25T13:30:00.000Z",
       "imageUrl": "https://images.mktw.net/im-81259084"
-    },
-    {
-      "id": "ca6d4edb351d3190",
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "excerpt": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
-      "source": "BBC News",
-      "category": "Science",
-      "publishedAt": "2026-12-25T13:26:26.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png"
     },
     {
       "id": "2cd0c62e6691e64f",
@@ -147,36 +383,6 @@
       "category": "Lifestyle",
       "publishedAt": "2026-12-25T13:00:00.000Z",
       "imageUrl": "https://assets.vogue.com/photos/6b25ad07e7e88536f87530d2/master/pass/2187568014"
-    },
-    {
-      "id": "b896594c2debbee1",
-      "title": "Russia’s Samolet secures about $2.3 bln debt restructuring deal with banks",
-      "excerpt": "Russia’s Samolet secures about $2.3 bln debt restructuring deal with banks",
-      "url": "https://www.investing.com/news/company-news/russias-samolet-secures-about-23-bln-debt-restructuring-deal-with-banks-5104089",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-25T12:48:16.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM721MT_L.jpg"
-    },
-    {
-      "id": "e21afd4054ce3ecf",
-      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
-      "excerpt": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
-      "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-25T12:30:23.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBN0YM_L.jpg"
-    },
-    {
-      "id": "a36a6a813017de8c",
-      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-      "excerpt": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
-      "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-25T12:30:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-62481411"
     },
     {
       "id": "01e00e9a7ba9c931",
@@ -228,16 +434,6 @@
       "imageUrl": "https://images.mktw.net/im-88436405"
     },
     {
-      "id": "6e441054fbcb5e4c",
-      "title": "Russia and Ukraine swap accusations over Christmas ceasefire",
-      "excerpt": "Russia and Ukraine swap accusations over Christmas ceasefire",
-      "url": "https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-25T11:18:20.000Z",
-      "imageUrl": "https://content-media.investing.com/news/LYNXMPEM580RJ_1200_L.jpg"
-    },
-    {
       "id": "82a991178becc94b",
       "title": "Every Outfit Kate Middleton Has Worn on Christmas Day",
       "excerpt": "From her burgundy Catherine Walker coat dress to her plaid Miu Miu coat, Kate Middleton, the Princess of Wales, never fails to nail the Christmas Day dress code. See all of Kate Middleton’s Christmas Day outfits to date.",
@@ -246,46 +442,6 @@
       "category": "Lifestyle",
       "publishedAt": "2026-12-25T11:13:43.000Z",
       "imageUrl": "https://assets.vogue.com/photos/658467081b84bf1439e16a32/master/pass/CCHRISTMAS-ECHAN-HOLDER.jpg"
-    },
-    {
-      "id": "da92c20a894fbc79",
-      "title": "China’s central bank vows to maintain financial market stability",
-      "excerpt": "China’s central bank vows to maintain financial market stability",
-      "url": "https://www.investing.com/news/economy-news/chinas-central-bank-vows-to-maintain-financial-market-stability-5104084",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-25T11:13:11.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBO0B2_L.jpg"
-    },
-    {
-      "id": "d7cedc3a41c72585",
-      "title": "Uzbek president promises banking privatisations and IPOs in 2027",
-      "excerpt": "Uzbek president promises banking privatisations and IPOs in 2027",
-      "url": "https://www.investing.com/news/stock-market-news/uzbek-president-promises-banking-privatisations-and-ipos-in-2027-5104083",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-25T11:12:39.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBO0AP_L.jpg"
-    },
-    {
-      "id": "a54a950a14e0ae3d",
-      "title": "Fulgent Genetics surged 64% after InvestingPro flagged it as undervalued",
-      "excerpt": "Fulgent Genetics surged 64% after InvestingPro flagged it as undervalued",
-      "url": "https://www.investing.com/news/investment-ideas/fulgent-genetics-surged-64-after-investingpro-flagged-it-as-undervalued-93CH-5104082",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-25T11:09:27.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM4510G_1200_L.jpg"
-    },
-    {
-      "id": "953912669b66c728",
-      "title": "InvestingPro’s Fair Value flagged TOP Financial’s 56% plunge one month early",
-      "excerpt": "InvestingPro’s Fair Value flagged TOP Financial’s 56% plunge one month early",
-      "url": "https://www.investing.com/news/investment-ideas/investingpros-fair-value-flagged-top-financials-56-plunge-one-month-early-93CH-5104081",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-25T11:02:10.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM40318_1200_L.jpg"
     },
     {
       "id": "8c8fed670f1fcf0d",
@@ -308,14 +464,14 @@
       "imageUrl": "https://variety.com/wp-content/uploads/2026/12/dominic-mclaughlin.jpg"
     },
     {
-      "id": "175064252a7373bd",
-      "title": "The Most-Saved Vogue Runway Images of 2026",
-      "excerpt": "These were the most-saved images of 2026 on the Vogue app.",
-      "url": "https://www.vogue.com/slideshow/the-most-saved-images-of-2026",
+      "id": "b71c1759d904dcb7",
+      "title": "How the Costumes of ‘Coward’ Transformed Military Supplies Into Dresses",
+      "excerpt": "Costume designer Isabel Van Renterghem reveals how a vintage parachute, sandbags, and military supplies became theatrical costumes in Lukas Dhont’s new World War I film “Coward.”",
+      "url": "https://www.vogue.com/article/how-coward-turned-the-materials-of-war-into-ingenious-costumes",
       "source": "Vogue",
       "category": "Lifestyle",
       "publishedAt": "2026-12-25T11:00:00.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/69ab25b5e452a143d3a973d5/master/pass/00046-givenchy-fall-2026-ready-to-wear-credit-brand.jpg"
+      "imageUrl": "https://assets.vogue.com/photos/6b1e165425f2f370dd95c465/master/pass/COWARD%20VW%204.jpeg"
     },
     {
       "id": "33065cd542d80d11",
@@ -328,14 +484,14 @@
       "imageUrl": "https://assets.vogue.com/photos/6b22db0a4a1636ebd03c3fbb/master/pass/01c365e863a174c631824cd207e98f06735a485e-2000x3000.jpg"
     },
     {
-      "id": "b71c1759d904dcb7",
-      "title": "How the Costumes of ‘Coward’ Transformed Military Supplies Into Dresses",
-      "excerpt": "Costume designer Isabel Van Renterghem reveals how a vintage parachute, sandbags, and military supplies became theatrical costumes in Lukas Dhont’s new World War I film “Coward.”",
-      "url": "https://www.vogue.com/article/how-coward-turned-the-materials-of-war-into-ingenious-costumes",
+      "id": "175064252a7373bd",
+      "title": "The Most-Saved Vogue Runway Images of 2026",
+      "excerpt": "These were the most-saved images of 2026 on the Vogue app.",
+      "url": "https://www.vogue.com/slideshow/the-most-saved-images-of-2026",
       "source": "Vogue",
       "category": "Lifestyle",
       "publishedAt": "2026-12-25T11:00:00.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/6b1e165425f2f370dd95c465/master/pass/COWARD%20VW%204.jpeg"
+      "imageUrl": "https://assets.vogue.com/photos/69ab25b5e452a143d3a973d5/master/pass/00046-givenchy-fall-2026-ready-to-wear-credit-brand.jpg"
     },
     {
       "id": "b1572d508db42e5f",
@@ -366,36 +522,6 @@
       "category": "Lifestyle",
       "publishedAt": "2026-12-25T11:00:00.000Z",
       "imageUrl": "https://assets.vogue.com/photos/6b11c406187be9fc2e2e64ba/master/pass/CN00029754%20(1).jpg"
-    },
-    {
-      "id": "7862469529096d52",
-      "title": "The ‘Hobby Holiday’ Is Here—Why Travelers Are Planning Trips Around Their Passions",
-      "excerpt": "From mahjong nights in Texas to hawk walks in Suffolk, these hotels are turning vacation time into passion-project time.",
-      "url": "https://www.vogue.com/article/hobby-holidays-trend",
-      "source": "Vogue",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-25T10:56:57.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/6b2e44da64e9f30950e1513e/master/pass/VO1126_Birdwatching_04.jpeg"
-    },
-    {
-      "id": "14668a1ddc2025e4",
-      "title": "South Korea customs says suspected AI hack leaked personal data",
-      "excerpt": "South Korea customs says suspected AI hack leaked personal data",
-      "url": "https://www.investing.com/news/economy-news/south-korea-customs-says-suspected-ai-hack-leaked-personal-data-5104080",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-25T10:49:52.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEK5O0UA_L.jpg"
-    },
-    {
-      "id": "5c022ebe2c12cf2c",
-      "title": "China Merchants Bank says leaked data claim is fake- Caixin Global Investing.com",
-      "excerpt": "China Merchants Bank says leaked data claim is fake- Caixin Global Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/china-merchants-bank-says-leaked-data-claim-is-fake-caixin-global---investingcom-5104079",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-25T10:18:56.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEL04053_L.jpg"
     },
     {
       "id": "359784e508748daa",
@@ -518,7 +644,7 @@
     },
     {
       "id": "14456e3076d16227",
-      "title": "Please Stop Messing With ‘Fairytale of New York’",
+      "title": "Please Stop Messing With “Fairytale of New York”",
       "excerpt": "Most holiday covers are chill, but it’s time to go Scrooge on this recent trend.",
       "url": "https://www.hollywoodreporter.com/music/music-news/fairytale-of-new-york-best-christmas-holiday-song-pogues-1236783842",
       "source": "The Hollywood Reporter",
@@ -555,16 +681,6 @@
       "publishedAt": "2026-12-24T23:11:32.000Z"
     },
     {
-      "id": "2d98b7c7186b61f0",
-      "title": "‘Frieren’ Star Ichinose Kana to Lead Viz Media Anime of Julietta Suzuki’s ‘Otaku Vampire’s Love Bite’ (EXCLUSIVE)",
-      "excerpt": "Ichinose Kana, the voice actor known for “Frieren: Beyond Journey’s End,” “Mobile Suit Gundam: The Witch from Mercury” and “Medalist,” has been cast as the lead of “Otaku Vampire’s Love Bite,” the TV anime based on",
-      "url": "https://variety.com/2026/tv/news/frieren-star-ichinose-kana-otaku-vampires-love-bite-anime-1236981188",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-24T23:00:00.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Ichinose-Kana-Otaku-Vampires-Love-Bite.jpg"
-    },
-    {
       "id": "5dfe14ca73955773",
       "title": "Au Revoir, ‘Emily in Paris’: Why Netflix’s Unrepentant Ode to Capitalism Was, Unfortunately, the Show of Our Time",
       "excerpt": "SPOILER ALERT: This article contains light spoilers for the final season of “Emily in Paris,” now streaming on Netflix. You could find a worse way to track the decline of the American dream than the arc of the Darren",
@@ -573,6 +689,16 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-24T23:00:00.000Z",
       "imageUrl": "https://variety.com/wp-content/uploads/2026/12/EIP_Unit_03467R.jpg"
+    },
+    {
+      "id": "2d98b7c7186b61f0",
+      "title": "‘Frieren’ Star Ichinose Kana to Lead Viz Media Anime of Julietta Suzuki’s ‘Otaku Vampire’s Love Bite’ (EXCLUSIVE)",
+      "excerpt": "Ichinose Kana, the voice actor known for “Frieren: Beyond Journey’s End,” “Mobile Suit Gundam: The Witch from Mercury” and “Medalist,” has been cast as the lead of “Otaku Vampire’s Love Bite,” the TV anime based on",
+      "url": "https://variety.com/2026/tv/news/frieren-star-ichinose-kana-otaku-vampires-love-bite-anime-1236981188",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-24T23:00:00.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Ichinose-Kana-Otaku-Vampires-Love-Bite.jpg"
     },
     {
       "id": "125c1291bcb99fb7",
@@ -612,15 +738,6 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-24T21:31:04.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26e2/live/d2f304d0-ffa3-11f1-ac92-95e673322aa2.jpg"
-    },
-    {
-      "id": "36b84c5dd1dd1429",
-      "title": "‘Jumanji: Open World’ to Lead New Christmas Box Office Options as ‘Doomsday’ Eyes Repeat Win",
-      "excerpt": "'Werwulf,' 'Mr. Irrelevant' and 'The Angry Birds Movie 3' are among the newcomers for the holiday frame.",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-1236783705",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-24T21:27:35.000Z"
     },
     {
       "id": "670ecb85a4bfb539",
@@ -673,36 +790,6 @@
       "imageUrl": "https://images.mktw.net/im-45176413"
     },
     {
-      "id": "3f33f18d5f8034a4",
-      "title": "‘Harry Potter’ Takes Over the HBO Max App With New Features (EXCLUSIVE)",
-      "excerpt": "Revelio, HBO Max! Ahead of the launch of HBO’s $200 million adaptation of “Harry Potter,” the marketing team have given its streaming platform, HBO Max, a magical update. The app, which is available in 130 territories",
-      "url": "https://variety.com/2026/tv/global/harry-potter-hbo-max-app-features-profiles-1236984298",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-24T20:15:00.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/HarryPotter-alastair-stout-dominic-mclaughlin-Christmas.jpg"
-    },
-    {
-      "id": "2a73090f437adab7",
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "excerpt": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-24T19:30:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-87755380"
-    },
-    {
-      "id": "0f33c0c77a22545f",
-      "title": "Gabriel Iglesias on His 10th Comedy Special, Staying Out of Politics and His Joke About Being in the Epstein Files",
-      "excerpt": "Gabriel Iglesias wished his fans a merry Christmas with a new Netflix special. His 10th stand-up hour, “Lone Star Fluffy,” brings the animated, affable comedian to San Antonio, which he calls his “home away from home.”",
-      "url": "https://variety.com/2026/tv/news/gabriel-iglesias-netflix-special-epstein-files-joke-1236984346",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-24T19:30:00.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/GISS_2026_Unit_00635R_C-e1798136020245.jpg"
-    },
-    {
       "id": "fad42259d60e3f1e",
       "title": "Demand for cash jumps in Canada after cyber-attack warning",
       "excerpt": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
@@ -711,25 +798,6 @@
       "category": "Business",
       "publishedAt": "2026-12-24T19:16:27.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg"
-    },
-    {
-      "id": "6005f27dd28a2dd9",
-      "title": "U2 Releasing New Version of ‘Bono & The Edge: A Sort of Christmas Homecoming, With David Letterman’ on Christmas Eve",
-      "excerpt": "\"A winter's night in a Dublin pub. Music and friends, songs and stories. A very special moment in time,\" the band posted on X.",
-      "url": "https://www.hollywoodreporter.com/music/music-news/u2-bono-the-edge-christmas-homecoming-david-letterman-new-1236783699",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-24T19:16:02.000Z"
-    },
-    {
-      "id": "b83431aa99b5cdd7",
-      "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-      "excerpt": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
-      "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-24T19:08:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-99240166"
     },
     {
       "id": "51334151e46f72f8",
@@ -742,15 +810,6 @@
       "imageUrl": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_1893717378-1024x576.jpeg"
     },
     {
-      "id": "18c90f9e6e79e2fe",
-      "title": "‘Emily in Paris’ Stars Tease “Serious Closure” in Final Season: “I Cried When I Read the Ending”",
-      "excerpt": "The Lily Collins-starring comedy initially faced criticism from French media outlets, but now the Netflix hit is wrapping on its own terms after six seasons with the denouement creator Darren Star envisioned \"for a long",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/emily-in-paris-end-darren-star-lucas-bravo-minnie-driver-1236783695",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-24T18:45:38.000Z"
-    },
-    {
       "id": "c88849d0e935bfcc",
       "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
       "excerpt": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
@@ -761,15 +820,6 @@
       "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg"
     },
     {
-      "id": "acf62ca653f55ef5",
-      "title": "‘The Studio’ Creators Seth Rogen and Evan Goldberg Reveal How Madonna Biopic Became Part of Season 2 Story Line",
-      "excerpt": "They also hope that this spurs the long-gestating film to finally get made: \"I want to see this movie so f ing badly. I think everyone will after this. And they’ll want Julia Garner to be the star of it.”",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/the-studio-seth-rogen-evan-goldberg-madonna-biopic-season-2-1236783689",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-24T18:03:16.000Z"
-    },
-    {
       "id": "3a72219d3dbc15ac",
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "excerpt": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\"",
@@ -778,26 +828,6 @@
       "category": "Technology",
       "publishedAt": "2026-12-24T18:00:00.000Z",
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "b3fc661e78e484f0",
-      "title": "Peacock’s ‘The Traitors’ Season Premiere and Ariana Grande Concert Film to Get Special Airings on NBC",
-      "excerpt": "Santa Peacock is leaving an Ariana Grande and “Traitors” surprise in the NBC stockings. NBC was set to announce on Christmas Eve that Ariana Grande’s “The Eternal Sunshine Tour,” currently streaming on Peacock, will get",
-      "url": "https://variety.com/2026/tv/news/ariana-grande-concert-film-traitors-premiere-peacock-nbc-1236984135",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-24T18:00:00.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Traitors-Ariana-Grande.jpg"
-    },
-    {
-      "id": "d2b34e5f72daf05d",
-      "title": "‘Werwulf’ Director Robert Eggers on the Movie’s Disturbing Transformation Scene and Why It’s a Great Christmas Film",
-      "excerpt": "Writer-director Robert Eggers has returned for the holidays with the feel-bad movie of the year. Two years after the Christmas Day release of the blood-drenched romance “Nosferatu,” Eggers is gifting his nightmarish",
-      "url": "https://variety.com/2026/film/features/werwulf-robert-eggers-transformation-christmas-release-date-1236976810",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-24T18:00:00.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/MCDWERW_UC025.jpg"
     },
     {
       "id": "4efd073787a10b56",
@@ -845,16 +875,6 @@
       "source": "CNBC",
       "category": "Finance",
       "publishedAt": "2026-12-24T16:34:28.000Z"
-    },
-    {
-      "id": "c4b10d27f43c2073",
-      "title": "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog",
-      "excerpt": "Hollywood might survive the one-two punch of Clint Eastwood’s passing and the release of “Avengers: Doomsday,” but its Hindi-language cousin needs to be pulled off life support. With megastar Shah Rukh Khan in the title",
-      "url": "https://variety.com/2026/film/news/king-review-1236984165",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-24T16:33:50.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/SRK-King-poster.jpg"
     },
     {
       "id": "f04b1baec72bcfd8",
@@ -1357,25 +1377,6 @@
       "category": "Technology",
       "publishedAt": "2026-12-23T21:00:50.000Z",
       "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-1152x648-1763068255.jpg"
-    },
-    {
-      "id": "e61a8eadee880432",
-      "title": "BBC appeals to UN against Iran after being called 'military target'",
-      "excerpt": "The broadcaster says journalists working for its Persian service and their families face escalating threats.",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o",
-      "source": "BBC News",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-23T20:17:22.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d30/live/61ac5590-fef6-11f1-b2da-2b3f653cd9b4.jpg"
-    },
-    {
-      "id": "2f70914771778267",
-      "title": "Tesla delivers its first Cybercab to a private customer",
-      "excerpt": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety",
-      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
-      "source": "TechCrunch",
-      "category": "Technology",
-      "publishedAt": "2026-12-23T19:27:01.000Z"
     }
   ]
 }
