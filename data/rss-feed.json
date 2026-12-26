@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:58:46.841Z",
+  "updatedAt": "2026-12-26T23:33:32.663Z",
   "feedCount": 21,
   "itemCount": 140,
   "items": [
@@ -10,7 +10,7 @@
       "url": "https://www.vogue.com/fashion-shows/fall-1995-couture/atelier-versace",
       "source": "Vogue",
       "category": "Lifestyle",
-      "publishedAt": "2026-12-26T19:56:38.000Z",
+      "publishedAt": "2026-12-26T23:31:13.000Z",
       "imageUrl": "https://assets.vogue.com/photos/6b2264e6a285ef28aa304580/master/pass/00052-atelier-versace-fall-1995-couture-CN10078256-kate-moss.jpg"
     },
     {
@@ -20,8 +20,115 @@
       "url": "https://www.vogue.com/fashion-shows/spring-1999-ready-to-wear/romeo-gigli",
       "source": "Vogue",
       "category": "Lifestyle",
-      "publishedAt": "2026-12-26T19:56:38.000Z",
+      "publishedAt": "2026-12-26T23:31:13.000Z",
       "imageUrl": "https://assets.vogue.com/photos/6b23afc9a9a6ddfe68b26883/master/pass/00001-romeo-gigli-spring-1999-ready-to-wear-CN10074071.jpg"
+    },
+    {
+      "id": "c9dad8df36d51395",
+      "title": "Coinbase says hackers exploited bug to steal corporate cash",
+      "excerpt": "Coinbase says hackers exploited bug to steal corporate cash",
+      "url": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104169",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-26T23:06:20.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBP0DM_L.jpg"
+    },
+    {
+      "id": "78a5fddf1ae8a9fc",
+      "title": "Jamie Dornan Had Dinner With Robert Pattinson Before ‘Fifty Shades of Grey’ Was Released and Asked Him: ‘Why Didn’t You Just Do It?’",
+      "excerpt": "A certain generation of fans might best know Jamie Dornan for his role as Christian Grey in the “50 Shades” trilogy, but the actor is opening up about feeling “bamboozled” by the role — and why he told Robert Pattinson",
+      "url": "https://variety.com/2026/film/news/jamie-dornan-robert-pattinson-fifty-shades-of-grey-1236984634",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-26T22:28:28.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/The-Fashion-Awards-2024-Presented-by-Pandora-Arrivals-Primetime-Screening-The-70th-BFI-London-Film-Festival-Primetime-Photocall-The-83rd-Venice-International-Film-Festival-1000.jpg"
+    },
+    {
+      "id": "ee054bd83143471e",
+      "title": "Coinbase hit by Christmas Day hack via deposit bug",
+      "excerpt": "Coinbase hit by Christmas Day hack via deposit bug",
+      "url": "https://www.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5104168",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-26T22:21:26.000Z",
+      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEH87078_L.jpg"
+    },
+    {
+      "id": "5db7bc809f87abd7",
+      "title": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
+      "excerpt": "Two-thirds of the way through David Fincher’s “The Further Mis-Adventures of Cliff Booth,” Variety makes a cameo. Elizabeth Debicki’s ultrachic movie critic-turned-talent agent Karen Crosby attends a movie premiere at",
+      "url": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-26T21:47:25.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/UFP25_R3_Rec709_2p4gamma_6188x3240_20260826.0274641_R2.jpg"
+    },
+    {
+      "id": "61370bd397a66a47",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "excerpt": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "source": "TechCrunch",
+      "category": "Technology",
+      "publishedAt": "2026-12-26T21:30:32.000Z"
+    },
+    {
+      "id": "476502ae80959691",
+      "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
+      "excerpt": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
+      "url": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104167",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-26T21:20:03.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXMPEBBS0BB_M.jpg"
+    },
+    {
+      "id": "3d8e697c7381ba7f",
+      "title": "Beauty Marks: The Best Beauty Looks of the Week",
+      "excerpt": "Frosted eyelids, Hitchcock heroine hair, and a sprinkling of Christmas sparkle: The festive season has yielded plenty of beauty inspiration for New Year’s Eve.",
+      "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-26",
+      "source": "Vogue",
+      "category": "Lifestyle",
+      "publishedAt": "2026-12-26T21:07:34.000Z",
+      "imageUrl": "https://assets.vogue.com/photos/6b302833ddeb4e35a60b5f61/master/pass/brycescarlett_1796944151_4049382083214130758_5216917.png"
+    },
+    {
+      "id": "7f77b11b4573412c",
+      "title": "J.K. Rowling’s Family Gives HBO’s ‘Harry Potter’ Series a 10/10: “This Time, We Did It Right,” Calls Snape Actor Paapa Essiedu “Phenomenal”",
+      "excerpt": "The author also praised the young actors taking over the roles of Harry, Hermione and Ron.",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/j-k-rowling-rates-hbo-harry-potter-series-praises-snape-1236784044",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-26T20:58:49.000Z"
+    },
+    {
+      "id": "6de3175d0fe43fb9",
+      "title": "It’s a tough time for influencers",
+      "excerpt": "There’s been a sharp downturn in the financial prospects for most influencers.",
+      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers",
+      "source": "TechCrunch",
+      "category": "Technology",
+      "publishedAt": "2026-12-26T20:56:38.000Z"
+    },
+    {
+      "id": "3470619318367015",
+      "title": "China’s lab-grown diamond boom, fading demand squeeze global industry",
+      "excerpt": "China’s lab-grown diamond boom, fading demand squeeze global industry",
+      "url": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-26T20:48:22.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBP00H_L.jpg"
+    },
+    {
+      "id": "34bf707617bf4e98",
+      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+      "excerpt": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+      "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-26T19:58:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-55163284"
     },
     {
       "id": "ee932abc9514206f",
@@ -240,16 +347,6 @@
       "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBP0A2_L.jpg"
     },
     {
-      "id": "d62fba26335cdf85",
-      "title": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
-      "excerpt": "Corporate insiders are unusually bullish, and that’s a good sign for everyday investors.",
-      "url": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-26T17:10:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-73090214"
-    },
-    {
       "id": "3340711fad0a08cf",
       "title": "‘Harry Potter’ Star Bel Powley on Aunt Petunia’s Relationship With Lily, Wearing Emma Corrin’s Princess Diana Wig and That Episode 1 F-Bomb",
       "excerpt": "SPOILER ALERT: This story contains plot details from the first two episodes of “Harry Potter and the Philosopher’s Stone,” now streaming on HBO Max. The highly anticipated first two episodes of HBO’s new “Harry Potter”",
@@ -367,16 +464,6 @@
       "publishedAt": "2026-12-26T14:45:00.000Z"
     },
     {
-      "id": "fc0637a18f9603b9",
-      "title": "KPMG approves funding package for Australian business amid audit scandal",
-      "excerpt": "KPMG approves funding package for Australian business amid audit scandal",
-      "url": "https://www.investing.com/news/stock-market-news/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal-5104150",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-26T14:18:19.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBN0ZV_L.jpg"
-    },
-    {
       "id": "c7635c7285ef5784",
       "title": "2027’s Best Meal Delivery Services That Are Worth Your Money",
       "excerpt": "Over the past three years, we've tested more than 20 popular meal kit and delivery options for every kind of home cook (and people who don’t want to cook at all).",
@@ -396,16 +483,6 @@
       "publishedAt": "2026-12-26T13:54:53.000Z"
     },
     {
-      "id": "6d5851bc5fab4843",
-      "title": "US fire truck maker struggles to clear backlog despite expansion",
-      "excerpt": "US fire truck maker struggles to clear backlog despite expansion",
-      "url": "https://www.investing.com/news/economic-indicators/us-fire-truck-maker-struggles-to-clear-backlog-despite-expansion-5104142",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-26T13:48:43.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBP04F_L.jpg"
-    },
-    {
       "id": "b137cbcddd693c15",
       "title": "Ring In 2027 With A Champagne Manicure",
       "excerpt": "For your final manicure of 2026, take inspiration from the drink that symbolizes celebration.",
@@ -414,16 +491,6 @@
       "category": "Lifestyle",
       "publishedAt": "2026-12-26T13:30:00.000Z",
       "imageUrl": "https://assets.vogue.com/photos/6b2ae8d45e879d9afeea5b82/master/pass/SnapInsta.to_958298198_18002609055046785_3674043438644632697_n.jpg"
-    },
-    {
-      "id": "d996241e9967168f",
-      "title": "Seven killed in strike on school in Yemen’s Taiz, medical sources say",
-      "excerpt": "Seven killed in strike on school in Yemen’s Taiz, medical sources say",
-      "url": "https://www.investing.com/news/commodities-news/seven-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say-5104148",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-26T13:18:04.000Z",
-      "imageUrl": "https://content-media.investing.com/news/LYNXMPEM4B0T4_1200_L.jpg"
     },
     {
       "id": "5033ff6cca0bb966",
@@ -453,16 +520,6 @@
       "source": "ScienceDaily",
       "category": "Science",
       "publishedAt": "2026-12-26T12:50:01.000Z"
-    },
-    {
-      "id": "4066e1a60e4b8301",
-      "title": "Iranian military says four tankers catch fire after hitting mines near Strait",
-      "excerpt": "Iranian military says four tankers catch fire after hitting mines near Strait",
-      "url": "https://www.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-5104140",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-26T12:47:35.000Z",
-      "imageUrl": "https://content-media.investing.com/news/Iran_800x533_L_1606840360.jpg"
     },
     {
       "id": "921f69a6096fe8dd",
@@ -648,26 +705,6 @@
       "publishedAt": "2026-12-25T23:25:29.000Z"
     },
     {
-      "id": "abdbd2f4eeb29966",
-      "title": "Savannah Guthrie Remembers Her Mother in Christmas Eve Message: ‘A Hole in Our Hearts That Will Never Be Filled’",
-      "excerpt": "Savannah Guthrie sent a Christmas Eve wish in memory of her mom Nancy. “A hole in our hearts that will never be filled — this day and every day. Bring her home,” she wrote Dec. 24 on Instagram. Guthrie, the longtime",
-      "url": "https://variety.com/2026/tv/news/savannah-guthrie-nancy-christmas-eve-message-hole-hearts-1236984473",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-25T22:40:42.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/02/MixCollage-07-Feb-2026-04-59-PM-7118.jpg"
-    },
-    {
-      "id": "255f5df56ef1f602",
-      "title": "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
-      "excerpt": "“Harry Potter” creator J.K. Rowling appeared to shade the beloved series of movies based on her books in her Christmas Day assessment of HBO’s new series about the boy wizard. “I said to my family before we pressed",
-      "url": "https://variety.com/2026/tv/news/j-k-rowling-harry-potter-series-this-time-we-did-it-right-1236984474",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-25T22:18:41.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/The-World-Premiere-of-Fantastic-Beasts-The-Secrets-of-Dumbledore-1000.jpg"
-    },
-    {
       "id": "3cb0f82f743024f6",
       "title": "Russell Brand’s Company Could Be Dissolved Within Weeks",
       "excerpt": "The U.K.'s corporate registry issued a strike-off notice after a filing deadline passed during his trial.",
@@ -732,15 +769,6 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-25T18:38:38.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aaed/live/c925a140-fb09-11f1-a65e-c357c97eeb8b.jpg"
-    },
-    {
-      "id": "dd698de7fb05a3a3",
-      "title": "Netflix Drops Christmas Day Look at ‘Bridgerton’ Season 5, Announces Premiere Date",
-      "excerpt": "The fifth season will center around the romance between Francesca Bridgerton and Michaela Stirling.",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/netflix-bridgerton-first-look-season-five-1236783922",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-25T18:08:37.000Z"
     },
     {
       "id": "35d367a4718e8050",
@@ -809,16 +837,6 @@
       "category": "Lifestyle",
       "publishedAt": "2026-12-25T13:00:00.000Z",
       "imageUrl": "https://assets.vogue.com/photos/6b25ad07e7e88536f87530d2/master/pass/2187568014"
-    },
-    {
-      "id": "01e00e9a7ba9c931",
-      "title": "Like Mother, Like Daughter: Kate Middleton and Princess Charlotte Bring Festive Polish to Christmas at Sandringham",
-      "excerpt": "The Princess of Wales, Kate Middleton, joined Prince William and their children, Prince George, Princess Charlotte and Prince Louis, at the Christmas morning service at Sandringham, Norfolk, in line with longstanding",
-      "url": "https://www.vogue.com/article/kate-middleton-princess-charlotte-festive-polish-christmas-at-sandringham",
-      "source": "Vogue",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-25T12:15:18.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/6b2e5d24659bac8876ddcec8/master/pass/GettyImages-2311639877.jpg"
     },
     {
       "id": "ffe6db58d84e6bd3",
@@ -1223,15 +1241,6 @@
       "imageUrl": "https://media.architecturaldigest.com/photos/6b22d6ed328d4ebd9c4a949f/master/pass/udall-lede.jpg"
     },
     {
-      "id": "b133896b5b68dcc8",
-      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-      "excerpt": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
-      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks",
-      "source": "TechCrunch",
-      "category": "Technology",
-      "publishedAt": "2026-12-24T13:45:26.000Z"
-    },
-    {
       "id": "82d3a79dd2bc06d7",
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "excerpt": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that",
@@ -1358,16 +1367,6 @@
       "category": "Science",
       "publishedAt": "2026-12-24T10:00:00.000Z",
       "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&h=2048&fit=clip"
-    },
-    {
-      "id": "ff078c6973e85772",
-      "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
-      "excerpt": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
-      "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
-      "source": "NPR",
-      "category": "Health",
-      "publishedAt": "2026-12-24T10:00:00.000Z",
-      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3024x2016+0+0/resize/3024x2016!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb8%2Ffb%2F2fa7af8c4b5bb457cb3fd7983dee%2Fgettyimages-2212133393.jpg"
     }
   ]
 }
