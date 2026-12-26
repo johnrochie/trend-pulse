@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:11:23.956Z",
+  "updatedAt": "2026-12-26T05:13:10.060Z",
   "feedCount": 21,
   "itemCount": 140,
   "items": [
@@ -10,7 +10,7 @@
       "url": "https://www.vogue.com/fashion-shows/spring-1999-ready-to-wear/romeo-gigli",
       "source": "Vogue",
       "category": "Lifestyle",
-      "publishedAt": "2026-12-25T21:08:01.000Z",
+      "publishedAt": "2026-12-26T05:08:37.000Z",
       "imageUrl": "https://assets.vogue.com/photos/6b23afc9a9a6ddfe68b26883/master/pass/00001-romeo-gigli-spring-1999-ready-to-wear-CN10074071.jpg"
     },
     {
@@ -20,8 +20,222 @@
       "url": "https://www.vogue.com/fashion-shows/spring-1996-ready-to-wear/romeo-gigli",
       "source": "Vogue",
       "category": "Lifestyle",
-      "publishedAt": "2026-12-25T21:08:01.000Z",
+      "publishedAt": "2026-12-26T05:08:37.000Z",
       "imageUrl": "https://assets.vogue.com/photos/6b25120831fbcb3e440c1e47/master/pass/00008-romeo-gigli-spring-1996-ready-to-wear-CN10074053.jpg"
+    },
+    {
+      "id": "45450e363e73583e",
+      "title": "South Korea starts nuclear submarine design work",
+      "excerpt": "South Korea starts nuclear submarine design work",
+      "url": "https://www.investing.com/news/economy-news/south-korea-starts-nuclear-submarine-design-work-5104132",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-26T04:36:53.000Z",
+      "imageUrl": "https://content-media.investing.com/news/PresidentLeeJaeMyung_800x533_L_1792052353jpg_800x533_L_1792052444.jpg"
+    },
+    {
+      "id": "9e2c7407b04b58a2",
+      "title": "U.S. Navy warship spotted off Cuba coast amid rising tensions - report",
+      "excerpt": "U.S. Navy warship spotted off Cuba coast amid rising tensions - report",
+      "url": "https://www.investing.com/news/economy-news/us-navy-warship-spotted-off-cuba-coast-amid-rising-tensions--report-5104131",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-26T04:29:24.000Z",
+      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM3814R_L.jpg"
+    },
+    {
+      "id": "dcb66ba5dec337b7",
+      "title": "Bozoma Saint John Returns to Los Angeles After Three-Story Fall: “I’m Not the Same as When I Left”",
+      "excerpt": "The marketing exec and 'Real Housewives of Beverly Hills' star posted a video of herself in a wheelchair being helped out of a private jet.",
+      "url": "https://www.hollywoodreporter.com/news/general-news/bozoma-saint-john-update-three-story-fall-honeymoon-1236783989",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-26T04:25:15.000Z"
+    },
+    {
+      "id": "b71599f4c43bb25e",
+      "title": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
+      "excerpt": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
+      "url": "https://www.investing.com/news/commodities-news/south-korea-to-begin-work-on-nuclearpowered-submarine-seeks-us-fuel-5104130",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-26T04:24:23.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBP01N_L.jpg"
+    },
+    {
+      "id": "4c2da2c683a79b6a",
+      "title": "China to speed up AI data rules and build national data market",
+      "excerpt": "China to speed up AI data rules and build national data market",
+      "url": "https://www.investing.com/news/economy-news/china-to-speed-up-ai-data-rules-and-build-national-data-market-5104129",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-26T04:09:58.000Z",
+      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM5L0PE_L.jpg"
+    },
+    {
+      "id": "3470619318367015",
+      "title": "China’s lab-grown diamond boom, fading demand squeeze global industry",
+      "excerpt": "China’s lab-grown diamond boom, fading demand squeeze global industry",
+      "url": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-26T03:54:36.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBP00H_L.jpg"
+    },
+    {
+      "id": "c11b92b689e77a75",
+      "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+      "excerpt": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+      "url": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-26T00:36:21.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBO0HC_L.jpg"
+    },
+    {
+      "id": "e30cd9df8f858427",
+      "title": "Britain to ban unlicensed gambling sponsorships from August 2027",
+      "excerpt": "Britain to ban unlicensed gambling sponsorships from August 2027",
+      "url": "https://www.investing.com/news/economy-news/britain-to-ban-unlicensed-gambling-sponsorships-from-august-2027-5104125",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-26T00:26:02.000Z",
+      "imageUrl": "https://content-media.investing.com/news/Onlinegambling_800x533_L_1675074100.jpg"
+    },
+    {
+      "id": "71744c2c6239cafc",
+      "title": "Bitcoin nears $50,000 as risk rally and quantum hopes lift crypto",
+      "excerpt": "Bitcoin nears $50,000 as risk rally and quantum hopes lift crypto",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-26T00:04:43.000Z",
+      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEIB10GN_L.jpg"
+    },
+    {
+      "id": "bfdd3616e4419d66",
+      "title": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
+      "excerpt": "Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction",
+      "source": "NPR",
+      "category": "Business",
+      "publishedAt": "2026-12-26T00:01:13.000Z",
+      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6080333"
+    },
+    {
+      "id": "b45f6d284ed2ea57",
+      "title": "A look back at the European unicorns of 2026",
+      "excerpt": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026",
+      "source": "TechCrunch",
+      "category": "Technology",
+      "publishedAt": "2026-12-25T23:45:00.000Z"
+    },
+    {
+      "id": "b41328d61c54e820",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "excerpt": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "source": "TechCrunch",
+      "category": "Technology",
+      "publishedAt": "2026-12-25T23:25:29.000Z"
+    },
+    {
+      "id": "539a3a06af5bdb8e",
+      "title": "Kataib Hezbollah claims strike on U.S. base in Kuwait after Iraq attack",
+      "excerpt": "Kataib Hezbollah claims strike on U.S. base in Kuwait after Iraq attack",
+      "url": "https://www.investing.com/news/economy-news/kataib-hezbollah-claims-strike-on-us-base-in-kuwait-after-iraq-attack-5104123",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-25T23:16:52.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXMPECAL0FQ_M.jpg"
+    },
+    {
+      "id": "5d8563a8d0b3c08e",
+      "title": "Russia strikes Kyiv within hours of Christmas ceasefire end",
+      "excerpt": "Russia strikes Kyiv within hours of Christmas ceasefire end",
+      "url": "https://www.investing.com/news/economy-news/russia-strikes-kyiv-within-hours-of-christmas-ceasefire-end-5104122",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-25T23:09:31.000Z",
+      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM6Q18A_1200_L.jpg"
+    },
+    {
+      "id": "abdbd2f4eeb29966",
+      "title": "Savannah Guthrie Remembers Her Mother in Christmas Eve Message: ‘A Hole in Our Hearts That Will Never Be Filled’",
+      "excerpt": "Savannah Guthrie sent a Christmas Eve wish in memory of her mom Nancy. “A hole in our hearts that will never be filled — this day and every day. Bring her home,” she wrote Dec. 24 on Instagram. Guthrie, the longtime",
+      "url": "https://variety.com/2026/tv/news/savannah-guthrie-nancy-christmas-eve-message-hole-hearts-1236984473",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-25T22:40:42.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/02/MixCollage-07-Feb-2026-04-59-PM-7118.jpg"
+    },
+    {
+      "id": "255f5df56ef1f602",
+      "title": "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
+      "excerpt": "“Harry Potter” creator J.K. Rowling appeared to shade the beloved series of movies based on her books in her Christmas Day assessment of HBO’s new series about the boy wizard. “I said to my family before we pressed",
+      "url": "https://variety.com/2026/tv/news/j-k-rowling-harry-potter-series-this-time-we-did-it-right-1236984474",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-25T22:18:41.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/The-World-Premiere-of-Fantastic-Beasts-The-Secrets-of-Dumbledore-1000.jpg"
+    },
+    {
+      "id": "3cb0f82f743024f6",
+      "title": "Russell Brand’s Company Could Be Dissolved Within Weeks",
+      "excerpt": "The U.K.'s corporate registry issued a strike-off notice after a filing deadline passed during his trial.",
+      "url": "https://www.hollywoodreporter.com/news/general-news/russell-brand-company-dissolved-1236783978",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-25T22:03:32.000Z"
+    },
+    {
+      "id": "2bdf6f1b2256e1f6",
+      "title": "Trump Touts ‘Home Alone 2’ Cameo as Macaulay Culkin Reveals What Happened On Set",
+      "excerpt": "The president made the case for the sequel and his few seconds in it while taking Santa-tracking calls at Mar-a-Lago.",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/donald-trump-home-alone-2-cameo-macaulay-culkin-on-set-1236783968",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-25T21:21:27.000Z"
+    },
+    {
+      "id": "bf256503a487fb2f",
+      "title": "Rick Du Brow, Longtime TV Columnist for UPI, Los Angeles Herald-Examiner and L.A. Times, Dies at 94",
+      "excerpt": "Rick Du Brow, a TV critic and columnist who served long stretches at UPI, the Los Angeles Herald-Examiner and Los Angeles Times, has died. He was 94. Du Brow died Dec. 22 at an assisted living facility in Rosarito",
+      "url": "https://variety.com/2026/tv/news/rick-du-brow-dead-tv-columnist-upi-la-times-herald-examiner-1236984437",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-25T21:20:43.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/RickDuBrow.jpg"
+    },
+    {
+      "id": "488329b3968579e5",
+      "title": "Savannah Guthrie Honors Missing Mom Nancy Guthrie on Christmas Eve: “A Hole in Our Hearts That Will Never Be Filled”",
+      "excerpt": "The 'Today' show host's mother disappeared from her Tucson home in early February with authorities saying they believed she'd been abducted.",
+      "url": "https://www.hollywoodreporter.com/news/general-news/savannah-guthrie-christmas-eve-nancy-guthrie-tribute-1236783970",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-25T21:15:09.000Z"
+    },
+    {
+      "id": "ca6d4edb351d3190",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "excerpt": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
+      "source": "BBC News",
+      "category": "Science",
+      "publishedAt": "2026-12-25T21:15:05.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png"
+    },
+    {
+      "id": "5f9b014054bcb1ff",
+      "title": "Bruce Willis' wife calls for US dementia registry",
+      "excerpt": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo",
+      "source": "BBC News",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-25T21:01:04.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a83c/live/a7b6c5c0-009f-11f2-b1cc-e7b97d2bcccc.jpg"
     },
     {
       "id": "26836a25f18a55dd",
@@ -32,16 +246,6 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-25T21:00:00.000Z",
       "imageUrl": "https://variety.com/wp-content/uploads/2026/12/nick-frost.jpg"
-    },
-    {
-      "id": "c11b92b689e77a75",
-      "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
-      "excerpt": "Iran-backed Iraq militia says it attacked US base in Kuwait",
-      "url": "https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-25T20:36:17.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBO0HC_L.jpg"
     },
     {
       "id": "cf4a8ad18a08ba82",
@@ -83,16 +287,6 @@
       "imageUrl": "https://assets.vogue.com/photos/6b2ec8a402149ec0098c290e/master/pass/BRIDGERTON_503_Unit_04362R2.jpg"
     },
     {
-      "id": "71744c2c6239cafc",
-      "title": "Bitcoin nears $50k as crypto extends Christmas rebound",
-      "excerpt": "Bitcoin nears $50k as crypto extends Christmas rebound",
-      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-25T19:46:21.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEIB10GN_L.jpg"
-    },
-    {
       "id": "a36a6a813017de8c",
       "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
       "excerpt": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
@@ -101,16 +295,6 @@
       "category": "Finance",
       "publishedAt": "2026-12-25T19:15:00.000Z",
       "imageUrl": "https://images.mktw.net/im-62481411"
-    },
-    {
-      "id": "0e33b12482970689",
-      "title": "Goods trade balance and retail inventories among key data due Monday",
-      "excerpt": "Goods trade balance and retail inventories among key data due Monday",
-      "url": "https://www.investing.com/news/stock-market-news/goods-trade-balance-and-retail-inventories-among-key-data-due-monday-93CH-5104111",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-25T19:00:52.000Z",
-      "imageUrl": "https://content-media.investing.com/news/LYNXMPEBBR0PM_M.jpg"
     },
     {
       "id": "f142fb31fb30d4fd",
@@ -172,36 +356,6 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e978/live/150ff190-0065-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
-      "id": "ca6d4edb351d3190",
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "excerpt": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
-      "source": "BBC News",
-      "category": "Science",
-      "publishedAt": "2026-12-25T17:30:13.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png"
-    },
-    {
-      "id": "6e441054fbcb5e4c",
-      "title": "US military says no major long-range attacks reported during Ukraine ceasefire",
-      "excerpt": "US military says no major long-range attacks reported during Ukraine ceasefire",
-      "url": "https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-25T17:18:43.000Z",
-      "imageUrl": "https://content-media.investing.com/news/LYNXMPEM580RJ_1200_L.jpg"
-    },
-    {
-      "id": "03174817b1106a12",
-      "title": "Bo International Strengthens Essential Oil Production Portfolio For International Businesses",
-      "excerpt": "Bo International Strengthens Essential Oil Production Portfolio For International Businesses",
-      "url": "https://www.investing.com/news/press-releases/bo-international-strengthens-essential-oil-production-portfolio-for-international-businesses-5104108",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-25T17:06:19.000Z",
-      "imageUrl": "https://content-media.investing.com/news/1200_1_800x533_L_1783516233.jpg"
-    },
-    {
       "id": "c9bd27e860853400",
       "title": "‘Harry Potter’ Review: HBO Delivers a Whimsical, Magical Reentry Into the Wizarding World",
       "excerpt": "It’s been nearly 30 years since J.K. Rowling’s novel “Harry Potter and the Philosopher’s Stone” debuted in the U.K., and quickly became a global sensation. Just four years later, Warner Bros. launched the film series",
@@ -214,7 +368,7 @@
     {
       "id": "eb67ed3b381d4061",
       "title": "Scott Eastwood Speaks Out After Father Clint Eastwood’s Death, Says “Family Can Feel” the “Love and Support”",
-      "excerpt": "Scott, who followed in his father's Hollywood footsteps, has appeared in four of Clint's movies.",
+      "excerpt": "The son, who followed in his father's Hollywood footsteps, has appeared in four of his dad's movies.",
       "url": "https://www.hollywoodreporter.com/movies/movie-news/scott-eastwood-pays-tribute-father-clint-eastwood-death-1236782815",
       "source": "The Hollywood Reporter",
       "category": "Entertainment",
@@ -229,36 +383,6 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-25T16:36:57.000Z",
       "imageUrl": "https://variety.com/wp-content/uploads/2026/12/GettyImages-72129563.jpg"
-    },
-    {
-      "id": "ac9846eb683d02fb",
-      "title": "Hackers stole payment data in cyber incident at Italy’s Nexi, company blog says",
-      "excerpt": "Hackers stole payment data in cyber incident at Italy’s Nexi, company blog says",
-      "url": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-25T16:36:23.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBO0FV_L.jpg"
-    },
-    {
-      "id": "5b1c819a38c23edd",
-      "title": "Projectile strikes tanker off Saudi Arabia’s Al Jubail, UKMTO says",
-      "excerpt": "Projectile strikes tanker off Saudi Arabia’s Al Jubail, UKMTO says",
-      "url": "https://www.investing.com/news/economy-news/projectile-strikes-tanker-off-saudi-arabias-al-jubail-ukmto-says-5104104",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-25T16:34:02.000Z",
-      "imageUrl": "https://content-media.investing.com/news/LYNXNPEC210AM_M.jpg"
-    },
-    {
-      "id": "4f2c7ca272168771",
-      "title": "Israel stocks lower at close of trade; TA 35 down 0.82%",
-      "excerpt": "Israel stocks lower at close of trade; TA 35 down 0.82%",
-      "url": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-082-5104103",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-25T15:55:04.000Z",
-      "imageUrl": "https://content-media.investing.com/news/LYNXMPED1K0VN_M.jpg"
     },
     {
       "id": "a6f7375c64b8955e",
@@ -279,16 +403,6 @@
       "publishedAt": "2026-12-25T15:33:18.000Z"
     },
     {
-      "id": "c84a24a85121e5ef",
-      "title": "Turkey stocks lower at close of trade; BIST 100 down 0.19%",
-      "excerpt": "Turkey stocks lower at close of trade; BIST 100 down 0.19%",
-      "url": "https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-25T15:30:03.000Z",
-      "imageUrl": "https://content-media.investing.com/news/Istanbul_Stock_Exchange_M_1440056250.jpg"
-    },
-    {
       "id": "a74a490f5de4e5a2",
       "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
       "excerpt": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death.",
@@ -299,14 +413,14 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc0b/live/6bd393c0-fec0-11f1-b629-6b90790b66f4.jpg"
     },
     {
-      "id": "e96a7eb3b8c79482",
-      "title": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.35%",
-      "excerpt": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.35%",
-      "url": "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-035-5104099",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-25T15:10:03.000Z",
-      "imageUrl": "https://content-media.investing.com/news/LYNXMPEM3E1BM_1200_L.jpg"
+      "id": "b3ee3f9ccaa81dae",
+      "title": "‘Harry Potter’ TV Show Cast Guide: Who’s Who in Hogwarts?",
+      "excerpt": "It’s finally time to return to Hogwarts with HBO’s highly anticipated TV remake of “Harry Potter.” Releasing on Christmas with two episodes, followed by weekly drops on Sundays, the HBO series reimagines J.K. Rowling’s",
+      "url": "https://variety.com/lists/harry-potter-tv-show-cast-characters",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-25T15:00:00.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2025/07/new-harry-old-harry.jpg"
     },
     {
       "id": "aef783e070a778c7",
@@ -316,6 +430,16 @@
       "source": "The Hollywood Reporter",
       "category": "Entertainment",
       "publishedAt": "2026-12-25T14:35:00.000Z"
+    },
+    {
+      "id": "997b4981fa7807c0",
+      "title": "China warns of global economic chaos over US chip law",
+      "excerpt": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+      "source": "BBC News",
+      "category": "Business",
+      "publishedAt": "2026-12-25T14:01:20.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg"
     },
     {
       "id": "a3afd0b02bb3ccdc",
@@ -364,15 +488,6 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-25T13:00:00.000Z",
       "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Bridgerton-Season-5.jpg"
-    },
-    {
-      "id": "a4a740f30e197d5e",
-      "title": "What Happened When Jalen Brunson Met Quinta Brunson",
-      "excerpt": "Chase connected the two Brunsons, no relation that they know of, for a comedic ad campaign that debuted on Christmas.",
-      "url": "https://www.hollywoodreporter.com/business/business-news/jalen-brunson-quinta-brunson-chase-freedom-ad-debut-1236782416",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-25T13:00:00.000Z"
     },
     {
       "id": "94eb4e927e4b51e2",
@@ -452,16 +567,6 @@
       "category": "Technology",
       "publishedAt": "2026-12-25T11:00:28.000Z",
       "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg"
-    },
-    {
-      "id": "f9b5d767508dff03",
-      "title": "‘Harry Potter’ Premiere Adds Flashback to Voldemort Killing Harry’s Parents, Ron and Hermione’s Home Lives and More New Scenes",
-      "excerpt": "SPOILER ALERT: This story contains plot details from the first two episodes of “Harry Potter and the Philosopher’s Stone,” now streaming on HBO Max. Wands at the ready! It’s time to head back to Hogwarts with HBO’s",
-      "url": "https://variety.com/2026/tv/news/harry-potter-premiere-voldemort-flashback-hermione-parents-1236983042",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-25T11:00:00.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/dominic-mclaughlin.jpg"
     },
     {
       "id": "b71c1759d904dcb7",
@@ -554,16 +659,6 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a63/live/3cd8e7c0-ffa9-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
-      "id": "7f6b84ab943d1604",
-      "title": "‘One-Punch Man’ Season 3 Part 2 Lands at Crunchyroll, Disney+, Hulu and Netflix as Viz Media Unveils International Streaming Plans (EXCLUSIVE)",
-      "excerpt": "“One-Punch Man,” the anime about a hero who can beat anyone with a single blow, has lined up its international streaming homes, with Crunchyroll, Disney+, Hulu and Netflix set to carry the second part of its third",
-      "url": "https://variety.com/2026/tv/news/one-punch-man-season-3-part-2-streaming-homes-outside-japan-1236984228",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-25T09:00:00.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/One-Punch-Man.jpg"
-    },
-    {
       "id": "f72ad4469bceb86f",
       "title": "How the West's new animal arrivals are settling in",
       "excerpt": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals.",
@@ -624,15 +719,6 @@
       "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip"
     },
     {
-      "id": "2792511af22503f4",
-      "title": "When and Where to Watch ‘Harry Potter and the Philosopher’s Stone’ TV Reboot",
-      "excerpt": "The adaptation's inaugural season pulls from the first of seven 'Harry Potter' books.",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-harry-potter-tv-series-2026-hbo-max-free-trial-1236783857",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-25T02:56:45.000Z"
-    },
-    {
       "id": "243f9e09c556cfc0",
       "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
       "excerpt": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
@@ -641,15 +727,6 @@
       "category": "Science",
       "publishedAt": "2026-12-25T01:21:15.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg"
-    },
-    {
-      "id": "14456e3076d16227",
-      "title": "Please Stop Messing With “Fairytale of New York”",
-      "excerpt": "Most holiday covers are chill, but it’s time to go Scrooge on this recent trend.",
-      "url": "https://www.hollywoodreporter.com/music/music-news/fairytale-of-new-york-best-christmas-holiday-song-pogues-1236783842",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-25T01:16:16.000Z"
     },
     {
       "id": "827c0b830c5e7766",
@@ -670,35 +747,6 @@
       "category": "Science",
       "publishedAt": "2026-12-24T23:14:26.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "id": "8862e61d11bf654b",
-      "title": "Rick Du Brow, Longtime Hollywood Writer and Columnist, Dies at 94",
-      "excerpt": "The journalist worked for the Los Angeles Herald Examiner and Los Angeles Times after two decades at United Press International.",
-      "url": "https://www.hollywoodreporter.com/news/general-news/rick-du-brow-dead-los-angeles-herald-examiner-times-upi-1236783803",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-24T23:11:32.000Z"
-    },
-    {
-      "id": "5dfe14ca73955773",
-      "title": "Au Revoir, ‘Emily in Paris’: Why Netflix’s Unrepentant Ode to Capitalism Was, Unfortunately, the Show of Our Time",
-      "excerpt": "SPOILER ALERT: This article contains light spoilers for the final season of “Emily in Paris,” now streaming on Netflix. You could find a worse way to track the decline of the American dream than the arc of the Darren",
-      "url": "https://variety.com/2026/tv/columns/emily-in-paris-series-finale-review-netflix-1236983207",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-24T23:00:00.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/EIP_Unit_03467R.jpg"
-    },
-    {
-      "id": "2d98b7c7186b61f0",
-      "title": "‘Frieren’ Star Ichinose Kana to Lead Viz Media Anime of Julietta Suzuki’s ‘Otaku Vampire’s Love Bite’ (EXCLUSIVE)",
-      "excerpt": "Ichinose Kana, the voice actor known for “Frieren: Beyond Journey’s End,” “Mobile Suit Gundam: The Witch from Mercury” and “Medalist,” has been cast as the lead of “Otaku Vampire’s Love Bite,” the TV anime based on",
-      "url": "https://variety.com/2026/tv/news/frieren-star-ichinose-kana-otaku-vampires-love-bite-anime-1236981188",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-24T23:00:00.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Ichinose-Kana-Otaku-Vampires-Love-Bite.jpg"
     },
     {
       "id": "125c1291bcb99fb7",
@@ -1328,55 +1376,6 @@
       "category": "Technology",
       "publishedAt": "2026-12-23T23:10:59.000Z",
       "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg"
-    },
-    {
-      "id": "18d8af7b2852659f",
-      "title": "The doctor taking on India's healthcare giants to save children",
-      "excerpt": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
-      "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo",
-      "source": "BBC News",
-      "category": "Health",
-      "publishedAt": "2026-12-23T22:54:43.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7432/live/350b4a70-fd41-11f1-ad09-436e17b59a2d.jpg"
-    },
-    {
-      "id": "617acfb039327dbc",
-      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-      "excerpt": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of",
-      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars",
-      "source": "NASA",
-      "category": "Science",
-      "publishedAt": "2026-12-23T22:42:08.000Z",
-      "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&h=1024&fit=clip"
-    },
-    {
-      "id": "d725068dc77236ae",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "excerpt": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
-      "source": "TechCrunch",
-      "category": "Technology",
-      "publishedAt": "2026-12-23T22:19:38.000Z"
-    },
-    {
-      "id": "2fb2bb264c3a85a7",
-      "title": "What to know about the affiliate link economy behind gift guide revenue and shop slop",
-      "excerpt": "If gift guides seem to be proliferating and getting more expensive, we'd like to introduce you to the affiliate link economy behind the rise of gift guide revenue and shop slop.",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6085763/what-to-know-about-the-affiliate-link-economy-behind-gift-guide-revenue-and-shop-slop",
-      "source": "NPR",
-      "category": "Business",
-      "publishedAt": "2026-12-23T22:08:51.000Z",
-      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6085763"
-    },
-    {
-      "id": "e84ba3e047d66ca6",
-      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-      "excerpt": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-23T21:00:50.000Z",
-      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-1152x648-1763068255.jpg"
     }
   ]
 }
