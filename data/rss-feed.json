@@ -1,8 +1,17 @@
 {
-  "updatedAt": "2026-12-27T15:11:42.460Z",
+  "updatedAt": "2026-12-27T20:28:29.156Z",
   "feedCount": 21,
   "itemCount": 140,
   "items": [
+    {
+      "id": "9f18fd1503bc8a50",
+      "title": "Disney Becomes First Studio to Cross $6B at 2026 Global Box Office",
+      "excerpt": "'Avengers: Doomsday,' 'Toy Story 5' and 'The Devil Wears Prada 2' were among the studio's successes this year.",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/disney-grosses-6-billion-2026-global-box-office-doomsday-1236786123",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-27T20:27:50.000Z"
+    },
     {
       "id": "30e2ea5ae7e3f811",
       "title": "Gucci Spring 1997 Ready-to-Wear",
@@ -10,7 +19,7 @@
       "url": "https://www.vogue.com/fashion-shows/spring-1997-ready-to-wear/gucci",
       "source": "Vogue",
       "category": "Lifestyle",
-      "publishedAt": "2026-12-27T15:10:35.000Z",
+      "publishedAt": "2026-12-27T20:27:15.000Z",
       "imageUrl": "https://assets.vogue.com/photos/6b252fd7a3d3ed12ba1c1579/master/pass/00039-gucci-spring-1997-ready-to-wear-CN10078131-georgina-grenville.jpg"
     },
     {
@@ -20,8 +29,377 @@
       "url": "https://www.vogue.com/fashion-shows/fall-1995-couture/atelier-versace",
       "source": "Vogue",
       "category": "Lifestyle",
-      "publishedAt": "2026-12-27T15:10:35.000Z",
+      "publishedAt": "2026-12-27T20:27:15.000Z",
       "imageUrl": "https://assets.vogue.com/photos/6b2264e6a285ef28aa304580/master/pass/00052-atelier-versace-fall-1995-couture-CN10078256-kate-moss.jpg"
+    },
+    {
+      "id": "52b65173a4cc257a",
+      "title": "Billie Lourd Reflects On Complicated Relationship With Grief On 10-Year Anniversary of Mom Carrie Fisher’s Death",
+      "excerpt": "\"You would think that after 10 years I would be an expert in this thing called grief. But you can’t really become an expert in something that is forever changing,\" Lourd wrote.",
+      "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/billie-lourd-carrie-fisher-10-year-anniversary-death-1236786125",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-27T20:15:23.000Z"
+    },
+    {
+      "id": "915cdbcdcd21bee9",
+      "title": "Denosh Bennett, ‘Making the Band’ Contestant and Backup Dancer, Dies at 50",
+      "excerpt": "Denosh Bennett, a singer and dancer who competed on “Making the Band,” died Friday after a six-year battle with cancer. She was 50. Bennett’s husband, Greg Sieradzan, announced her death on social media. “With sorrow",
+      "url": "https://variety.com/2026/music/people-news/denosh-bennett-dead-making-the-band-contestant-1236984787",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-27T19:55:03.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-8-2.jpg"
+    },
+    {
+      "id": "5f5676d4b8003a83",
+      "title": "Israel central bank chief to step down nearly two years early",
+      "excerpt": "Israel central bank chief to step down nearly two years early",
+      "url": "https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-27T19:36:16.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ06U_L.jpg"
+    },
+    {
+      "id": "20ffc8394e1413d4",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "excerpt": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "source": "TechCrunch",
+      "category": "Technology",
+      "publishedAt": "2026-12-27T19:32:22.000Z"
+    },
+    {
+      "id": "981caa5b19824790",
+      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+      "excerpt": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo",
+      "source": "BBC News",
+      "category": "Business",
+      "publishedAt": "2026-12-27T19:16:26.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg"
+    },
+    {
+      "id": "0139c8b9b1b8fff2",
+      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+      "excerpt": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+      "source": "NPR",
+      "category": "Health",
+      "publishedAt": "2026-12-27T19:07:38.000Z",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9e%2Fa9%2F6cf2b7404c608b1806c648917e55%2Fap26355333235106.jpg"
+    },
+    {
+      "id": "74cc02e2dab8d6d4",
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "excerpt": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo",
+      "source": "BBC News",
+      "category": "Science",
+      "publishedAt": "2026-12-27T19:07:14.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "id": "135df693fc2aefe3",
+      "title": "San Francisco Tribune Names 10 Companies Powering the Move From AI Experiments to Production",
+      "excerpt": "San Francisco Tribune Names 10 Companies Powering the Move From AI Experiments to Production",
+      "url": "https://www.investing.com/news/company-news/san-francisco-tribune-names-10-companies-powering-the-move-from-ai-experiments-to-production-5104209",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-27T18:40:28.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXMPEM4L1MC_1200_L.jpg"
+    },
+    {
+      "id": "064f87bcd365e556",
+      "title": "Emma Watson Earns Master’s Degree From Oxford as ‘Harry Potter’ TV Series Premieres: This Experience ‘Was a Dream for Me’",
+      "excerpt": "Emma Watson is adding another degree to her resume. The “Harry Potter” actress shared that she’d earned her Master’s in Creative Writing from Oxford University on Thursday, the day before the first two episodes of HBO’s",
+      "url": "https://variety.com/2026/film/news/emma-watson-masters-degree-oxford-harry-potter-premieres-1236984775",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-27T18:40:07.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2239175973.jpg"
+    },
+    {
+      "id": "964dc48324c0d782",
+      "title": "Hilary Swank Welcomes Third Baby at 52",
+      "excerpt": "The two-time Oscar winner who is currently starring in the fourth and final season of 'Yellowjackets' celebrated Christmas with her new bundle of joy, sharing pictures of her holding the newborn on Instagram.",
+      "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/hilary-swank-gives-birth-baby-52-1236786104",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-27T18:31:49.000Z"
+    },
+    {
+      "id": "d36f393dde3a20ab",
+      "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+      "excerpt": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
+      "url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-27T18:29:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-70688151"
+    },
+    {
+      "id": "6a69998ab2d50d5c",
+      "title": "Rare The Hobbit book found in Oxfam sells for £5,200",
+      "excerpt": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
+      "url": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o",
+      "source": "BBC News",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-27T18:01:34.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7d4/live/9cd24c30-0200-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "id": "adf6847b87998d6f",
+      "title": "US northeast braces for another powerful winter storm",
+      "excerpt": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+      "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo",
+      "source": "BBC News",
+      "category": "Science",
+      "publishedAt": "2026-12-27T17:48:06.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78dc/live/c4598b20-0218-11f2-bd56-651598cca0c5.jpg"
+    },
+    {
+      "id": "70faeb0c2408232f",
+      "title": "‘Jumanji’ Devours Second-Best Franchise Opening With $56M as ‘Doomsday’ Hits $1.5B Globally",
+      "excerpt": "'Jumanji: Open World' took second place behind 'Avengers: Doomsday,' which scored $118 million domestically for the Christmas frame and helped Disney become this year's first studio to reach $6 billion.",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-27T17:47:17.000Z"
+    },
+    {
+      "id": "cb3351d262c51c9a",
+      "title": "BofA lists 5 market opportunities as U.S. demographic shifts accelerate",
+      "excerpt": "BofA lists 5 market opportunities as U.S. demographic shifts accelerate",
+      "url": "https://www.investing.com/news/stock-market-news/bofa-lists-5-market-opportunities-as-us-demographic-shifts-accelerate-5104206",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-27T17:34:52.000Z",
+      "imageUrl": "https://content-media.investing.com/news/moved_LYNXNPEM9T1B5_L.jpg"
+    },
+    {
+      "id": "3a3fd2f1dd603168",
+      "title": "Uncle Nearest Criminal Charges Shock Entertainment Industry Investors and Associates of Couple at Center of Whiskey Brand Scandal",
+      "excerpt": "The shock was profound on Dec. 7 as news of the federal indictment and arrests spread through Hollywood and private investment circles on both coasts. Three days before, Fawn Weaver, the dynamic serial entrepreneur and",
+      "url": "https://variety.com/2026/biz/news/uncle-nearest-fawn-keith-weaver-charges-fraud-shock-1236984661",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-27T17:30:00.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2308731212.jpg"
+    },
+    {
+      "id": "acb1203b68e31b1c",
+      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "excerpt": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
+      "source": "TechCrunch",
+      "category": "Technology",
+      "publishedAt": "2026-12-27T17:18:49.000Z"
+    },
+    {
+      "id": "803cba58d9f7d855",
+      "title": "Carrie Fisher Remembered by Daughter Billie Lourd in Emotional Tribute 10 Years After Her Death: ‘There Is No Time Limit on Grief’",
+      "excerpt": "Billie Lourd took to social media Sunday morning to remember her late mother, Carrie Fisher, on the 10-year anniversary of her death. The “Star Wars” actress died on Dec. 27, 2016, after suffering what was described at",
+      "url": "https://variety.com/2026/film/news/carrie-fisher-tribute-billie-lourd-10-years-after-death-1236984762",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-27T17:15:59.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2024/10/Billie-Lourd-Carrie-Fisher.jpg"
+    },
+    {
+      "id": "c35754e170ee6053",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "excerpt": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+      "source": "TechCrunch",
+      "category": "Technology",
+      "publishedAt": "2026-12-27T17:00:00.000Z"
+    },
+    {
+      "id": "d1ebee0fde80d535",
+      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "excerpt": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-88436405"
+    },
+    {
+      "id": "81d2055aa6d7c850",
+      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "excerpt": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+      "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-27T16:45:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-83587290"
+    },
+    {
+      "id": "66c57f0324ebb9b3",
+      "title": "Why Piper Sandler thinks a surprise housing rebound could play out in 2027",
+      "excerpt": "Why Piper Sandler thinks a surprise housing rebound could play out in 2027",
+      "url": "https://www.investing.com/news/stock-market-news/why-piper-sandler-thinks-a-surprise-housing-rebound-could-play-out-in-2027-5104204",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-27T16:35:15.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXMPEB4J0G2_M.jpg"
+    },
+    {
+      "id": "3345ae58bf20c16d",
+      "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+      "excerpt": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+      "url": "https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-27T16:30:23.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ05P_L.jpg"
+    },
+    {
+      "id": "28d54289c3f865a0",
+      "title": "Bank of America Picks Top U.S. Consumer Staples Stocks for 2027",
+      "excerpt": "Bank of America Picks Top U.S. Consumer Staples Stocks for 2027",
+      "url": "https://www.investing.com/news/stock-market-news/bank-of-america-picks-top-us-consumer-staples-stocks-for-2027-5104203",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-27T16:26:26.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXMPEB0Q0L6_M.jpg"
+    },
+    {
+      "id": "4595d90eb9514f7a",
+      "title": "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million",
+      "excerpt": "Disney’s Marvel sequel “Avengers: Doomsday” dominated at the box office over the Christmas weekend with $118 million from 4,020 North American theaters. The comic book epic, along with a smattering of new releases",
+      "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-27T16:26:13.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD057_f40f84.jpg"
+    },
+    {
+      "id": "855d70d39ee9fec5",
+      "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
+      "excerpt": "“My career was in finance, so I am savvier than many about money.”",
+      "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-27T16:25:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-49276467"
+    },
+    {
+      "id": "303e5d0dda45fa4c",
+      "title": "Frank Ocean Surprise-Drops His First New Song in Nearly Seven Years",
+      "excerpt": "It wasn’t a full-length album and feature film dropping on Christmas Day, as had been widely (if dubiously) rumored, but Frank Ocean did drop his first new music in six years in the wee hours of the holiday weekend.",
+      "url": "https://variety.com/2026/music/news/frank-ocean-surprise-drop-new-song-1236981690",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-27T16:18:21.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2023/04/GettyImages-824119706.jpg"
+    },
+    {
+      "id": "8967dc5337b5820b",
+      "title": "Historic Paris BHV department store closes after 170 years",
+      "excerpt": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro",
+      "source": "BBC News",
+      "category": "Business",
+      "publishedAt": "2026-12-27T16:09:39.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg"
+    },
+    {
+      "id": "ad4b2a0c6d4d8117",
+      "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+      "excerpt": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+      "source": "ScienceDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-27T16:03:59.000Z"
+    },
+    {
+      "id": "29ef582784311688",
+      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what",
+      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield",
+      "source": "TechCrunch",
+      "category": "Technology",
+      "publishedAt": "2026-12-27T16:00:00.000Z"
+    },
+    {
+      "id": "0ab32b92d8703845",
+      "title": "The mummy’s curse may be real, but it’s not supernatural",
+      "excerpt": "The mummy’s curse may be more than an ancient legend, as scientists warn that mummified remains sold online could harbor dangerous fungal spores and toxic embalming chemicals. Inadequate safety precautions and largely",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
+      "source": "ScienceDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-27T15:58:36.000Z"
+    },
+    {
+      "id": "6f57e47a00045517",
+      "title": "Ruth Jones rules out return of Gavin and Stacey to screens",
+      "excerpt": "Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.",
+      "url": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo",
+      "source": "BBC News",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-27T15:45:04.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e1a/live/0f47d400-01e9-11f2-b488-ff1f5519e1dd.png"
+    },
+    {
+      "id": "917c4ea46387e2c3",
+      "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+      "excerpt": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+      "url": "https://www.investing.com/news/stock-market-news/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iranbacked-militia-5104199",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-27T15:42:23.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ06B_L.jpg"
+    },
+    {
+      "id": "a523bdba306f615e",
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "excerpt": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
+      "source": "BBC News",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-27T15:37:15.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg"
+    },
+    {
+      "id": "d895ba4a1ef1ce09",
+      "title": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
+      "excerpt": "Ancient tombs discovered in southern Spain reveal that massive communal burial monuments remained in use far longer than previously understood. Researchers suspect these structures may have even been built during the",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
+      "source": "ScienceDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-27T15:36:54.000Z"
+    },
+    {
+      "id": "cf4a8ad18a08ba82",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "excerpt": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-27T15:30:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-88436405"
+    },
+    {
+      "id": "d84e40d585737bd1",
+      "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+      "excerpt": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
+      "url": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-27T15:25:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-19513598"
+    },
+    {
+      "id": "f899bc7eeed96da3",
+      "title": "The Moon may be hiding 100 million years of exploding stars",
+      "excerpt": "The Moon’s battered surface may hold a remarkable record of exploding stars stretching back 100 million years or more. Researchers at the University of Hawai‘i have developed a mathematical model that decodes how",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
+      "source": "ScienceDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-27T15:12:28.000Z"
     },
     {
       "id": "2fcb514787470ca1",
@@ -33,26 +411,6 @@
       "publishedAt": "2026-12-27T15:00:00.000Z"
     },
     {
-      "id": "5f5676d4b8003a83",
-      "title": "Israel’s central bank governor says he will step down early in March",
-      "excerpt": "Israel’s central bank governor says he will step down early in March",
-      "url": "https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-27T14:48:39.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ06U_L.jpg"
-    },
-    {
-      "id": "917c4ea46387e2c3",
-      "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
-      "excerpt": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
-      "url": "https://www.investing.com/news/stock-market-news/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iranbacked-militia-5104199",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-27T14:48:24.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ06B_L.jpg"
-    },
-    {
       "id": "752ca3de391dd877",
       "title": "Switzerland’s Rieter to cut 100 jobs at Heinsberg plant in Germany",
       "excerpt": "Switzerland’s Rieter to cut 100 jobs at Heinsberg plant in Germany",
@@ -61,16 +419,6 @@
       "category": "Finance",
       "publishedAt": "2026-12-27T14:30:54.000Z",
       "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ084_L.jpg"
-    },
-    {
-      "id": "3345ae58bf20c16d",
-      "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
-      "excerpt": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
-      "url": "https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-27T14:30:40.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ05P_L.jpg"
     },
     {
       "id": "dc5850b354947c63",
@@ -91,16 +439,6 @@
       "category": "Finance",
       "publishedAt": "2026-12-27T14:15:00.000Z",
       "imageUrl": "https://images.mktw.net/im-45176413"
-    },
-    {
-      "id": "981caa5b19824790",
-      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-      "excerpt": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo",
-      "source": "BBC News",
-      "category": "Business",
-      "publishedAt": "2026-12-27T14:00:47.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg"
     },
     {
       "id": "7a33fa1f0d31b7bf",
@@ -193,24 +531,14 @@
       "imageUrl": "https://assets.vogue.com/photos/6b2304ec7f107b1f27c8e4a1/master/pass/DTS_LAST_SUPPER_PALI_MENDEZ_Photos_ID13827%20(2).jpg"
     },
     {
-      "id": "89cf3180a96a22b1",
-      "title": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.66%",
-      "excerpt": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.66%",
-      "url": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-066-5104193",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-27T12:45:04.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEHB70FT_L.jpg"
-    },
-    {
       "id": "2def590826f34fce",
-      "title": "Shah Rukh Khan Speaks Out as ‘King’ Loses Sequence Amid Protests, Legal Notices and Indian Politicians’ Attacks",
-      "excerpt": "Bollywood superstar Shah Rukh Khan has spoken out on the backlash to his action thriller “King,” confirming that a sequence has been removed from the film two days after it opened in theaters. In a post on X on",
+      "title": "Shah Rukh Khan’s ‘King’ Cuts Durga Puja Fight Scene After Religious Backlash, but Protests Continue",
+      "excerpt": "Bollywood superstar Shah Rukh Khan has addressed the religious backlash to his action thriller “King” after a fight sequence set during the Hindu festival of Durga Puja was cut from the film, but protests have continued",
       "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527",
       "source": "Variety",
       "category": "Entertainment",
       "publishedAt": "2026-12-27T12:27:10.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/King-trailer-image-grab.jpg"
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/King-Durga-Puja.jpg"
     },
     {
       "id": "8f6a8caeaae5522c",
@@ -253,16 +581,6 @@
       "imageUrl": "https://assets.vogue.com/photos/6661ca1410348b833e22f0c2/master/pass/VO0223_JustOneThing_05.jpg"
     },
     {
-      "id": "fcaba68fdd395230",
-      "title": "How to Navigate an Online Auction Like a Pro",
-      "excerpt": "Annie Meyers-Shyer shares her tips for decoding the world of online auctions, from the best platforms, to the search terms that render the most unique objects.",
-      "url": "https://www.vogue.com/article/how-to-buy-from-online-auction",
-      "source": "Vogue",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-27T12:00:00.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/6b2e4dcaec806334c545871d/master/pass/0304-VO-FB48-03.png"
-    },
-    {
       "id": "b64edf65d70472a6",
       "title": "The Best Foundation for Dry Skin Puts Hydration First",
       "excerpt": "From Chanel, YSL Beauty, Westman Atelier, and more, the best foundations for dry skin hydrate, soothe, and protect your complexion with ease.",
@@ -273,34 +591,23 @@
       "imageUrl": "https://assets.vogue.com/photos/6b29ab031862fe8ef56ee66f/master/pass/122126_foundationsfordryskin_pushpin_beautyholding.jpg"
     },
     {
-      "id": "2e7cd4afdcb982fb",
-      "title": "Iran prioritises military spending as war squeezes finances",
-      "excerpt": "Iran prioritises military spending as war squeezes finances",
-      "url": "https://www.investing.com/news/economy-news/iran-prioritises-military-spending-as-war-squeezes-finances-5104192",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-27T11:55:01.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ05W_L.jpg"
+      "id": "fcaba68fdd395230",
+      "title": "How to Navigate an Online Auction Like a Pro",
+      "excerpt": "Annie Meyers-Shyer shares her tips for decoding the world of online auctions, from the best platforms, to the search terms that render the most unique objects.",
+      "url": "https://www.vogue.com/article/how-to-buy-from-online-auction",
+      "source": "Vogue",
+      "category": "Lifestyle",
+      "publishedAt": "2026-12-27T12:00:00.000Z",
+      "imageUrl": "https://assets.vogue.com/photos/6b2e4dcaec806334c545871d/master/pass/0304-VO-FB48-03.png"
     },
     {
-      "id": "c911a83fd6e146f7",
-      "title": "China completes US trade barrier probes, holds back findings",
-      "excerpt": "China completes US trade barrier probes, holds back findings",
-      "url": "https://www.investing.com/news/economy-news/china-completes-us-trade-barrier-probes-holds-back-findings-5104187",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-27T11:54:26.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ05G_L.jpg"
-    },
-    {
-      "id": "6e39ccad1757aace",
-      "title": "InvestingPro’s Fair Value call on EPC delivered a 61% return in 7 months",
-      "excerpt": "InvestingPro’s Fair Value call on EPC delivered a 61% return in 7 months",
-      "url": "https://www.investing.com/news/investment-ideas/investingpros-fair-value-call-on-epc-delivered-a-61-return-in-7-months-93CH-5104190",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-27T11:09:44.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM4510G_1200_L.jpg"
+      "id": "3464be18b86a17ec",
+      "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+      "excerpt": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could transform fire",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+      "source": "ScienceDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-27T11:04:16.000Z"
     },
     {
       "id": "8b1d15988180bd95",
@@ -353,16 +660,6 @@
       "imageUrl": "https://assets.vogue.com/photos/6b2e0141030d5bac6100454a/master/pass/MCDHOFO_EC003.jpg"
     },
     {
-      "id": "6a69998ab2d50d5c",
-      "title": "Rare The Hobbit book found in Oxfam sells for £5,200",
-      "excerpt": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
-      "url": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o",
-      "source": "BBC News",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-27T09:59:54.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7d4/live/9cd24c30-0200-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
       "id": "126f6d562bf8ce98",
       "title": "Why 2027 could be a bumpy year for NI's health service",
       "excerpt": "As Northern Ireland prepares to head to the polls next year, what are the big challenges facing the health service?",
@@ -393,6 +690,16 @@
       "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Mobile-Suit-Gundam-RG-Xarx-Zero1.jpg"
     },
     {
+      "id": "16d119b687736a17",
+      "title": "Record rush to court before no-fault evictions ended",
+      "excerpt": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo",
+      "source": "BBC News",
+      "category": "Business",
+      "publishedAt": "2026-12-27T08:03:38.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1609/live/761b3f00-f8a7-11f1-94a5-a7bbb50a8a75.jpg"
+    },
+    {
       "id": "38a442a22107b9ac",
       "title": "Deluxe albums are keeping us hooked - for better or worse",
       "excerpt": "Artists are adding to albums to keep us listening, but some critics question the quality of the music.",
@@ -401,16 +708,6 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-27T07:36:04.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/59f9/live/ad4bf430-01d3-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "a523bdba306f615e",
-      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-      "excerpt": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
-      "source": "BBC News",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-27T07:26:19.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg"
     },
     {
       "id": "e9800dc8719e41c2",
@@ -473,16 +770,6 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d28/live/78c0ad80-fbbd-11f1-9370-d5018922a27d.jpg"
     },
     {
-      "id": "881238c387a632cd",
-      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-      "excerpt": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-      "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-27T06:27:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-81259084"
-    },
-    {
       "id": "ac53e5deb0ed2bcc",
       "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
       "excerpt": "APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our",
@@ -540,16 +827,6 @@
       "imageUrl": "https://variety.com/wp-content/uploads/2026/12/The-Fashion-Awards-2024-Presented-by-Pandora-Arrivals-Primetime-Screening-The-70th-BFI-London-Film-Festival-Primetime-Photocall-The-83rd-Venice-International-Film-Festival-1000.jpg"
     },
     {
-      "id": "5db7bc809f87abd7",
-      "title": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
-      "excerpt": "Two-thirds of the way through David Fincher’s “The Further Mis-Adventures of Cliff Booth,” Variety makes a cameo. Elizabeth Debicki’s ultrachic movie critic-turned-talent agent Karen Crosby attends a movie premiere at",
-      "url": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-26T21:47:25.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/UFP25_R3_Rec709_2p4gamma_6188x3240_20260826.0274641_R2.jpg"
-    },
-    {
       "id": "61370bd397a66a47",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "excerpt": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
@@ -577,96 +854,6 @@
       "publishedAt": "2026-12-26T20:56:38.000Z"
     },
     {
-      "id": "34bf707617bf4e98",
-      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-      "excerpt": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-      "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-26T19:58:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-55163284"
-    },
-    {
-      "id": "ee932abc9514206f",
-      "title": "Doja Cat Drops Surprise ‘Girljunk Mixtape’ Featuring Leaks and Unreleased Tracks",
-      "excerpt": "Doja Cat is sliding into the end of the year with the surprise release of “Girljunk Mixtape,” which arrived on Saturday. The pop star dropped the project on streaming platforms and announced its release on social media.",
-      "url": "https://variety.com/2026/music/news/doja-cat-surprise-girljunk-mixtape-leaks-unreleased-tracks-1236984596",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-26T19:55:51.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/03/Doja-Cat_Zero-Bond-at-Wynn-Las-Vegas-Preview-Weekend_Courtesy-of-Zach-Hilty_BFA.com_.jpeg-e1773078763850.jpeg"
-    },
-    {
-      "id": "02ee5b06ed30ab44",
-      "title": "J.K. Rowling Praises Paapa Essiedu for ‘Perfectly’ Embodying Severus Snape and Defends His ‘Harry Potter’ Casting: I Only ‘Created the Character… but What Do I Know?’",
-      "excerpt": "HBO’s new “Harry Potter” series has officially debuted, and J.K. Rowling has taken to social media to share her thoughts on the reimagining of her book series — and specifically to praise actor Paapa Essiedu, who took",
-      "url": "https://variety.com/2026/tv/news/j-k-rowling-praises-pappa-essiedu-snape-harry-potter-1236984567",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-26T19:19:34.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Fantastic-Beasts-The-Secrets-of-Dumbledore-World-Premiere-Arrivals-Harry-Potter-And-The-Philosophers-Stone-World-Premiere-Arrivals-1000.jpg"
-    },
-    {
-      "id": "22ef52773b53a948",
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "excerpt": "“I cannot get my head around spending.”",
-      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-26T19:15:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-38260927"
-    },
-    {
-      "id": "7c1b056037b557ba",
-      "title": "‘Werwulf’ Composer on Using Medieval Instruments to Create an ‘Otherworldly’ Sound and Re-Teaming With Robert Eggers on ‘Romeo & Juliet’: ‘It’s Night and Day’",
-      "excerpt": "“Werwulf” composer Robin Carolan and director Robert Eggers became fast friends over their mutual fascination with folklore and “obscure” medieval history long before it was “trendy.” “We were both happy that we found",
-      "url": "https://variety.com/2026/artisans/features/werwulf-composer-on-robert-eggers-inspirations-next-project-1236982752",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-26T19:15:00.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/11/4251_D045_01304_RC-copy-1.jpg"
-    },
-    {
-      "id": "2f2471342a81526e",
-      "title": "‘Emily in Paris’ Cast on the Happy Couples’ Futures, Revisiting ‘Touching’ Moments and Saying Au Revoir: ‘We Were Playful and Cheeky One Last Time’",
-      "excerpt": "SPOILER ALERT: This article contains spoilers for the final season of “Emily in Paris,” now streaming on Netflix. “Emily in Paris” came to a close with its sixth and final season on Christmas Eve, but stars Lily Collins",
-      "url": "https://variety.com/2026/tv/news/emily-in-paris-series-finale-how-it-ends-1236977331",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-26T19:00:00.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Emily_in_Paris_n_S6_00_30_03_03R_cda415.jpg"
-    },
-    {
-      "id": "cf4a8ad18a08ba82",
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "excerpt": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-26T18:45:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-88436405"
-    },
-    {
-      "id": "70c6ca6b1464f21d",
-      "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
-      "excerpt": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
-      "url": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-26T18:38:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-58821547"
-    },
-    {
-      "id": "2dd093294a8c5efc",
-      "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-      "excerpt": "“We’re both married, and over the decades we’ve raised children.”",
-      "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-26T18:30:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-00924947"
-    },
-    {
       "id": "c342217317bff1db",
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
       "excerpt": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
@@ -686,16 +873,6 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
-      "id": "950416fd15735a94",
-      "title": "Aaron Taylor-Johnson Spent 4 Hours Putting on His ‘Werwulf’ Prosthetic Head and Torso; Makeup Team Used 30 Liters of Blood for the Movie",
-      "excerpt": "If watching Robert Eggers’ “Werwulf,” starring Aaron Taylor-Johnson, leaves you feeling unholy, grossed-out and even dirty, then the filmmaker and his department heads achieved their goal. Hair and makeup designer",
-      "url": "https://variety.com/2026/film/news/aaron-taylor-johnson-werwulf-prosthetic-makeup-team-1236978828",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-26T17:55:18.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/werwulf-WW_TP01_00997_R_rgb.jpg"
-    },
-    {
       "id": "e5804e63ca0202c8",
       "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
       "excerpt": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis",
@@ -712,15 +889,6 @@
       "source": "The Hollywood Reporter",
       "category": "Entertainment",
       "publishedAt": "2026-12-26T17:44:41.000Z"
-    },
-    {
-      "id": "70faeb0c2408232f",
-      "title": "‘Jumanji: Open World’ Roars to $25M Christmas Opening Day Record as ‘Doomsday’ Stays on Top",
-      "excerpt": "'Werwulf,' 'Mr. Irrelevant' and 'Artificial' also opened in theaters over the festive frame.",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-26T17:33:21.000Z"
     },
     {
       "id": "a874784deb6c21bd",
@@ -877,15 +1045,6 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fef/live/9ee5ee50-facb-11f1-8681-e74b0f3b9c42.jpg"
     },
     {
-      "id": "e67e342700e46c8c",
-      "title": "‘Harry Potter’ Review: HBO’s Sumptuous, Detail-Rich Series Adaptation Is Exactly What Fans Have Been Begging for",
-      "excerpt": "Dominic McLaughlin plays the title character, with John Lithgow, Janet McTeer, Bel Powley, Paapa Essiedu and Nick Frost in key supporting roles.",
-      "url": "https://www.hollywoodreporter.com/tv/tv-reviews/harry-potter-review-hbo-series-jk-rowling-1236783996",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-26T07:15:16.000Z"
-    },
-    {
       "id": "5234485bd813743d",
       "title": "Are influencers changing the way we see car boot sales?",
       "excerpt": "Three car boot experts explain why younger shoppers may be turning to second-hand finds.",
@@ -924,15 +1083,6 @@
       "publishedAt": "2026-12-26T04:28:36.000Z"
     },
     {
-      "id": "dcb66ba5dec337b7",
-      "title": "Bozoma Saint John Returns to Los Angeles After Three-Story Fall: “I’m Not the Same as When I Left”",
-      "excerpt": "The marketing exec and 'Real Housewives of Beverly Hills' star posted a video of herself in a wheelchair being helped out of a private jet.",
-      "url": "https://www.hollywoodreporter.com/news/general-news/bozoma-saint-john-update-three-story-fall-honeymoon-1236783989",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-26T04:25:15.000Z"
-    },
-    {
       "id": "bfdd3616e4419d66",
       "title": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
       "excerpt": "Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
@@ -959,15 +1109,6 @@
       "source": "TechCrunch",
       "category": "Technology",
       "publishedAt": "2026-12-25T23:25:29.000Z"
-    },
-    {
-      "id": "3cb0f82f743024f6",
-      "title": "Russell Brand’s Company Could Be Dissolved Within Weeks",
-      "excerpt": "The U.K.'s corporate registry issued a strike-off notice after a filing deadline passed during his trial.",
-      "url": "https://www.hollywoodreporter.com/news/general-news/russell-brand-company-dissolved-1236783978",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-25T22:03:32.000Z"
     },
     {
       "id": "5f9b014054bcb1ff",
@@ -1027,15 +1168,6 @@
       "category": "Business",
       "publishedAt": "2026-12-25T14:01:20.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "e1938feeb718eaa8",
-      "title": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
-      "excerpt": "A seemingly ordinary spiral galaxy photographed by Hubble hides a remarkable secret: its inner stars and gas rotate perpendicular to the rest of the galaxy. Scientists suspect that an ancient galactic merger may be",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
-      "source": "ScienceDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-25T13:46:57.000Z"
     },
     {
       "id": "2cd0c62e6691e64f",
@@ -1167,16 +1299,6 @@
       "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip"
     },
     {
-      "id": "243f9e09c556cfc0",
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "excerpt": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
-      "source": "BBC News",
-      "category": "Science",
-      "publishedAt": "2026-12-25T01:21:15.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg"
-    },
-    {
       "id": "827c0b830c5e7766",
       "title": "What it's like to work the Christmas shift - by those on the NHS front line",
       "excerpt": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
@@ -1185,25 +1307,6 @@
       "category": "Health",
       "publishedAt": "2026-12-25T00:06:55.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44d9/live/e3e56c70-fa2a-11f1-89f2-4ff09550d950.jpg"
-    },
-    {
-      "id": "c3e52b78650e67a6",
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "excerpt": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
-      "source": "BBC News",
-      "category": "Science",
-      "publishedAt": "2026-12-24T23:14:26.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "id": "125c1291bcb99fb7",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "excerpt": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
-      "source": "TechCrunch",
-      "category": "Technology",
-      "publishedAt": "2026-12-24T22:32:42.000Z"
     },
     {
       "id": "641ac7d59d0e9960",
@@ -1224,16 +1327,6 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-24T21:31:04.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26e2/live/d2f304d0-ffa3-11f1-ac92-95e673322aa2.jpg"
-    },
-    {
-      "id": "fad42259d60e3f1e",
-      "title": "Demand for cash jumps in Canada after cyber-attack warning",
-      "excerpt": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
-      "source": "BBC News",
-      "category": "Business",
-      "publishedAt": "2026-12-24T19:16:27.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg"
     },
     {
       "id": "51334151e46f72f8",
@@ -1266,15 +1359,6 @@
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "4efd073787a10b56",
-      "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
-      "excerpt": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
-      "source": "ScienceDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-24T17:40:53.000Z"
-    },
-    {
       "id": "4c66880d1519ae8d",
       "title": "'It's so nice to see them smile' - the staff making Christmas special for children in hospital",
       "excerpt": "Rugby players, hospital staff and families work hard to bring Christmas cheer to children in hospital.",
@@ -1283,92 +1367,6 @@
       "category": "Health",
       "publishedAt": "2026-12-24T17:34:32.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68f5/live/78726b70-fdf7-11f1-aeca-836e7cd560a6.jpg"
-    },
-    {
-      "id": "256d38d1c89b5abe",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "excerpt": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
-      "source": "BBC News",
-      "category": "Business",
-      "publishedAt": "2026-12-24T16:40:54.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "ff5b40b3e41cf568",
-      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "excerpt": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai",
-      "source": "TechCrunch",
-      "category": "Technology",
-      "publishedAt": "2026-12-24T16:38:02.000Z"
-    },
-    {
-      "id": "3b866a9667befa2d",
-      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-      "excerpt": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
-      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-      "source": "CNBC",
-      "category": "Finance",
-      "publishedAt": "2026-12-24T16:34:28.000Z"
-    },
-    {
-      "id": "f04b1baec72bcfd8",
-      "title": "Why tech made us feel insane this year",
-      "excerpt": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year",
-      "source": "TechCrunch",
-      "category": "Technology",
-      "publishedAt": "2026-12-24T16:01:28.000Z"
-    },
-    {
-      "id": "d5519deca2aeee11",
-      "title": "Hollywood stunt co-ordinator on his dream job",
-      "excerpt": "Lloyd Bass from Ashford says: \"I probably have the best job in the world.\"",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yyx31z25do",
-      "source": "BBC News",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-24T15:42:59.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b3b/live/5c64cd00-ffa6-11f1-ac92-95e673322aa2.jpg"
-    },
-    {
-      "id": "62bc3d8a33c84b0d",
-      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "excerpt": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
-      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit",
-      "source": "TechCrunch",
-      "category": "Technology",
-      "publishedAt": "2026-12-24T15:40:17.000Z"
-    },
-    {
-      "id": "15b896cc3ae5bac4",
-      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-      "excerpt": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed",
-      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-24T15:30:00.000Z",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Aqaras-Thermostat-Hub-W200-Deal-Image.png?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "338d2cd685f1974f",
-      "title": "9 Best Pillows for a Cozy Bedscape, Tested by AD Editors (2026)",
-      "excerpt": "Satisfyingly squishy and comfortably firm picks that cater to every sleep style",
-      "url": "https://www.architecturaldigest.com/story/best-pillow-tested",
-      "source": "Architectural Digest",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-24T15:10:00.000Z",
-      "imageUrl": "https://media.architecturaldigest.com/photos/69ab48f872c30fda571cbbe4/master/pass/02.04.2026_ArchDigest_SleepWeek6574_SQUARE.jpg"
-    },
-    {
-      "id": "dd38114b6061c27e",
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "excerpt": "Watching Earth from spacecraft to understand what living planets look like.",
-      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-24T15:00:23.000Z",
-      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/splash-2-jpg.webp.jpeg"
     }
   ]
 }
