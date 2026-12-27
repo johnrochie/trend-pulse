@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T23:33:32.663Z",
+  "updatedAt": "2026-12-27T04:58:46.405Z",
   "feedCount": 21,
   "itemCount": 140,
   "items": [
@@ -10,7 +10,7 @@
       "url": "https://www.vogue.com/fashion-shows/fall-1995-couture/atelier-versace",
       "source": "Vogue",
       "category": "Lifestyle",
-      "publishedAt": "2026-12-26T23:31:13.000Z",
+      "publishedAt": "2026-12-27T04:53:40.000Z",
       "imageUrl": "https://assets.vogue.com/photos/6b2264e6a285ef28aa304580/master/pass/00052-atelier-versace-fall-1995-couture-CN10078256-kate-moss.jpg"
     },
     {
@@ -20,8 +20,135 @@
       "url": "https://www.vogue.com/fashion-shows/spring-1999-ready-to-wear/romeo-gigli",
       "source": "Vogue",
       "category": "Lifestyle",
-      "publishedAt": "2026-12-26T23:31:13.000Z",
+      "publishedAt": "2026-12-27T04:53:40.000Z",
       "imageUrl": "https://assets.vogue.com/photos/6b23afc9a9a6ddfe68b26883/master/pass/00001-romeo-gigli-spring-1999-ready-to-wear-CN10074071.jpg"
+    },
+    {
+      "id": "c85664d4b94d74a6",
+      "title": "China payment accounts hit by AI-assisted cyberattacks, Caixin reports",
+      "excerpt": "China payment accounts hit by AI-assisted cyberattacks, Caixin reports",
+      "url": "https://www.investing.com/news/economy-news/china-payment-accounts-hit-by-aiassisted-cyberattacks-caixin-reports-5104181",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-27T04:20:41.000Z",
+      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEMB80TO_L.jpg"
+    },
+    {
+      "id": "71aa144ba914482f",
+      "title": "Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh",
+      "excerpt": "Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-27T03:42:15.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXMPED09124_M.jpg"
+    },
+    {
+      "id": "828c20d3c53e3eaa",
+      "title": "Musk says SpaceX to give two shares to newly claimed child accounts",
+      "excerpt": "Musk says SpaceX to give two shares to newly claimed child accounts",
+      "url": "https://www.investing.com/news/stock-market-news/musk-says-spacex-to-give-two-shares-to-newly-claimed-child-accounts-5104178",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-27T03:09:24.000Z",
+      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM1C17Y_L.jpg"
+    },
+    {
+      "id": "4dee70aaf6fa9913",
+      "title": "Where to Watch the 2026 Kennedy Center Honors Ceremony Streaming Online for Free",
+      "excerpt": "This year's honorees are Paul Anka, David Foster, Andy Garcia, David Mamet and Barbara Mandrell.",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-kennedy-center-honors-2026-ceremony-stream-online-free-1236781575",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-27T02:58:00.000Z"
+    },
+    {
+      "id": "0c6bf1971e712b08",
+      "title": "China’s industrial profit growth slows to 3-month low in November as demand stays weak",
+      "excerpt": "China’s industrial profit growth slows to 3-month low in November as demand stays weak",
+      "url": "https://www.investing.com/news/economic-indicators/chinas-industrial-profits-rise-148-in-januarynovember-5104175",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-27T02:48:21.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ00N_L.jpg"
+    },
+    {
+      "id": "9df1b43e85ef9447",
+      "title": "Musk says SpaceX will transfer two shares to claimed US child accounts",
+      "excerpt": "Musk says SpaceX will transfer two shares to claimed US child accounts",
+      "url": "https://www.investing.com/news/stock-market-news/musk-says-spacex-will-transfer-two-shares-to-claimed-us-child-accounts-5104177",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-27T02:30:25.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ012_L.jpg"
+    },
+    {
+      "id": "dcf92c68dffa6b7c",
+      "title": "Italian Filmmaker Pier Paolo Pasolini’s Brutal Murder Is Being Investigated Again, 51 Years Later",
+      "excerpt": "A teenager confessed, then recanted. Prosecutors are now taking another look at one of the country's most notorious cold cases.",
+      "url": "https://www.hollywoodreporter.com/news/general-news/pier-paolo-pasolinis-murder-investigated-51-years-later-1236784076",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-27T01:00:00.000Z"
+    },
+    {
+      "id": "77b3b259781eed04",
+      "title": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
+      "excerpt": "Christmas Day brought the unveiling of the first two episodes of HBO’s highly anticipated “Harry Potter” series, which, as one might expect, has also drawn a mixed bag of opinions, analysis and praise from TV critics.",
+      "url": "https://variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-1236984662",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-27T00:48:40.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/arabella-stanton-dominic-mclaughlin-alastair-stout_21fdb8.jpg"
+    },
+    {
+      "id": "aa54da1386ffd773",
+      "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+      "excerpt": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+      "url": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-27T00:42:15.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ002_L.jpg"
+    },
+    {
+      "id": "1c161572a0c518f6",
+      "title": "SK Hynix begins mass production of next-generation HBM4E chips",
+      "excerpt": "SK Hynix begins mass production of next-generation HBM4E chips",
+      "url": "https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-27T00:25:33.000Z",
+      "imageUrl": "https://content-media.investing.com/news/moved_LYNXNPEMA21PI_L.jpg"
+    },
+    {
+      "id": "d412c824fcf6ca72",
+      "title": "‘Harry Potter’ HBO Series Reviews: What Critics Are Saying About the New Adaptation",
+      "excerpt": "The first two episodes of HBO's adaptation of J.K. Rowling's books premiered on Christmas Day, with Dominic McLaughlin, Arabella Stanton and Alastair Stout taking over the roles of Harry, Hermione and Ron.",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/harry-potter-hbo-series-reviews-roundup-critics-1236784074",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-27T00:19:21.000Z"
+    },
+    {
+      "id": "4830f7b1dce8d008",
+      "title": "Iraq puts security forces on highest alert after militia threat",
+      "excerpt": "Iraq puts security forces on highest alert after militia threat",
+      "url": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-27T00:00:18.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBP05T_L.jpg"
+    },
+    {
+      "id": "126f6d562bf8ce98",
+      "title": "It could be another bumpy year for the health service as 2027 approaches",
+      "excerpt": "As Northern Ireland prepares to head to the polls, what are the biggest challenges and changes facing the health service in 2027?",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05llp957ro",
+      "source": "BBC News",
+      "category": "Health",
+      "publishedAt": "2026-12-27T00:00:09.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8ff/live/72754bf0-f96c-11f1-aa4a-73337801dd7a.jpg"
     },
     {
       "id": "c9dad8df36d51395",
@@ -30,7 +157,7 @@
       "url": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104169",
       "source": "Investing.com",
       "category": "Finance",
-      "publishedAt": "2026-12-26T23:06:20.000Z",
+      "publishedAt": "2026-12-26T23:30:24.000Z",
       "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBP0DM_L.jpg"
     },
     {
@@ -73,16 +200,6 @@
       "publishedAt": "2026-12-26T21:30:32.000Z"
     },
     {
-      "id": "476502ae80959691",
-      "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
-      "excerpt": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
-      "url": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104167",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-26T21:20:03.000Z",
-      "imageUrl": "https://content-media.investing.com/news/LYNXMPEBBS0BB_M.jpg"
-    },
-    {
       "id": "3d8e697c7381ba7f",
       "title": "Beauty Marks: The Best Beauty Looks of the Week",
       "excerpt": "Frosted eyelids, Hitchcock heroine hair, and a sprinkling of Christmas sparkle: The festive season has yielded plenty of beauty inspiration for New Year’s Eve.",
@@ -109,16 +226,6 @@
       "source": "TechCrunch",
       "category": "Technology",
       "publishedAt": "2026-12-26T20:56:38.000Z"
-    },
-    {
-      "id": "3470619318367015",
-      "title": "China’s lab-grown diamond boom, fading demand squeeze global industry",
-      "excerpt": "China’s lab-grown diamond boom, fading demand squeeze global industry",
-      "url": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-26T20:48:22.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBP00H_L.jpg"
     },
     {
       "id": "34bf707617bf4e98",
@@ -181,16 +288,6 @@
       "imageUrl": "https://variety.com/wp-content/uploads/2026/11/4251_D045_01304_RC-copy-1.jpg"
     },
     {
-      "id": "4830f7b1dce8d008",
-      "title": "Iraq puts security forces on highest alert after militia threat",
-      "excerpt": "Iraq puts security forces on highest alert after militia threat",
-      "url": "https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-26T19:00:24.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBP05T_L.jpg"
-    },
-    {
       "id": "2f2471342a81526e",
       "title": "‘Emily in Paris’ Cast on the Happy Couples’ Futures, Revisiting ‘Touching’ Moments and Saying Au Revoir: ‘We Were Playful and Cheeky One Last Time’",
       "excerpt": "SPOILER ALERT: This article contains spoilers for the final season of “Emily in Paris,” now streaming on Netflix. “Emily in Paris” came to a close with its sixth and final season on Christmas Eve, but stars Lily Collins",
@@ -199,16 +296,6 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-26T19:00:00.000Z",
       "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Emily_in_Paris_n_S6_00_30_03_03R_cda415.jpg"
-    },
-    {
-      "id": "0fbf0360c4abf655",
-      "title": "Canada’s Rogers Communications says cyber incident hit some internet, TV customers",
-      "excerpt": "Canada’s Rogers Communications says cyber incident hit some internet, TV customers",
-      "url": "https://www.investing.com/news/stock-market-news/canadas-rogers-communications-says-cyber-incident-hit-some-internet-tv-customers-5104164",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-26T18:53:05.000Z",
-      "imageUrl": "https://content-media.investing.com/news/LYNXNPEB6R0AQ_M.jpg"
     },
     {
       "id": "cf4a8ad18a08ba82",
@@ -337,16 +424,6 @@
       "publishedAt": "2026-12-26T17:33:21.000Z"
     },
     {
-      "id": "70aa86a429b8d7f8",
-      "title": "Brazil’s Lula to return to Davos after 20 years, push for multilateralism",
-      "excerpt": "Brazil’s Lula to return to Davos after 20 years, push for multilateralism",
-      "url": "https://www.investing.com/news/economy-news/brazils-lula-to-return-to-davos-after-20-years-push-for-multilateralism-5104162",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-26T17:30:23.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBP0A2_L.jpg"
-    },
-    {
       "id": "3340711fad0a08cf",
       "title": "‘Harry Potter’ Star Bel Powley on Aunt Petunia’s Relationship With Lily, Wearing Emma Corrin’s Princess Diana Wig and That Episode 1 F-Bomb",
       "excerpt": "SPOILER ALERT: This story contains plot details from the first two episodes of “Harry Potter and the Philosopher’s Stone,” now streaming on HBO Max. The highly anticipated first two episodes of HBO’s new “Harry Potter”",
@@ -387,16 +464,6 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4688/live/6ee0ed40-0151-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "id": "ff7b3a212f2c5f9c",
-      "title": "Russian LNG tankers race to reach EU ports ahead of Jan. 1 ban, Bloomberg reports",
-      "excerpt": "Russian LNG tankers race to reach EU ports ahead of Jan. 1 ban, Bloomberg reports",
-      "url": "https://www.investing.com/news/commodities-news/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban-bloomberg-reports-5104159",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-26T16:04:27.000Z",
-      "imageUrl": "https://content-media.investing.com/news/LYNXMPED9C1EL_M.jpg"
-    },
-    {
       "id": "3ef35022b83deae0",
       "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
       "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes",
@@ -404,26 +471,6 @@
       "source": "TechCrunch",
       "category": "Technology",
       "publishedAt": "2026-12-26T16:00:00.000Z"
-    },
-    {
-      "id": "80272318dd88deee",
-      "title": "Is Wall Street too bullish for 2027?",
-      "excerpt": "Is Wall Street too bullish for 2027?",
-      "url": "https://www.investing.com/news/economy-news/is-wall-street-too-bullish-for-2027-5104157",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-26T15:51:21.000Z",
-      "imageUrl": "https://content-media.investing.com/news/LYNXMPEM501QW_1200_L.jpg"
-    },
-    {
-      "id": "b4d1051d73535865",
-      "title": "Renault warns Alpine A390 owners to stop driving over faulty rear-motor inverter",
-      "excerpt": "Renault warns Alpine A390 owners to stop driving over faulty rear-motor inverter",
-      "url": "https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-26T15:46:22.000Z",
-      "imageUrl": "https://content-media.investing.com/news/LYNXNPEE9L14S_M.jpg"
     },
     {
       "id": "ca6d4edb351d3190",
@@ -550,16 +597,6 @@
       "category": "Lifestyle",
       "publishedAt": "2026-12-26T12:00:00.000Z",
       "imageUrl": "https://assets.vogue.com/photos/5891797cce34fb453af7b083/master/pass/how-much-to-spend-on-a-wedding-gift.jpg"
-    },
-    {
-      "id": "2def590826f34fce",
-      "title": "Shah Rukh Khan Speaks Out as ‘King’ Loses Sequence Amid Protests, Legal Notices and Indian Politicians’ Attacks",
-      "excerpt": "Bollywood superstar Shah Rukh Khan has spoken out on the backlash to his action thriller “King,” confirming that a sequence has been removed from the film two days after it opened in theaters. In a post on X on",
-      "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-26T11:05:10.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/King-trailer-image-grab.jpg"
     },
     {
       "id": "06a41d6b00275d6c",
@@ -714,24 +751,6 @@
       "publishedAt": "2026-12-25T22:03:32.000Z"
     },
     {
-      "id": "2bdf6f1b2256e1f6",
-      "title": "Trump Touts ‘Home Alone 2’ Cameo as Macaulay Culkin Reveals What Happened On Set",
-      "excerpt": "The president made the case for the sequel and his few seconds in it while taking Santa-tracking calls at Mar-a-Lago.",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/donald-trump-home-alone-2-cameo-macaulay-culkin-on-set-1236783968",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-25T21:21:27.000Z"
-    },
-    {
-      "id": "488329b3968579e5",
-      "title": "Savannah Guthrie Honors Missing Mom Nancy Guthrie on Christmas Eve: “A Hole in Our Hearts That Will Never Be Filled”",
-      "excerpt": "The 'Today' show host's mother disappeared from her Tucson home in early February with authorities saying they believed she'd been abducted.",
-      "url": "https://www.hollywoodreporter.com/news/general-news/savannah-guthrie-christmas-eve-nancy-guthrie-tribute-1236783970",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-25T21:15:09.000Z"
-    },
-    {
       "id": "5f9b014054bcb1ff",
       "title": "Bruce Willis' wife calls for US dementia registry",
       "excerpt": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
@@ -740,15 +759,6 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-25T21:01:04.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a83c/live/a7b6c5c0-009f-11f2-b1cc-e7b97d2bcccc.jpg"
-    },
-    {
-      "id": "b1d7bd090eae3897",
-      "title": "‘Doomsday’ Conquers Second-Best Christmas Eve With $24M as ‘Jumanji’ Unboxes $5M in Previews",
-      "excerpt": "'Avengers: Doomsday' matches a historic pace to $500 million domestically as 'Werwulf' and 'Mr. Irrelevant' also debut as holiday newcomers.",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-christmas-jumanji-werwulf-1236783945",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-25T20:19:55.000Z"
     },
     {
       "id": "1c454ac7db7e1379",
@@ -1027,10 +1037,10 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26e2/live/d2f304d0-ffa3-11f1-ac92-95e673322aa2.jpg"
     },
     {
-      "id": "184c0e8fc95fc983",
+      "id": "57cd463fcbe489d3",
       "title": "BBC Inside Science",
       "excerpt": "We explore the science and near-global impacts of the extreme weather phenomenon El Nino",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct978s",
+      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service",
       "source": "BBC News",
       "category": "Science",
       "publishedAt": "2026-12-24T21:00:00.000Z",
@@ -1357,16 +1367,6 @@
       "source": "ScienceDaily",
       "category": "Science",
       "publishedAt": "2026-12-24T10:24:55.000Z"
-    },
-    {
-      "id": "964fec8065f90933",
-      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-      "excerpt": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
-      "source": "NASA",
-      "category": "Science",
-      "publishedAt": "2026-12-24T10:00:00.000Z",
-      "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&h=2048&fit=clip"
     }
   ]
 }
