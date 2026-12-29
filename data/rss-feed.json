@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T18:46:42.328Z",
+  "updatedAt": "2026-12-29T02:51:08.035Z",
   "feedCount": 21,
   "itemCount": 140,
   "items": [
@@ -10,7 +10,7 @@
       "url": "https://www.vogue.com/fashion-shows/fall-1997-ready-to-wear/gucci",
       "source": "Vogue",
       "category": "Lifestyle",
-      "publishedAt": "2026-12-28T18:44:11.000Z",
+      "publishedAt": "2026-12-29T02:46:59.000Z",
       "imageUrl": "https://assets.vogue.com/photos/6b21206fbc8a25e0ff1f1c5e/master/pass/00001-gucci-fall-1997-ready-to-wear-CN10074827-stella-tennant.jpg"
     },
     {
@@ -20,126 +20,501 @@
       "url": "https://www.vogue.com/fashion-shows/spring-1997-ready-to-wear/gucci",
       "source": "Vogue",
       "category": "Lifestyle",
-      "publishedAt": "2026-12-28T18:44:11.000Z",
+      "publishedAt": "2026-12-29T02:46:59.000Z",
       "imageUrl": "https://assets.vogue.com/photos/6b252fd7a3d3ed12ba1c1579/master/pass/00039-gucci-spring-1997-ready-to-wear-CN10078131-georgina-grenville.jpg"
     },
     {
-      "id": "d848bb8de4232854",
-      "title": "Cuba strike market jitters likely to fade unless conflict widens, deVere CEO says",
-      "excerpt": "Cuba strike market jitters likely to fade unless conflict widens, deVere CEO says",
-      "url": "https://www.investing.com/news/stock-market-news/cuba-strike-market-jitters-likely-to-fade-unless-conflict-widens-devere-ceo-says-5104971",
-      "source": "Investing.com",
+      "id": "6a725e6030866b51",
+      "title": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
+      "excerpt": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
       "category": "Finance",
-      "publishedAt": "2026-12-28T18:39:09.000Z",
-      "imageUrl": "https://content-media.investing.com/news/LYNXMPEM381B2_1200_L.jpg"
+      "publishedAt": "2026-12-29T02:39:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-88436405"
     },
     {
-      "id": "c8f5cb360abc83df",
-      "title": "Polymarket bets preceded Cuba strikes, report says",
-      "excerpt": "Polymarket bets preceded Cuba strikes, report says",
-      "url": "https://www.investing.com/news/economy-news/polymarket-bets-preceded-cuba-strikes-report-says-5104877",
+      "id": "bfded4a9acad1369",
+      "title": "China Vanke plans restructuring of $1.9 bln domestic bonds; shares drop",
+      "excerpt": "China Vanke plans restructuring of $1.9 bln domestic bonds; shares drop",
+      "url": "https://www.investing.com/news/stock-market-news/china-vanke-plans-restructuring-of-19-bln-domestic-bonds-shares-drop-5105713",
       "source": "Investing.com",
       "category": "Finance",
-      "publishedAt": "2026-12-28T18:37:03.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBR1EG_L.jpg"
+      "publishedAt": "2026-12-29T02:37:37.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXNPEC6B036_M.jpg"
     },
     {
-      "id": "e739f7b0d5ef7d99",
-      "title": "US attack on Cuba pressures world stocks, lifts dollar",
-      "excerpt": "US attack on Cuba pressures world stocks, lifts dollar",
-      "url": "https://www.investing.com/news/economy-news/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow-5104225",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-28T18:36:45.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBR01X_L.jpg"
-    },
-    {
-      "id": "4a2cfbb4edb954df",
-      "title": "Coinbase says hackers exploited bug to steal corporate cash",
-      "excerpt": "Coinbase says hackers exploited bug to steal corporate cash",
-      "url": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104224",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-28T18:36:26.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBP0DM_L.jpg"
-    },
-    {
-      "id": "16bdbc64a05b95d1",
-      "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh",
-      "excerpt": "Gold prices slip as Fed rate hike bets, firm dollar weigh",
-      "url": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5104231",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-28T18:34:15.000Z",
-      "imageUrl": "https://content-media.investing.com/news/LYNXMPEA5M0AC_M.jpg"
-    },
-    {
-      "id": "73a8b3ce71cf8adf",
-      "title": "Eve Brenner, Actress in ‘The Great Mouse Detective’ and ‘Baskets,’ Dies at 101",
-      "excerpt": "Her résumé also included ‘Adventures of Superman,’ two ‘Star Trek’ series, daytime soaps and work for the Interact Theatre Company.",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/eve-brenner-dead-great-mouse-detective-baskets-star-trek-1236786408",
+      "id": "3341bc5f3a9d96ff",
+      "title": "THR’s Most Anticipated Books of 2027",
+      "excerpt": "Novels from big literary stars, a (hopefully) bombshell industry memoir and essay collections abound.",
+      "url": "https://www.hollywoodreporter.com/lifestyle/arts/most-anticipated-books-2027-1236780395",
       "source": "The Hollywood Reporter",
       "category": "Entertainment",
-      "publishedAt": "2026-12-28T18:33:59.000Z"
+      "publishedAt": "2026-12-29T02:21:01.000Z"
     },
     {
-      "id": "4b56d364dca3f22d",
-      "title": "Darden Restaurants officer sells $912,816 in common stock",
-      "excerpt": "Darden Restaurants officer sells $912,816 in common stock",
-      "url": "https://www.investing.com/news/insider-trading-news/darden-restaurants-officer-sells-912816-in-common-stock-93CH-5104968",
+      "id": "89bd48d5f6f50822",
+      "title": "Ondas CFO sells $24,320 in common stock",
+      "excerpt": "Ondas CFO sells $24,320 in common stock",
+      "url": "https://www.investing.com/news/insider-trading-news/ondas-cfo-sells-24320-in-common-stock-93CH-5105702",
       "source": "Investing.com",
       "category": "Finance",
-      "publishedAt": "2026-12-28T18:31:07.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM3T1AG_1200_L.jpg"
+      "publishedAt": "2026-12-29T02:15:50.000Z",
+      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM40318_1200_L.jpg"
     },
     {
-      "id": "a7eeb4f2dcd046b4",
-      "title": "US strikes, Cuban airspace bans raise fears of regional flight delays",
-      "excerpt": "US strikes, Cuban airspace bans raise fears of regional flight delays",
-      "url": "https://www.investing.com/news/stock-market-news/skies-over-cuba-empty-after-us-strikes-airspace-bans-5104482",
+      "id": "6518a7786484d50e",
+      "title": "Ceva CEO Amir Panush sells $105,294 in company stock",
+      "excerpt": "Ceva CEO Amir Panush sells $105,294 in company stock",
+      "url": "https://www.investing.com/news/insider-trading-news/ceva-ceo-amir-panush-sells-105294-in-company-stock-93CH-5105703",
       "source": "Investing.com",
       "category": "Finance",
-      "publishedAt": "2026-12-28T18:30:42.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBR0V0_L.jpg"
+      "publishedAt": "2026-12-29T02:15:50.000Z",
+      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg"
     },
     {
-      "id": "fb5be02af14aaa7f",
-      "title": "US FDA ends all COVID-19 medical device emergency use authorizations",
-      "excerpt": "US FDA ends all COVID-19 medical device emergency use authorizations",
-      "url": "https://www.investing.com/news/stock-market-news/us-fda-ends-all-covid19-medical-device-emergency-use-authorizations-5104954",
+      "id": "06addd36d0e0c942",
+      "title": "Singapore charges Megaspeed over alleged Nvidia chip smuggling",
+      "excerpt": "Singapore charges Megaspeed over alleged Nvidia chip smuggling",
+      "url": "https://www.investing.com/news/stock-market-news/singapore-charges-megaspeed-over-alleged-nvidia-chip-smuggling-5105701",
       "source": "Investing.com",
       "category": "Finance",
-      "publishedAt": "2026-12-28T18:24:45.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBR1DT_L.jpg"
+      "publishedAt": "2026-12-29T02:15:39.000Z",
+      "imageUrl": "https://content-media.investing.com/news/Vietnamstockmarket_800x533_L_1612466153.jpg"
     },
     {
-      "id": "0e4046f66a550fed",
-      "title": "Nike stock rating maintained at Neutral by UBS amid survey weakness",
-      "excerpt": "Nike stock rating maintained at Neutral by UBS amid survey weakness",
-      "url": "https://www.investing.com/news/analyst-ratings/nike-stock-rating-maintained-at-neutral-by-ubs-amid-survey-weakness-93CH-5104955",
+      "id": "eca9963f37b83af3",
+      "title": "US removes CXMT from Pentagon’s list of Chinese military companies, notice shows",
+      "excerpt": "US removes CXMT from Pentagon’s list of Chinese military companies, notice shows",
+      "url": "https://www.investing.com/news/stock-market-news/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows-5104896",
       "source": "Investing.com",
       "category": "Finance",
-      "publishedAt": "2026-12-28T18:18:45.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM6L224_L.jpg"
+      "publishedAt": "2026-12-29T02:12:22.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBR18E_L.jpg"
     },
     {
-      "id": "4cde4922b0f1a814",
-      "title": "Nucor CEO Leon J Topalian sells $4.19M in company stock",
-      "excerpt": "Nucor CEO Leon J Topalian sells $4.19M in company stock",
-      "url": "https://www.investing.com/news/insider-trading-news/nucor-ceo-leon-j-topalian-sells-419m-in-company-stock-93CH-5104951",
+      "id": "c087003febea32bf",
+      "title": "Navan CEO Ariel Cohen sells $1.47 million in stock",
+      "excerpt": "Navan CEO Ariel Cohen sells $1.47 million in stock",
+      "url": "https://www.investing.com/news/insider-trading-news/navan-ceo-ariel-cohen-sells-147-million-in-stock-93CH-5105693",
       "source": "Investing.com",
       "category": "Finance",
-      "publishedAt": "2026-12-28T18:16:06.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM4510G_1200_L.jpg"
+      "publishedAt": "2026-12-29T02:01:00.000Z",
+      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM4416N_1200_L.jpg"
     },
     {
-      "id": "d079ad9ae4a51bca",
-      "title": "HBO’s ‘Harry Potter’ Audience Score Surges After Apparent Review Bombing",
-      "excerpt": "HBO's 'Harry Potter' audience scores rises to match the 2001 film, while the premiere draws biggest U.K. ratings since 'Game of Thrones' finale.",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/hbo-harry-potter-audience-score-reviews-1236786383",
+      "id": "9fb8c56f1ee90884",
+      "title": "Standard Chartered hit by second online banking outage in Asia this month",
+      "excerpt": "Standard Chartered hit by second online banking outage in Asia this month",
+      "url": "https://www.investing.com/news/stock-market-news/standard-chartered-hit-by-second-online-banking-outage-in-asia-this-month-5105692",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-29T01:51:47.000Z",
+      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEIAK072_L.jpg"
+    },
+    {
+      "id": "73e759e7dd4c20cc",
+      "title": "Gold edges higher amid geopolitical risks, but Fed hike bets cap upside",
+      "excerpt": "Gold edges higher amid geopolitical risks, but Fed hike bets cap upside",
+      "url": "https://www.investing.com/news/commodities-news/gold-edges-higher-amid-geopolitical-risks-but-fed-hike-bets-cap-upside-5105690",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-29T01:49:35.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXMPED1M0ED_M.jpg"
+    },
+    {
+      "id": "1f3a6d07a79ae02e",
+      "title": "Oil edges up as Hormuz attacks stoke supply concern",
+      "excerpt": "Oil edges up as Hormuz attacks stoke supply concern",
+      "url": "https://www.investing.com/news/commodities-news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern-5105689",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-29T01:48:36.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBS02W_L.jpg"
+    },
+    {
+      "id": "6cc755328d33978e",
+      "title": "Wall Street ends lower as Cuba attack dampens risk appetite",
+      "excerpt": "Wall Street ends lower as Cuba attack dampens risk appetite",
+      "url": "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-29T01:48:20.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBR0OJ_L.jpg"
+    },
+    {
+      "id": "06f6ae17ccc26cb6",
+      "title": "David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World",
+      "excerpt": "Skydance Chairman and CEO David Ellison is applauding the record-breaking viewership HBO’s “Harry Potter” series amassed after its first two episodes premiered on Christmas Day. “Congratulations to the @hbo and @hbomax",
+      "url": "https://variety.com/2026/tv/news/david-ellison-harry-potter-record-breaking-hbo-premiere-1236985405",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-29T01:33:36.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/CinemaCon-2026-Paramount-Pictures-Invites-you-to-an-Exclusive-Presentation-Highlighting-its-Upcoming-Slate-1000.jpg"
+    },
+    {
+      "id": "d1ebee0fde80d535",
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "excerpt": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-29T01:30:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-88436405"
+    },
+    {
+      "id": "32a7f78d3133d231",
+      "title": "Neon’s Jeff Deutchman to Exit Studio After Nearly a Decade",
+      "excerpt": "Jeff Deutchman, president of acquisition, production and development at Neon, is set to step down from his role at the end of the year after almost a decade at the studio, Variety has confirmed. “After ten remarkable",
+      "url": "https://variety.com/2026/film/news/neons-jeff-deutchman-exit-president-acquisition-development-1236985393",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-29T01:18:31.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/MixCollage-28-Dec-2026-06-53-PM-8297.jpg"
+    },
+    {
+      "id": "cfcb0614f7913eb1",
+      "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+      "excerpt": "“He has given them until March 2027 to move out.”",
+      "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-29T01:15:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-64126630"
+    },
+    {
+      "id": "80232005c7efa793",
+      "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+      "excerpt": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+      "source": "CNBC",
+      "category": "Business",
+      "publishedAt": "2026-12-29T01:13:25.000Z"
+    },
+    {
+      "id": "1fe69152958bc4cd",
+      "title": "Portuguese Glam-Rock Comedy ‘Hell’s Ravine’ Boarded by Cappu Films for International Sales (EXCLUSIVE)",
+      "excerpt": "“Hell’s Ravine,” a Portuguese comedy about a glam-rock band betting everything on one big music video, has been boarded for international sales by Hong Kong-based Cappu Films. The film, titled “Barranco do Inferno” in",
+      "url": "https://variety.com/2026/film/news/portuguese-glam-rock-comedy-hells-ravine-cappu-films-1236984922",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-29T01:00:00.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Hells-Ravine.jpg"
+    },
+    {
+      "id": "a3e18e0b44da57ae",
+      "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
+      "excerpt": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+      "url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-29T00:50:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-14624165"
+    },
+    {
+      "id": "549146ad6ff5dfa2",
+      "title": "David Ellison Praises ‘Harry Potter’ Show for “Biggest Series Premiere” in HBO Max History",
+      "excerpt": "The new TV adaptation of J.K. Rowling’s books debuted its first two episodes on Dec. 25.",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/david-ellison-praises-harry-potter-show-premiere-success-1236786574",
       "source": "The Hollywood Reporter",
       "category": "Entertainment",
-      "publishedAt": "2026-12-28T18:15:36.000Z"
+      "publishedAt": "2026-12-29T00:45:52.000Z"
+    },
+    {
+      "id": "d8b7fb2272c7914a",
+      "title": "‘The Further Mis-Adventures of Cliff Booth’ Villain Matt Groove on His ‘Epic’ Brawl With Brad Pitt That Took 3 Weeks to Film: ‘Those Were All Real Reactions’",
+      "excerpt": "SPOILER ALERT: This article contains major spoilers for “The Further Mis-Adventures of Cliff Booth” now streaming on Netflix. If anyone knows how to create a great movie villain, it’s Quentin Tarantino. There’s Colonel",
+      "url": "https://variety.com/2026/film/news/cliff-booth-matt-groove-brad-pitt-bar-brawl-1236985317",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-29T00:09:01.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/THE-FURTHER-MIS-ADVENTURES-OF-CLIFF-BOOTH-1000_4124ac.jpg"
+    },
+    {
+      "id": "751ee1d34d46a6e3",
+      "title": "Craig Baldwin, Influential Collage and Experimental Filmmaker, Dies at 74",
+      "excerpt": "Craig Baldwin, the influential collage and experimental filmmaker, died Sunday in San Francisco after a battle with throat cancer. He was 74. “Craig Baldwin, our dear friend and comrade, died this morning in San",
+      "url": "https://variety.com/2026/film/people-news/craig-baldwin-dead-collage-and-experimental-filmmaker-1236985376",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-28T23:40:48.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/GettyImages-81652495.jpg"
+    },
+    {
+      "id": "560f518e22f9b56c",
+      "title": "30 After-Christmas Sales That Beat Black Friday, From Streaming to Designer Fashion",
+      "excerpt": "Plus, premium beauty, wellness, home and tech deals.",
+      "url": "https://www.hollywoodreporter.com/lifestyle/shopping/best-after-christmas-sales-2026-end-of-year-clearance-1236786465",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-28T23:07:51.000Z"
+    },
+    {
+      "id": "0b5e855573ff93d3",
+      "title": "Daniel Lillford, ‘Trailer Park Boys’ Actor, Dies",
+      "excerpt": "He played Private/Colonel Leslie Dancer on the mockumentary sitcom from 2015 to 2016.",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/daniel-lillford-dead-trailer-park-boys-actor-1236786540",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-28T22:59:41.000Z"
+    },
+    {
+      "id": "9bc73621d825831c",
+      "title": "Craig Baldwin, Influential Collage Filmmaker, Dies at 74",
+      "excerpt": "Based in San Francisco, he employed found footage to make ‘Wild Gunman,’ ‘RocketKitKongoKit,’ ‘Tribulation 99’ and more.",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/craig-baldwin-dead-collage-filmmaker-found-footage-1236786546",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-28T22:38:42.000Z"
+    },
+    {
+      "id": "758f553da310a2db",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "excerpt": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "source": "TechCrunch",
+      "category": "Technology",
+      "publishedAt": "2026-12-28T22:30:28.000Z"
+    },
+    {
+      "id": "add50563d3b45c0c",
+      "title": "Hollywood’s Most Notable Deaths of 2026",
+      "excerpt": "Dolly Parton, Clint Eastwood, Patrick Stewart, Catherine O’Hara, Tim Curry, James Van Der Beek, Robert Duvall, Eric Dane, James Tolkan and Michael Caine are among the entertainment legends the industry lost this year.",
+      "url": "https://www.hollywoodreporter.com/lists/notable-deaths-2026-hollywood-entertainment",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-28T22:16:25.000Z"
+    },
+    {
+      "id": "5c9722d37169efa3",
+      "title": "New blood test can detect changes associated with Alzheimer's disease",
+      "excerpt": "Brain changes associated with Alzheimer's disease can be detected by a new type of blood test -- and a growing number of patients are asking their doctors about it.",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6019546-e1/new-blood-test-can-detect-changes-associated-with-alzheimers-disease",
+      "source": "NPR",
+      "category": "Health",
+      "publishedAt": "2026-12-28T22:04:32.000Z",
+      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6019546-e1"
+    },
+    {
+      "id": "5678d1475182dce6",
+      "title": "‘The Wire’ Cast Speaks Out After Woman Calls Police Over Their Season 4 Reunion Photoshoot: ‘The Irony Isn’t Lost On Us’",
+      "excerpt": "“The Wire” actor Julito McCullum said it was “disheartening” that a recent Harlem photoshoot of him and his former co-stars was interrupted by a woman threatening to call the police over their gathering, and that the",
+      "url": "https://variety.com/2026/tv/news/the-wire-cast-white-woman-calls-cops-photoshoot-1236985169",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-28T21:56:15.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/The-Wire.jpg"
+    },
+    {
+      "id": "72061b35dfa085a1",
+      "title": "Where to Watch ‘One Night in Idaho’ Season Two: Stream ‘Catching a Killer’ Online for Free",
+      "excerpt": "The new season of the docuseries features the investigators who tracked 'Idaho killer' Bryan Kohberger, many of whom are speaking out for the first time.",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-one-night-in-idaho-catching-a-killer-stream-online-free-1236786459",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-28T21:42:52.000Z"
+    },
+    {
+      "id": "a39cf7558729004d",
+      "title": "My First Produced Film Credit Was Clint Eastwood’s Last: How ‘Juror 2’ Ended Up in His Hands",
+      "excerpt": "The screenwriter and producer recalls what he learned from the late film legend while working on the 2024 courtroom drama: “Listen to [the studio]. They’re smart and they’re our partners … but then do what I say.”",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-film-juror-2-jonathan-abrams-column-1236786440",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-28T21:38:14.000Z"
+    },
+    {
+      "id": "86d268f87ea4a682",
+      "title": "I travelled six hours a day to watch my husband die",
+      "excerpt": "Lack of end-of-life rural hospital care cost Eileen Jones time with her husband, she says.",
+      "url": "https://www.bbc.co.uk/news/articles/cvze72gk09n2o",
+      "source": "BBC News",
+      "category": "Health",
+      "publishedAt": "2026-12-28T21:34:45.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f451/live/40025830-f2f9-11f1-b2f5-7586a7efd2e4.jpg"
+    },
+    {
+      "id": "1c27d09f99dca3e3",
+      "title": "Marlin “Boots” Southerland, ‘Yellowstone’ Actor, Dies at 80",
+      "excerpt": "In addition to appearing in several Westerns, Southerland also worked as a stuntman on 2012's 'The Hunger Games.'",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/marlin-boots-southerland-dead-yellowstone-actor-1236786491",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-28T21:28:40.000Z"
+    },
+    {
+      "id": "f1ea883f120616cf",
+      "title": "Can a word-guessing game keep AI under control?",
+      "excerpt": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "source": "TechCrunch",
+      "category": "Technology",
+      "publishedAt": "2026-12-28T21:27:00.000Z"
+    },
+    {
+      "id": "c5b4fb10fdeec4f7",
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "excerpt": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore",
+      "source": "TechCrunch",
+      "category": "Technology",
+      "publishedAt": "2026-12-28T21:24:37.000Z"
+    },
+    {
+      "id": "9f47467b07da427d",
+      "title": "Trump's attempts to prop up coal aren't working",
+      "excerpt": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-28T21:06:04.000Z",
+      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2210570481-1152x648.jpg"
+    },
+    {
+      "id": "884c3483d43f9001",
+      "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+      "excerpt": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert",
+      "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-28T20:59:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-02068231"
+    },
+    {
+      "id": "fdba417edb844592",
+      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+      "excerpt": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds",
+      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration",
+      "source": "NASA",
+      "category": "Science",
+      "publishedAt": "2026-12-28T20:58:44.000Z",
+      "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg?w=2048"
+    },
+    {
+      "id": "876252250e18b409",
+      "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+      "excerpt": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global markets — any disruption could cause a supply glut",
+      "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-28T20:55:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-24228057"
+    },
+    {
+      "id": "1bb2504f23cf928a",
+      "title": "Netflix Oscar Hopeful ‘La Bola Negra’ Will Join Criterion Collection (Exclusive)",
+      "excerpt": "The film, which follows three gay men whose lives are linked across generations by Federico García Lorca, will be released on Blu-Ray and 4K in 2027.",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/la-bola-negra-criterion-collection-1236781032",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-28T20:36:06.000Z"
+    },
+    {
+      "id": "20ef8f16fc8bf761",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "excerpt": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+      "source": "TechCrunch",
+      "category": "Technology",
+      "publishedAt": "2026-12-28T20:33:01.000Z"
+    },
+    {
+      "id": "cefb792d9cca56af",
+      "title": "A Soundtrack to ‘The Conversation’",
+      "excerpt": "Joshua Henry breaks down five albums and songs that helped him and Julia Harriman crack the sound of “The Conversation,” playing at the Astor Place Theatre through January 10.",
+      "url": "https://www.vogue.com/article/a-soundtrack-to-the-conversation-joshua-henry-julia-harriman",
+      "source": "Vogue",
+      "category": "Lifestyle",
+      "publishedAt": "2026-12-28T20:30:30.000Z",
+      "imageUrl": "https://assets.vogue.com/photos/6b32c6b4b19b0a61a46a5f4a/master/pass/0104%20-%20Joshua%20Henry%20and%20Julia%20Harriman%20in%20The%20Conversation,%20directed%20by%20Kenny%20Leon%20%C2%A9Matthew%20Murphy..jpg"
+    },
+    {
+      "id": "738063897c3c013b",
+      "title": "Eve Brenner, Voice Actress for ‘The Great Mouse Detective,’ Dies at 101",
+      "excerpt": "Eve Brenner, an actress who voiced the Mouse Queen in “The Great Mouse Detective” and appeared on “Star Trek: Voyager,” died Dec. 13 in Simi Valley, California, Interact Theatre Company confirmed on social media. She",
+      "url": "https://variety.com/2026/film/people-news/eve-brenner-dead-mouse-detective-1236985227",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-28T20:15:10.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/GettyImages-96642930.jpg"
+    },
+    {
+      "id": "e93462d404ef6a01",
+      "title": "‘Harry Potter’ HBO Series Hits a Record 46.8 Million Global Viewers in Three Days",
+      "excerpt": "After receiving many positive reviews upon its debut, HBO’s new “Harry Potter and the Philosopher’s Stone” adaptation has scored another big win: The Christmas day premiere reached 46.8 million crossplatform global",
+      "url": "https://variety.com/2026/tv/news/harry-potter-hbo-premiere-ratings-1236985154",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-28T20:03:47.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/dominic-mclaughlin_314116.jpg"
+    },
+    {
+      "id": "6d90b30de4f3f385",
+      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "excerpt": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year",
+      "source": "TechCrunch",
+      "category": "Technology",
+      "publishedAt": "2026-12-28T19:41:10.000Z"
+    },
+    {
+      "id": "3b483c9d0e744e98",
+      "title": "Scientists turned fish cells into lasers",
+      "excerpt": "No word on whether the fish were ill-tempered, before or after the lasers.",
+      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2026-12-28T19:35:02.000Z",
+      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg"
+    },
+    {
+      "id": "bd26c904e6dcbd94",
+      "title": "Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copyright Infringement",
+      "excerpt": "Sony Music Entertainment Japan pulled down a viral 103-minute AI “Demon Slayer” movie, which the creator said took five days and roughly $2,000 worth of credits to make. The film, which was posted on X on Dec. 26, is a",
+      "url": "https://variety.com/2026/film/news/sony-takes-down-demon-slayer-ai-fan-movie-1236985222",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-28T19:34:01.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2025/09/Demon-Slayer-Infinity-Castle1.jpg"
+    },
+    {
+      "id": "100dc639b6af11c9",
+      "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
+      "excerpt": "When picking dividend stocks, look beyond simply the yield",
+      "url": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-28T19:31:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-63298659"
+    },
+    {
+      "id": "84387ba2656793a6",
+      "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+      "excerpt": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
+      "url": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-28T19:15:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-70958720"
+    },
+    {
+      "id": "dcea11a1bac5edde",
+      "title": "How Hinge is courting an AI-wary Gen Z",
+      "excerpt": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and",
+      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z",
+      "source": "TechCrunch",
+      "category": "Technology",
+      "publishedAt": "2026-12-28T19:08:14.000Z"
+    },
+    {
+      "id": "df0b0851af6ef1b9",
+      "title": "Mariah Carey’s ‘All I Want for Christmas’ Leads a Record 49 Holiday Songs in the Billboard Hot 100’s Top 50",
+      "excerpt": "If holiday songs seemed more inescapable than ever last week, it’s not your imagination: A record 49 of the Top 50 songs in the Billboard Hot 100 are holiday-themed, led, of course, by Mariah Carey’s inescapable “All I",
+      "url": "https://variety.com/2026/music/news/mariah-carey-record-billboard-hot-100-holiday-songs-1236985211",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-28T18:50:12.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2020/11/AP_877479951133-e1798483623703.jpg"
     },
     {
       "id": "25e3b4e268acce3d",
@@ -152,25 +527,6 @@
       "imageUrl": "https://images.mktw.net/im-38330495"
     },
     {
-      "id": "85429058086e3dfe",
-      "title": "Amy Poehler’s Peacock Comedy ‘Dig’ Renewed for Season 2",
-      "excerpt": "Peacock is set to unearth a second season of the Amy Poehler comedy “Dig.” The streamer announced Monday that it had ordered another 10-episode season of the show, which Poehler co-created with her “Parks and",
-      "url": "https://variety.com/2026/tv/news/amy-poehler-dig-renewed-season-2-peacock-comedy-1236984914",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-28T18:00:00.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/NUP_209611_00893_RF.jpg"
-    },
-    {
-      "id": "4f20f3eb07314ef6",
-      "title": "‘Dig’ Unearths Second Season Renewal at Peacock",
-      "excerpt": "Amy Poehler stars in and co-created the comedy series set at an archaeological site.",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/dig-renewed-season-2-peacock-1236786368",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-28T18:00:00.000Z"
-    },
-    {
       "id": "e880973d36fe3249",
       "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
       "excerpt": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
@@ -179,15 +535,6 @@
       "category": "Finance",
       "publishedAt": "2026-12-28T17:45:00.000Z",
       "imageUrl": "https://images.mktw.net/im-76967397"
-    },
-    {
-      "id": "0ff99f8d95350b73",
-      "title": "‘One Night in Idaho’ Season 2 Wasn’t Supposed to Happen — Not Now at Least",
-      "excerpt": "The Hollywood Reporter grabbed 'One Night in Idaho: Catching a Killer' director Matthew Galkin, showrunner Katie A. King and producer James Patterson to talk about the differences with season one.",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/one-night-in-idaho-season-2-catching-a-killer-interview-1236782224",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-28T17:45:00.000Z"
     },
     {
       "id": "e815a67644e6702c",
@@ -209,16 +556,6 @@
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.webp?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "5d832258c8118acc",
-      "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
-      "excerpt": "The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032.",
-      "url": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-28T17:06:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-32889412"
-    },
-    {
       "id": "a677e679c707deb4",
       "title": "Why zombie-ant corpses linger longer",
       "excerpt": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
@@ -227,16 +564,6 @@
       "category": "Technology",
       "publishedAt": "2026-12-28T17:05:07.000Z",
       "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cordyceps1-1152x648.jpg"
-    },
-    {
-      "id": "a7edbd841cc9e892",
-      "title": "The retirement cost families aren’t talking about",
-      "excerpt": "The difference between healthcare and long-term care may not become clear until you’re living through it.",
-      "url": "https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-28T16:55:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-60800744"
     },
     {
       "id": "029b24c5c22c1e1d",
@@ -248,34 +575,6 @@
       "publishedAt": "2026-12-28T16:53:48.000Z"
     },
     {
-      "id": "80232005c7efa793",
-      "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
-      "excerpt": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
-      "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-      "source": "CNBC",
-      "category": "Business",
-      "publishedAt": "2026-12-28T16:52:31.000Z"
-    },
-    {
-      "id": "324fad10660d2d98",
-      "title": "‘Avengers: Doomsday’ Directors Added ‘Those Dinosaurs’ to Post-Credits Scene to Make It Clear That ‘Secret Wars’ Will Be ‘Completely Unexpected’",
-      "excerpt": "SPOILER ALERT: This article contains spoilers for “Avengers: Doomsday,” now playing in theaters. “Avengers: Doomsday” co-director Joe Russo is explaining that shocking post-credits scene, in which dinosaurs unexpectedly",
-      "url": "https://variety.com/2026/film/news/avengers-doomsday-dinosaurs-post-credits-scene-1236985128",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-28T16:34:33.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD051_2885fb.jpg"
-    },
-    {
-      "id": "53b4a41b9b95619f",
-      "title": "AMC Theatres Touts Record-Breaking Xmas Box Office Frame",
-      "excerpt": "A festive Imax reported ‘Dune: Part Three’ delivered its “biggest Christmas weekend” ever.",
-      "url": "https://www.hollywoodreporter.com/business/business-news/dunesday-amc-theatres-record-breaking-1236786362",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-28T16:07:54.000Z"
-    },
-    {
       "id": "abbc76d5fb1a141e",
       "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
       "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on",
@@ -283,26 +582,6 @@
       "source": "TechCrunch",
       "category": "Technology",
       "publishedAt": "2026-12-28T16:00:00.000Z"
-    },
-    {
-      "id": "33ec31cc55d5ab2d",
-      "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-      "excerpt": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
-      "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-28T15:58:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-41093362"
-    },
-    {
-      "id": "49aedce27bf5d2aa",
-      "title": "Marlin ‘Boots’ Southerland, ‘Yellowstone’ and ‘No Country for Old Men’ Actor, Dies at 80",
-      "excerpt": "Marlin “Boots” Southerland, an actor who starred in many Western tales like the series “Yellowstone” and films such as “Wyatt Earp” and “No Country for Old Men,” died on Christmas Day at 80 years old. His daughter Tara",
-      "url": "https://variety.com/2026/tv/news/marlin-boots-southerland-dead-dies-yellowstone-1236985137",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-28T15:57:55.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/MCDDEOF_EC209_a08176.jpg"
     },
     {
       "id": "d4272dc551ebccbe",
@@ -315,44 +594,6 @@
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "bcbd4915a37a5bd6",
-      "title": "Paramount and Warner Bros. Archivists Are In Limbo",
-      "excerpt": "The custodians of more than a century's worth of Hollywood movies, props and costumes have yet to get their marching orders in the Skydance era. The new year will bring cuts and consolidation.",
-      "url": "https://www.hollywoodreporter.com/business/business-news/paramount-warner-bros-archivists-skydance-era-1236780088",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-28T15:45:00.000Z"
-    },
-    {
-      "id": "76d8a9c3f17b6b94",
-      "title": "Markets face two new threats as a wild year draws to a close",
-      "excerpt": "New export controls on chips and a U.S. strike against Cuba rattled investors on Monday.",
-      "url": "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-28T15:39:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-49702016"
-    },
-    {
-      "id": "0f987152ed2bd70d",
-      "title": "Kit Harington Calls Out James Bond Casting Search as ‘Shockingly White’ but Says Robert Pattinson Is the ‘Right Fit’: ‘There Were a Lot of White Actors on That List’",
-      "excerpt": "Kit Harington was not in the running to become the next James Bond, the “Game of Thrones” actor confirmed in a new interview with The Independent, but he did find the whole search to be lacking in diversity. Robert",
-      "url": "https://variety.com/2026/film/news/kit-harington-james-bond-search-white-robert-pattinson-1236985132",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-28T15:32:42.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Dune-Part-Three-UK-Premiere-Special-Access-1000.jpg"
-    },
-    {
-      "id": "d8615e8a551da8a9",
-      "title": "‘Hamilton’ Forced to Cancel Tour Dates in China, Hong Kong",
-      "excerpt": "The production says it was not able to secure final approvals from government officials.",
-      "url": "https://www.hollywoodreporter.com/lifestyle/arts/hamilton-forced-to-cancel-tour-dates-in-china-hong-kong-1236786352",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-28T15:31:24.000Z"
-    },
-    {
       "id": "0de51d8c17be1e9d",
       "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
       "excerpt": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
@@ -361,26 +602,6 @@
       "category": "Science",
       "publishedAt": "2026-12-28T15:25:51.000Z",
       "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/csda/images/image%20(9).png?w=1800&h=1030&fit=clip"
-    },
-    {
-      "id": "a0a13cd4176dd740",
-      "title": "This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline",
-      "excerpt": "You’re not too late yet, but it’s time to get those RMDs done and make charitable donations",
-      "url": "https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-28T15:23:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-49207471"
-    },
-    {
-      "id": "89166a64603f99ec",
-      "title": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
-      "excerpt": "Go West? Maybe. Go to a military town? Think about it.",
-      "url": "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-28T15:15:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-54152179"
     },
     {
       "id": "cff45173d5416087",
@@ -413,16 +634,6 @@
       "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg?w=2016"
     },
     {
-      "id": "218fb044ec8c8170",
-      "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
-      "excerpt": "Goldman Sachs expects the Fed will squeeze in a rate cut by the end of 2027, but the bank is less cheery about the labor and housing markets.",
-      "url": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-28T15:01:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-80434440"
-    },
-    {
       "id": "6413d468198864eb",
       "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
       "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what",
@@ -430,45 +641,6 @@
       "source": "TechCrunch",
       "category": "Technology",
       "publishedAt": "2026-12-28T15:00:00.000Z"
-    },
-    {
-      "id": "cf4a8ad18a08ba82",
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "excerpt": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-28T15:00:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-88436405"
-    },
-    {
-      "id": "801391139ea59c79",
-      "title": "‘Werwulf’ Star Aaron Taylor-Johnson on Running Naked on All Fours, Why He’s ‘Super Excited’ for Robert Pattinson’s James Bond and Reuniting With Tom Ford for ‘Cry to Heaven’",
-      "excerpt": "Merry Christmas from Aaron Taylor-Johnson! For years, the England-born actor’s name sat at or near the top of every James Bond list. Now that the tuxedo is going to his old pal Robert Pattinson, he’d like everyone to",
-      "url": "https://variety.com/2026/film/awards/aaron-taylor-johnson-werwulf-robert-pattinson-james-bond-1236984091",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-28T15:00:00.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/P1091OXH.jpg"
-    },
-    {
-      "id": "6c1c2688bbaeb79e",
-      "title": "Jaylen Brown Signs With Night Management as Creator Firm Makes Big Push Into Sports",
-      "excerpt": "Night will manage Brown's digital media and content strategy, as well as off-court brand partnerships.",
-      "url": "https://www.hollywoodreporter.com/business/business-news/creator-firm-night-signs-nba-jaylen-brown-1236781572",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-28T15:00:00.000Z"
-    },
-    {
-      "id": "e64c704c6744cbf9",
-      "title": "Pier Paolo Pasolini Murder Case New Investigation Prompts Hope Light Will Be Shed in 2027 After More Than Half a Century",
-      "excerpt": "Will 2027 be the year in which the still-mysterious 1975 murder of Italian filmmaker, poet and novelist Pier Paolo Pasolini finally gets solved? Pasolini, who is considered a towering figure of contemporary European",
-      "url": "https://variety.com/2026/film/global/pier-paolo-pasolini-murder-investigation-2027-1236984931",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-28T14:58:44.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Pier-Paolo-Pasolini-1000.jpg"
     },
     {
       "id": "6ed95ab6bdec9645",
@@ -598,26 +770,6 @@
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "43aa728173068bf5",
-      "title": "‘The Eye’ Star Lee Sinje, ‘American Girl’ Actor Caitlin Fang Reunite for Body Horror Film ‘The Daughter,’ Now Shooting in Malaysia (EXCLUSIVE)",
-      "excerpt": "Malaysian actor Lee Sinje and Taiwan’s Caitlin Fang are playing a mother and her child in “The Daughter,” a Chinese-language body horror film that is now in production in Perak, Malaysia. It is the first feature from",
-      "url": "https://variety.com/2026/film/news/the-eye-lee-sinje-caitlin-fang-body-horror-the-daughter-1236984954",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-28T12:28:17.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/The-Daughter.jpg"
-    },
-    {
-      "id": "8acfa437cc5b511d",
-      "title": "‘Hamilton’ China and Hong Kong Tour Dates Canceled After Approvals Fall Through",
-      "excerpt": "“Hamilton” will not play China or Hong Kong in 2027 after the Broadway musical’s local partners told producers that the approvals needed for the shows had not come through, according to lead producer Jeffrey Seller. The",
-      "url": "https://variety.com/2026/theater/news/hamilton-china-hong-kong-tour-dates-canceled-approvals-1236984948",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-28T12:10:23.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2015/05/hamilton.jpeg"
-    },
-    {
       "id": "7baa2738d71be3d4",
       "title": "TV Technica: Our picks for best 2026 shows",
       "excerpt": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
@@ -708,6 +860,16 @@
       "imageUrl": "https://assets.vogue.com/photos/6578b55b08bae76a1b954cbb/master/pass/1665916480"
     },
     {
+      "id": "1fd393fe6a68a20b",
+      "title": "The 16 Best Airbnbs for Solo Travel Around the World",
+      "excerpt": "The best Airbnbs for solo travel span everything from fresco-filled apartments in Lisbon to treetop stays in Costa Rica.",
+      "url": "https://www.vogue.com/article/best-airbnbs-for-solo-travel",
+      "source": "Vogue",
+      "category": "Lifestyle",
+      "publishedAt": "2026-12-28T11:00:00.000Z",
+      "imageUrl": "https://assets.vogue.com/photos/694740cfae9d99d668461a71/master/pass/5d832550-948a-43d0-b3a9-5764178a.jpg"
+    },
+    {
       "id": "e09ae3ce18e90a32",
       "title": "It Was a Great Year for Men’s Power Bags",
       "excerpt": "Big Birkins and Bottegas! Men—from athletes to rappers—are going luxe.",
@@ -726,16 +888,6 @@
       "category": "Lifestyle",
       "publishedAt": "2026-12-28T11:00:00.000Z",
       "imageUrl": "https://assets.vogue.com/photos/6a7cc7e684530b878cba4c15/master/pass/081226_bestbeautyproducts_pushpin_beautyholding.jpg"
-    },
-    {
-      "id": "1fd393fe6a68a20b",
-      "title": "The 16 Best Airbnbs for Solo Travel Around the World",
-      "excerpt": "The best Airbnbs for solo travel span everything from fresco-filled apartments in Lisbon to treetop stays in Costa Rica.",
-      "url": "https://www.vogue.com/article/best-airbnbs-for-solo-travel",
-      "source": "Vogue",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-28T11:00:00.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/694740cfae9d99d668461a71/master/pass/5d832550-948a-43d0-b3a9-5764178a.jpg"
     },
     {
       "id": "618a8f09081beabc",
@@ -757,25 +909,6 @@
       "publishedAt": "2026-12-28T10:42:26.000Z"
     },
     {
-      "id": "b3918e3601215a09",
-      "title": "‘Harry Potter’ Star Kit Harington Says “People Have Very Strong Feelings” About J.K. Rowling Controversy: “Requires Compassion and Nuance”",
-      "excerpt": "Set to play Professor Gilderoy Lockhart in season two of HBO's reboot, Harington added about Rowling's anti-trans stance: \"I’m obviously not ignorant of it all, and I have my own feelings.\"",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/harry-potter-kit-harington-lockhart-jk-rowling-views-bond-1236786337",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-28T10:41:53.000Z"
-    },
-    {
-      "id": "49cc66847cda02dc",
-      "title": "Trump Launches Military Strike on Cuba, Sparking International Backlash",
-      "excerpt": "Donald Trump’s attack on Cuba, which he described as a “precision strike” on a military facility and naval shipyard in Havana, is prompting first reactions across the world. The Cuban government itself has responded to",
-      "url": "https://variety.com/2026/politics/global/trump-attacks-cuba-first-reactions-analysis-1236984927",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-28T10:38:40.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Havana.jpeg"
-    },
-    {
       "id": "db7154419d50cc01",
       "title": "Surprise sisters to epic journeys - five remarkable stories we heard this year",
       "excerpt": "We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.",
@@ -784,16 +917,6 @@
       "category": "Health",
       "publishedAt": "2026-12-28T10:02:37.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbca/live/a4810570-97c0-11f1-9963-d1f200dff659.jpg"
-    },
-    {
-      "id": "807ecfcfbe77eb02",
-      "title": "Sundance Competition Film ‘Thirstygirl,’ Executive Produced by Chloé Zhao, Boarded by Paradise City Sales (EXCLUSIVE)",
-      "excerpt": "Paradise City Sales has boarded international sales on “Thirstygirl,” the feature debut of French Filipino Chinese filmmaker Alexandra Qin, starring Brenda Song, Shirley Chen and Ed Harris. Executive produced by",
-      "url": "https://variety.com/2026/film/global/sundance-film-thirstygirl-chloe-zhao-paradise-city-sales-1236984907",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-28T10:01:00.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/yjwavk4kiThirstygirl_still_1.jpg.webp"
     },
     {
       "id": "8bdb109ecf91b3db",
@@ -905,16 +1028,6 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f997/live/9c5f9d20-0214-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "id": "9e90c33f53c7ac19",
-      "title": "Vogue’s Guide to Tribeca: Where to Stay, Shop, and Eat",
-      "excerpt": "Where to stay, eat, and shop in New York’s most discreetly glamorous neighborhood.",
-      "url": "https://www.vogue.com/article/vogue-guide-to-tribeca-new-york",
-      "source": "Vogue",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-28T08:30:00.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/6b3286f2322eeee0566599e7/master/pass/GettyImages-1009144718.jpg"
-    },
-    {
       "id": "205ba10eaacf0b55",
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "excerpt": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
@@ -973,15 +1086,6 @@
       "category": "Science",
       "publishedAt": "2026-12-28T05:01:00.000Z",
       "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--four/countdownfour_oli2_20260925.jpg?w=1440&h=1600&fit=clip"
-    },
-    {
-      "id": "8852166513db9233",
-      "title": "How Jason Isaacs Reacted to Johnny Flynn Taking Over Lucius Malfoy in ‘Harry Potter’ Series",
-      "excerpt": "Isaacs originated the role of the Malfoy family patriarch in the 'Harry Potter' films, based on J.K. Rowling’s books.",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/jason-isaacs-reacts-johnny-flynn-lucius-malfoy-harry-potter-1236786184",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-28T03:55:38.000Z"
     },
     {
       "id": "6a01f58908504070",
@@ -1051,15 +1155,6 @@
       "publishedAt": "2026-12-27T20:46:37.000Z"
     },
     {
-      "id": "20ffc8394e1413d4",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "excerpt": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-      "source": "TechCrunch",
-      "category": "Technology",
-      "publishedAt": "2026-12-27T19:32:22.000Z"
-    },
-    {
       "id": "981caa5b19824790",
       "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
       "excerpt": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
@@ -1090,24 +1185,6 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7d4/live/9cd24c30-0200-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
-      "id": "acb1203b68e31b1c",
-      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-      "excerpt": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
-      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
-      "source": "TechCrunch",
-      "category": "Technology",
-      "publishedAt": "2026-12-27T17:18:49.000Z"
-    },
-    {
-      "id": "c35754e170ee6053",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "excerpt": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
-      "source": "TechCrunch",
-      "category": "Technology",
-      "publishedAt": "2026-12-27T17:00:00.000Z"
-    },
-    {
       "id": "8967dc5337b5820b",
       "title": "Historic Paris BHV department store closes after 170 years",
       "excerpt": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
@@ -1125,15 +1202,6 @@
       "source": "ScienceDaily",
       "category": "Science",
       "publishedAt": "2026-12-27T16:03:59.000Z"
-    },
-    {
-      "id": "29ef582784311688",
-      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-      "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what",
-      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield",
-      "source": "TechCrunch",
-      "category": "Technology",
-      "publishedAt": "2026-12-27T16:00:00.000Z"
     },
     {
       "id": "0ab32b92d8703845",
@@ -1171,15 +1239,6 @@
       "source": "ScienceDaily",
       "category": "Science",
       "publishedAt": "2026-12-27T15:12:28.000Z"
-    },
-    {
-      "id": "2fcb514787470ca1",
-      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-      "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield",
-      "source": "TechCrunch",
-      "category": "Technology",
-      "publishedAt": "2026-12-27T15:00:00.000Z"
     },
     {
       "id": "7a33fa1f0d31b7bf",
@@ -1309,65 +1368,6 @@
       "category": "Business",
       "publishedAt": "2026-12-27T07:20:53.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5dcf/live/d28a8570-fee7-11f1-b9c5-a5d8fb8034de.jpg"
-    },
-    {
-      "id": "12e891210bd7d62a",
-      "title": "New Manx scheme could pay landowners to help nature",
-      "excerpt": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses.",
-      "url": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko",
-      "source": "BBC News",
-      "category": "Science",
-      "publishedAt": "2026-12-27T07:17:44.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14ff/live/89fe4c90-faf2-11f1-80c4-a99833a66197.png"
-    },
-    {
-      "id": "5024ca53ba23847d",
-      "title": "Beavers and their baby create new wetland habitat",
-      "excerpt": "It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought.",
-      "url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo",
-      "source": "BBC News",
-      "category": "Science",
-      "publishedAt": "2026-12-27T07:14:48.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f98b/live/994c9840-fe18-11f1-946f-6352b676968a.jpg"
-    },
-    {
-      "id": "6ed86f501cdc47a7",
-      "title": "Rise in rare bird sightings part of climate change",
-      "excerpt": "Egrets, waxwings and spoonbills have been seen in the North East this year.",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo",
-      "source": "BBC News",
-      "category": "Science",
-      "publishedAt": "2026-12-27T07:08:19.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9241/live/dcdf0e20-fd51-11f1-846a-eb263a05727a.jpg"
-    },
-    {
-      "id": "b8fbd8c49b2a05f3",
-      "title": "Can putting away digital screens make for a happier life?",
-      "excerpt": "Many UK adults spend more than four hours online a day - should we do something else with that time?",
-      "url": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo",
-      "source": "BBC News",
-      "category": "Science",
-      "publishedAt": "2026-12-27T06:38:24.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d28/live/78c0ad80-fbbd-11f1-9370-d5018922a27d.jpg"
-    },
-    {
-      "id": "ac53e5deb0ed2bcc",
-      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-      "excerpt": "APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall",
-      "source": "NASA",
-      "category": "Science",
-      "publishedAt": "2026-12-27T05:05:00.000Z",
-      "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=2880&h=3840&fit=clip"
-    },
-    {
-      "id": "61370bd397a66a47",
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "excerpt": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
-      "source": "TechCrunch",
-      "category": "Technology",
-      "publishedAt": "2026-12-26T21:30:32.000Z"
     }
   ]
 }
