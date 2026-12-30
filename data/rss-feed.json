@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:04:49.890Z",
+  "updatedAt": "2026-12-30T05:38:33.165Z",
   "feedCount": 21,
   "itemCount": 140,
   "items": [
@@ -10,7 +10,7 @@
       "url": "https://www.vogue.com/fashion-shows/fall-1995-ready-to-wear/ralph-lauren",
       "source": "Vogue",
       "category": "Lifestyle",
-      "publishedAt": "2026-12-29T22:00:53.000Z",
+      "publishedAt": "2026-12-30T05:37:17.000Z",
       "imageUrl": "https://assets.vogue.com/photos/6b2414fb96e54e1d8d4240bb/master/pass/00001-ralph-lauren-fall-1995-ready-to-wear-CN10074434-ingrid-seynhaeve.jpg"
     },
     {
@@ -20,8 +20,367 @@
       "url": "https://www.vogue.com/fashion-shows/fall-1997-ready-to-wear/gucci",
       "source": "Vogue",
       "category": "Lifestyle",
-      "publishedAt": "2026-12-29T22:00:53.000Z",
+      "publishedAt": "2026-12-30T05:37:17.000Z",
       "imageUrl": "https://assets.vogue.com/photos/6b21206fbc8a25e0ff1f1c5e/master/pass/00001-gucci-fall-1997-ready-to-wear-CN10074827-stella-tennant.jpg"
+    },
+    {
+      "id": "01174d9137c1f8fc",
+      "title": "Law Roach Reveals He Hasn’t Invoiced Zendaya in a Decade: “A True Partnership”",
+      "excerpt": "\"When I first started working with Zendaya, her rate for me was $350 a look,\" the stylist and image architect shared.",
+      "url": "https://www.hollywoodreporter.com/lifestyle/style/law-roach-hasnt-invoiced-zendaya-decade-partnership-1236787281",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-30T05:36:55.000Z"
+    },
+    {
+      "id": "d8a3b47dcc546424",
+      "title": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery",
+      "excerpt": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery",
+      "url": "https://www.investing.com/news/commodities-news/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery-5107086",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-30T05:30:26.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXNPEC2U0WF_M.jpg"
+    },
+    {
+      "id": "a3038e33b399263b",
+      "title": "Australia stocks lower at close of trade; S&P/ASX 200 down 0.02%",
+      "excerpt": "Australia stocks lower at close of trade; S&P/ASX 200 down 0.02%",
+      "url": "https://www.investing.com/news/stock-market-news/australia-stocks-lower-at-close-of-trade-spasx-200-down-002-5107090",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-30T05:30:04.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXMPECB61PM_M.jpg"
+    },
+    {
+      "id": "4290cf795c502199",
+      "title": "China says U.S. chip curbs threaten Taiwan’s semiconductor supply chain",
+      "excerpt": "China says U.S. chip curbs threaten Taiwan’s semiconductor supply chain",
+      "url": "https://www.investing.com/news/economy-news/china-says-us-chip-curbs-threaten-taiwans-semiconductor-supply-chain-5107089",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-30T05:28:03.000Z",
+      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM4O1VM_1200_L.jpg"
+    },
+    {
+      "id": "6572d872bd1be835",
+      "title": "India’s Vedanta group targets $50 billion revenue, $20 billion profit over next two years",
+      "excerpt": "India’s Vedanta group targets $50 billion revenue, $20 billion profit over next two years",
+      "url": "https://www.investing.com/news/stock-market-news/indias-vedanta-group-targets-50-billion-revenue-20-billion-profit-over-next-two-years-5107088",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-30T05:24:26.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBT07W_L.jpg"
+    },
+    {
+      "id": "0e04a5ea28673bec",
+      "title": "South Korea blocks Naver’s $11 billion takeover of crypto exchange operator",
+      "excerpt": "South Korea blocks Naver’s $11 billion takeover of crypto exchange operator",
+      "url": "https://www.investing.com/news/stock-market-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator-5107081",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-30T05:18:19.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBT052_L.jpg"
+    },
+    {
+      "id": "65e35d79c8b3758f",
+      "title": "S. Korea blocks Naver’s $11 bln takeover of top crypto exchange operator",
+      "excerpt": "S. Korea blocks Naver’s $11 bln takeover of top crypto exchange operator",
+      "url": "https://www.investing.com/news/stock-market-news/s-korea-blocks-navers-11-bln-takeover-of-top-crypto-exchange-operator-5107087",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-30T05:07:25.000Z",
+      "imageUrl": "https://content-media.investing.com/news/Naver_800x533_L_1707737162.jpg"
+    },
+    {
+      "id": "34d364f1fa1f84b3",
+      "title": "China’s factory sector expected to extend declines in December: Reuters poll",
+      "excerpt": "China’s factory sector expected to extend declines in December: Reuters poll",
+      "url": "https://www.investing.com/news/economic-indicators/chinas-factory-sector-expected-to-extend-declines-in-december-reuters-poll-5107085",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-30T05:00:21.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBT074_L.jpg"
+    },
+    {
+      "id": "454c9b3f3f500ca0",
+      "title": "China blames Taiwan for betraying its own interests over US chip bill",
+      "excerpt": "China blames Taiwan for betraying its own interests over US chip bill",
+      "url": "https://www.investing.com/news/economy-news/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill-5107084",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-30T04:54:17.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBT06T_L.jpg"
+    },
+    {
+      "id": "2b55dd02f4d9fa35",
+      "title": "Oil falls more than 1% as US stockpiles rise",
+      "excerpt": "Oil falls more than 1% as US stockpiles rise",
+      "url": "https://www.investing.com/news/commodities-news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities-5107009",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-30T04:42:21.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBT031_L.jpg"
+    },
+    {
+      "id": "0b4706cc1135afde",
+      "title": "Asian FX: Yen nears intervention levels as dollar heads for decade-best year",
+      "excerpt": "Asian FX: Yen nears intervention levels as dollar heads for decade-best year",
+      "url": "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2026-12-30T04:30:20.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXMPEM4A0SE_1200_L.jpg"
+    },
+    {
+      "id": "a230552fccd8da5b",
+      "title": "Meta Chief AI Officer Apologizes for Using Slur at Private Tech Retreat: “Totally Dumb and Wrong”",
+      "excerpt": "Alexandr Wang allegedly called humans \"retards\" and \"stupid\" while speaking to startup founders at the private event.",
+      "url": "https://www.hollywoodreporter.com/business/digital/meta-chief-ai-officer-apologizes-slur-private-tech-retreat-1236787249",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-30T04:14:26.000Z"
+    },
+    {
+      "id": "9c32e781adf6d172",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "excerpt": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+      "source": "BBC News",
+      "category": "Business",
+      "publishedAt": "2026-12-30T03:43:45.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg"
+    },
+    {
+      "id": "22544b0f867c75c9",
+      "title": "Marvel Studios Is Developing a ‘Canon Map’ Database So That MCU Screenwriters Can ‘Pull Up, Access and Reference Anything’ in the Franchise",
+      "excerpt": "If you’ve ever wondered how Marvel’s screenwriters keep track of every character, plot point and storyline within the 39-film franchise, you’re not alone. During a recent episode of the “HUGE Conversations” podcast",
+      "url": "https://variety.com/2026/film/news/marvel-developing-story-database-screenwriters-franchise-1236985873",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-30T03:35:28.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD042.jpg"
+    },
+    {
+      "id": "007497cb2e4d32d1",
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "excerpt": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
+      "source": "BBC News",
+      "category": "Science",
+      "publishedAt": "2026-12-30T02:28:36.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "id": "632247617fc1357a",
+      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+      "excerpt": "“Both of my brothers have struggled with mental illness throughout their lives.”",
+      "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-30T01:45:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-25044000"
+    },
+    {
+      "id": "23286d214b98a1a0",
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "excerpt": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+      "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o",
+      "source": "BBC News",
+      "category": "Business",
+      "publishedAt": "2026-12-30T01:40:10.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f8/live/7291bb40-03f9-11f2-ab2d-b3a3434c66a4.jpg"
+    },
+    {
+      "id": "b3d20cd581f337f2",
+      "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+      "excerpt": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
+      "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-30T01:33:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-01060620"
+    },
+    {
+      "id": "bba4f7110ed7fc30",
+      "title": "‘Friday the 13th’ Franchise Owners Take a Machete to Paramount’s Math in Latest Lawsuit",
+      "excerpt": "The complaint claims streaming money was misclassified as home video, with the studio keeping 80 percent.",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/friday-the-13th-franchise-owners-sue-paramount-lawsuit-1236787144",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-30T01:07:16.000Z"
+    },
+    {
+      "id": "21ab2d14f3c2148d",
+      "title": "Original Doctor Doom Actor Who Appears in ‘Avengers: Doomsday’ Urges Fans to Sign Petition Calling for the Release of 1994’s Shelved ‘Fantastic Four’ Movie",
+      "excerpt": "Before there was Robert Downey Jr., there was Joseph Culp — the original Victor Von Doom. Only his portrayal of the supervillain never officially made it to the big screen, since “The Fantastic Four,” the unreleased",
+      "url": "https://variety.com/2026/film/news/doctor-doom-avengers-doomsday-release-fantastic-four-movie-1236985846",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-30T00:35:17.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO-WD043-1000.jpg"
+    },
+    {
+      "id": "4947a9755ee0d6c1",
+      "title": "Meta Chief AI Officer Apologizes For Using Slur During Private Retreat: ‘It Was Totally Dumb and Wrong’",
+      "excerpt": "Alexandr Wang, chief AI officer at Meta, issued an apology on X after the New York Times published a report that stated Wang called humans “retards” while speaking to startup founders at a private retreat. “Hey",
+      "url": "https://variety.com/2026/biz/news/meta-chief-ai-officer-alexander-wang-apology-slur-1236985838",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-30T00:15:18.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2261860190.jpg"
+    },
+    {
+      "id": "307960b2b7004a75",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "excerpt": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+      "source": "TechCrunch",
+      "category": "Technology",
+      "publishedAt": "2026-12-30T00:02:26.000Z"
+    },
+    {
+      "id": "cfcb0614f7913eb1",
+      "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
+      "excerpt": "“He has given them until March 2027 to move out.”",
+      "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-64126630"
+    },
+    {
+      "id": "58965e79f056c8b3",
+      "title": "Chevy Chase Drops Out of National Lampoon Live Event Due to Health Issues",
+      "excerpt": "Chevy Chase will no longer appear at an upcoming National Lampoon event, the actor confirmed Tuesday. A rep for Chase told TMZ that he’d dropped out of the appearance as he was still recovering from earlier health",
+      "url": "https://variety.com/2026/film/news/chevy-chase-drops-out-national-lampoon-event-health-1236985828",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-29T23:52:00.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/01/GettyImages-1462589247.jpg"
+    },
+    {
+      "id": "6a725e6030866b51",
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "excerpt": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-29T23:45:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-88436405"
+    },
+    {
+      "id": "86f0d9a90acb306d",
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "excerpt": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas",
+      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-29T23:24:45.000Z",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "38c697830291ac26",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "excerpt": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+      "source": "TechCrunch",
+      "category": "Technology",
+      "publishedAt": "2026-12-29T23:23:56.000Z"
+    },
+    {
+      "id": "fa898cfc1d1f6410",
+      "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+      "excerpt": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+      "source": "ScienceDaily",
+      "category": "Science",
+      "publishedAt": "2026-12-29T23:18:10.000Z"
+    },
+    {
+      "id": "c1a44252e24dd541",
+      "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+      "excerpt": "Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
+      "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2026-12-29T23:11:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-22719879"
+    },
+    {
+      "id": "9cedf7bd4c47a649",
+      "title": "Suki Ewers, Mazzy Star Co-Founder, Dies at 66",
+      "excerpt": "\"We have lost a true artist,\" the band said in a social media post.",
+      "url": "https://www.hollywoodreporter.com/music/music-news/suki-ewers-dead-mazzy-star-co-founder-66-1236786996",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-29T23:04:37.000Z"
+    },
+    {
+      "id": "765cef611c7393cd",
+      "title": "The Ivy Reveals How Many $54 Lobster Salads It’s Really Selling After Nicky Hilton Uproar",
+      "excerpt": "It's more than you think, but perhaps less than you've heard.",
+      "url": "https://www.hollywoodreporter.com/news/local-news/nicky-hilton-lobster-salad-ivy-sales-1236786975",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-29T22:53:56.000Z"
+    },
+    {
+      "id": "1e753c59111cefed",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "excerpt": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge",
+      "category": "Technology",
+      "publishedAt": "2026-12-29T22:44:41.000Z",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+      "id": "43de1e39baed7045",
+      "title": "The Moguls Who Saw Their Wealth Soar or Collapse in 2026",
+      "excerpt": "Larry Ellison and fashion mogul Bernard Arnault saw their fortunes fall this year, while Barry Diller, Charlie Ergen and tech titans like Jeff Bezos and Mark Zuckerberg saw their wealth soar.",
+      "url": "https://www.hollywoodreporter.com/business/business-news/media-moguls-billionaire-list-2026-lost-money-gained-1236786953",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-29T22:40:31.000Z"
+    },
+    {
+      "id": "4311088f1bdbc599",
+      "title": "Conan O’Brien Issues Apology to Willem Dafoe Over Fake Celebrity Feud: “It Was Such a Weird Left Turn”",
+      "excerpt": "“I just doubled down on it, and I would talk about it every night to the crowd for just a little bit,\" the comedian told Dafoe about their made-up \"beef.\"",
+      "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/conan-obrien-apology-willem-dafoe-fake-celebrity-feud-1236786958",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-29T22:28:50.000Z"
+    },
+    {
+      "id": "706c8eedc1fb10ac",
+      "title": "Journey’s Neal Schon and Jonathan Cain Say They’ve Reconciled, With the Help of Their Wives, the Lord and ChatGPT",
+      "excerpt": "For years, if anyone was going to cite an example of band members sticking with a group despite apparently despising each other (not counting brother acts), music fans would have named Neal Schon and Jonathan Cain, the",
+      "url": "https://variety.com/2026/music/news/journey-neal-schon-jonathan-cain-reconcile-1236985664",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-29T22:27:32.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2307222759-e1798577554974.jpg"
+    },
+    {
+      "id": "860c5e5e55f5c280",
+      "title": "2026 by the Ratings Numbers: A Deep ‘Pitt,’ ‘Dancing’ Days and World Cup Fever",
+      "excerpt": "Recounting some of the most watched shows, networks and moments of the past year.",
+      "url": "https://www.hollywoodreporter.com/tv/tv-features/2026-tv-ratings-year-in-review-world-cup-the-pitt-dwts-1236786971",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-29T22:10:40.000Z"
+    },
+    {
+      "id": "b626f515475c64f6",
+      "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
+      "excerpt": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+      "source": "NPR",
+      "category": "Health",
+      "publishedAt": "2026-12-29T22:08:49.000Z",
+      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6095295"
     },
     {
       "id": "d6c329f2b8015abd",
@@ -34,36 +393,6 @@
       "imageUrl": "https://media.architecturaldigest.com/photos/6b295a2921ad075de9c9f1c1/master/pass/Elizabeth%20Cutler%20University%20Pl166403.jpg"
     },
     {
-      "id": "0234ce66f6647d70",
-      "title": "Blackstone Infrastructure Strategies reports $308.7 million in unregistered unit sales",
-      "excerpt": "Blackstone Infrastructure Strategies reports $308.7 million in unregistered unit sales",
-      "url": "https://www.investing.com/news/sec-filings/blackstone-infrastructure-strategies-reports-3087-million-in-unregistered-unit-sales-93CH-5106676",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-29T21:52:20.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM3S10Z_1200_L.jpg"
-    },
-    {
-      "id": "ae99252515cad4ff",
-      "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
-      "excerpt": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
-      "url": "https://www.investing.com/news/stock-market-news/us-house-panel-sets-february-hearing-with-leading-ai-executives-5106260",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-29T21:48:52.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBS14K_L.jpg"
-    },
-    {
-      "id": "71995a2ec7c26c3e",
-      "title": "Crude Oil Inventories Surge, Exceeding Forecasts and Previous Levels",
-      "excerpt": "Crude Oil Inventories Surge, Exceeding Forecasts and Previous Levels",
-      "url": "https://www.investing.com/news/economic-indicators/crude-oil-inventories-surge-exceeding-forecasts-and-previous-levels-93CH-5106672",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-29T21:48:06.000Z",
-      "imageUrl": "https://content-media.investing.com/news/LYNXNPEBAG0BO_M.jpg"
-    },
-    {
       "id": "1009e123a254a2ff",
       "title": "The last working day for Link, the hospital dog",
       "excerpt": "It can be difficult to leave a job, and a retirement can have a huge impact on a working environment. That was especially true for one worker at a children's hospital in Missouri",
@@ -74,36 +403,6 @@
       "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6069964"
     },
     {
-      "id": "219bd93612ddb2fb",
-      "title": "Axon Enterprise completes $1.2 billion Skydio investment, increasing ownership stake",
-      "excerpt": "Axon Enterprise completes $1.2 billion Skydio investment, increasing ownership stake",
-      "url": "https://www.investing.com/news/sec-filings/axon-enterprise-completes-12-billion-skydio-investment-increasing-ownership-stake-93CH-5106671",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-29T21:46:26.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM4519D_1200_L.jpg"
-    },
-    {
-      "id": "b9d155eb9b739aa8",
-      "title": "TPG Mortgage Investment CEO buys $448,000 in stock",
-      "excerpt": "TPG Mortgage Investment CEO buys $448,000 in stock",
-      "url": "https://www.investing.com/news/insider-trading-news/tpg-mortgage-investment-ceo-buys-448000-in-stock-93CH-5106670",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-29T21:46:08.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM4416N_1200_L.jpg"
-    },
-    {
-      "id": "5c61c410a68a01e7",
-      "title": "Palo Alto Networks CFO sells shares worth $3.72M",
-      "excerpt": "Palo Alto Networks CFO sells shares worth $3.72M",
-      "url": "https://www.investing.com/news/insider-trading-news/palo-alto-networks-cfo-sells-shares-worth-372m-93CH-5106669",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-29T21:45:55.000Z",
-      "imageUrl": "https://content-media.investing.com/news/NirZukFounderCTOatPaloAltoNetworks_800x533_L_1639489254.jpg"
-    },
-    {
       "id": "217fe9b6f4e12190",
       "title": "Why are there so many Yemeni coffeeshops popping up?",
       "excerpt": "Yemeni coffee shops are spreading fast around the country. Behind the trend is the story of how niche business knowledge transfers through generations and through diaspora connections.",
@@ -112,46 +411,6 @@
       "category": "Business",
       "publishedAt": "2026-12-29T21:44:59.000Z",
       "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6078533"
-    },
-    {
-      "id": "8ea2dc0a300a0740",
-      "title": "DocGo approves 1-for-10 reverse stock split effective Dec. 31",
-      "excerpt": "DocGo approves 1-for-10 reverse stock split effective Dec. 31",
-      "url": "https://www.investing.com/news/company-news/docgo-approves-1for10-reverse-stock-split-effective-dec-31-93CH-5106636",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-29T21:44:25.000Z",
-      "imageUrl": "https://content-media.investing.com/news/LYNXMPEM3S10Z_1200_L.jpg"
-    },
-    {
-      "id": "c7e76c861536171c",
-      "title": "Canary Marinade Solana ETF to distribute staking income to shareholders",
-      "excerpt": "Canary Marinade Solana ETF to distribute staking income to shareholders",
-      "url": "https://www.investing.com/news/sec-filings/canary-marinade-solana-etf-to-distribute-staking-income-to-shareholders-93CH-5106635",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-29T21:43:14.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg"
-    },
-    {
-      "id": "a44ea6785d09ea0b",
-      "title": "Wall Street falls as Google AI code theft, Cuba tensions weigh on stocks",
-      "excerpt": "Wall Street falls as Google AI code theft, Cuba tensions weigh on stocks",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-29T21:41:15.000Z",
-      "imageUrl": "https://content-media.investing.com/news/LYNXMPEM4J1W2_1200_L.jpg"
-    },
-    {
-      "id": "4b9508fb306c88d5",
-      "title": "Blackstone Private Equity Strategies Fund completes $655 million in unit sales",
-      "excerpt": "Blackstone Private Equity Strategies Fund completes $655 million in unit sales",
-      "url": "https://www.investing.com/news/sec-filings/blackstone-private-equity-strategies-fund-completes-655-million-in-unit-sales-93CH-5106623",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-29T21:39:37.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg"
     },
     {
       "id": "691dc11e1be9ea7d",
@@ -182,15 +441,6 @@
       "publishedAt": "2026-12-29T21:24:05.000Z"
     },
     {
-      "id": "906849b1bcfa212f",
-      "title": "Broadway Sees Biggest Box Office in Eight Years During Christmas Week",
-      "excerpt": "The industry brought in $56.3 million, with attendance up 12 percent from the same week last year.",
-      "url": "https://www.hollywoodreporter.com/business/business-news/broadway-box-office-christmas-week-1236786923",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-29T21:14:36.000Z"
-    },
-    {
       "id": "521e405cc6395049",
       "title": "Judge Rules Trump Media’s Service Offering ‘Preferential’ Access to President’s Truth Social Posts Is Likely Unconstitutional",
       "excerpt": "Trump Media & Technology Group’s service selling “real-time” access to posts on Truth Social — including messages by President Donald Trump — likely violates the First and Fifth Amendments to the U.S. Constitution, a",
@@ -199,16 +449,6 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-29T21:14:20.000Z",
       "imageUrl": "https://variety.com/wp-content/uploads/2026/09/Donald-Trump-2.jpg"
-    },
-    {
-      "id": "b3d20cd581f337f2",
-      "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
-      "excerpt": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
-      "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-29T21:12:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-01060620"
     },
     {
       "id": "be37eba32619facd",
@@ -221,33 +461,6 @@
       "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp?w=1920"
     },
     {
-      "id": "cd8b9b57dba90004",
-      "title": "TV Ratings: Kennedy Center Honors Rise in Return to Sunday Berth",
-      "excerpt": "The show took place at an arena in Washington, D.C., as the namesake building remains closed.",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/kennedy-center-honors-2026-tv-ratings-1236786910",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-29T21:05:01.000Z"
-    },
-    {
-      "id": "60aa587e7a13ab63",
-      "title": "How a Viral Scientology TikTok Challenge Led to Felony Hate Crime Charges",
-      "excerpt": "The teen influencer who popularized the stunt reacts to the prosecution of a 31-year-old content creator: “And that, my friend, is why you don’t film yourself committing crimes.”",
-      "url": "https://www.hollywoodreporter.com/news/general-news/viral-scientology-tiktok-challenge-felony-hate-crime-charges-1236786912",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-29T21:03:42.000Z"
-    },
-    {
-      "id": "a6a8477f1cfdc049",
-      "title": "Nicole “Snooki” Polizzi Shares Diverticulitis Diagnosis After Cervical Cancer Battle",
-      "excerpt": "In February, Polizzi shared she was diagnosed with stage 1 cervical cancer and revealed in September that she is \"cancer-free.\"",
-      "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/nicole-snooki-polizzi-health-diagnosis-cervical-cancer-1236786862",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-29T21:01:01.000Z"
-    },
-    {
       "id": "3475446aa9fd384b",
       "title": "Politics overrules personal experience: partisanship and antidepressants",
       "excerpt": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
@@ -256,15 +469,6 @@
       "category": "Technology",
       "publishedAt": "2026-12-29T20:41:40.000Z",
       "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2301676134-1024x648.jpg"
-    },
-    {
-      "id": "475884a3cdd76750",
-      "title": "Sean “Diddy” Combs Now Set to Leave Prison in Early January 2028",
-      "excerpt": "Bureau of Prisons records show another shift for the mogul, who was moved to a Pennsylvania facility in October.",
-      "url": "https://www.hollywoodreporter.com/news/general-news/sean-diddy-combs-prison-release-early-january-2028-1236786846",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-29T20:21:13.000Z"
     },
     {
       "id": "cecfb59d27dbe6cd",
@@ -279,20 +483,11 @@
     {
       "id": "05ae997afa853400",
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "excerpt": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "excerpt": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
       "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
       "source": "TechCrunch",
       "category": "Technology",
       "publishedAt": "2026-12-29T20:15:00.000Z"
-    },
-    {
-      "id": "9850b8046eca0c71",
-      "title": "Francesca Eastwood Reveals Last Photo She Took of Dad Clint Eastwood: “He Doesn’t Just Belong to Me, He Belongs to the Whole World”",
-      "excerpt": "\"In the end there was still a twinkle in his eye,\" the 33-year-old actress wrote in a lengthy Instagram post remembering her father.",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-last-photo-daughter-francesca-eastwood-1236786713",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-29T19:53:07.000Z"
     },
     {
       "id": "b49429fd3b842af0",
@@ -334,24 +529,6 @@
       "imageUrl": "https://variety.com/wp-content/uploads/2026/12/GettyImages-142884211-e1798567638530.jpg"
     },
     {
-      "id": "3f1a5606eeeaee54",
-      "title": "‘Avengers: Doomsday’ Directors’ Commentary Coming to Theaters (Exclusive)",
-      "excerpt": "Joe and Anthony Russo call the track a “thank-you” to fans.",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-directors-commentary-1236786538",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-29T19:00:00.000Z"
-    },
-    {
-      "id": "ab969dda98166e18",
-      "title": "Joyce Carol Oates Body Shames Seth Rogen for Some Reason: “Thoroughly Unattractive”",
-      "excerpt": "The author is criticizing Rogen in his hit comedy 'The Invite.'",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/joyce-carol-body-shame-seth-rogen-the-invite-1236786768",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-29T18:55:08.000Z"
-    },
-    {
       "id": "8efa136c7e3e548f",
       "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
       "excerpt": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.",
@@ -360,26 +537,6 @@
       "category": "Finance",
       "publishedAt": "2026-12-29T18:43:00.000Z",
       "imageUrl": "https://images.mktw.net/im-73287394"
-    },
-    {
-      "id": "007497cb2e4d32d1",
-      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-      "excerpt": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
-      "source": "BBC News",
-      "category": "Science",
-      "publishedAt": "2026-12-29T18:33:55.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "id": "2de0a68bd2b38b6a",
-      "title": "Francesca Eastwood Shares a Final Photo She Took of Dad Clint Eastwood Before His Death: ‘We Never Said Goodbye, Just See You Later’",
-      "excerpt": "Francesca Eastwood, the daughter of Clint Eastwood and Frances Fischer, took to Instagram in the aftermath of her father’s death to share one of the final photos she took of the Hollywood icon. Clint Eastwood died at 96",
-      "url": "https://variety.com/2026/film/news/clint-eastwood-final-photo-daughter-francesca-death-1236985546",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-29T18:20:46.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/clint.png"
     },
     {
       "id": "62ce2fd0c2f96754",
@@ -412,16 +569,6 @@
       "imageUrl": "https://images.mktw.net/im-43294585"
     },
     {
-      "id": "87798070aa308cb6",
-      "title": "Writers Lab Seeks to Rethink Jewish Representation on Screen",
-      "excerpt": "In 2021, writer, director, producer and Jewish advocate Allison Josephs founded the Jewish Institute for Television and Cinema Hollywood Bureau to help bring more authentic, nuanced Jewish representation to the screen",
-      "url": "https://variety.com/2026/film/news/writers-lab-jewish-representation-on-screen-1236985242",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-29T18:05:00.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/image1-1.jpeg"
-    },
-    {
       "id": "3032ba26cc441d4e",
       "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
       "excerpt": "Author of “The Shift Playbook” and others who have made the switch share their advice on this big move.",
@@ -432,46 +579,6 @@
       "imageUrl": "https://images.mktw.net/im-78457548"
     },
     {
-      "id": "1925a28fcd005b54",
-      "title": "Diddy’s Prison Release Date Moves Up to First Week of 2028",
-      "excerpt": "Sean “Diddy” Combs may be getting out of prison a bit earlier than expected as his release date has been moved up to the first week of 2028. The 57-year-old mogul, who is currently serving a 50-month sentence, is slated",
-      "url": "https://variety.com/2026/music/news/diddy-prison-release-date-moves-to-first-week-2028-1236985536",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-29T17:46:34.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2025/06/GettyImages-1183500242-e1750799285124.jpg"
-    },
-    {
-      "id": "6a725e6030866b51",
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "excerpt": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-29T17:30:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-88436405"
-    },
-    {
-      "id": "06a21b112c2c4e5b",
-      "title": "The Necessary Foundation Opens Applications for Inaugural LGBTQ+ Filmmaker Grants (EXCLUSIVE)",
-      "excerpt": "The Necessary Foundation has opened applications for its inaugural round of grants to support first-time queer filmmakers, Variety can reveal exclusively. Through the Necessary Foundation, the Reyes Doyle Storytellers",
-      "url": "https://variety.com/2026/film/news/necessary-foundation-applications-lgbtq-filmmaker-grants-1236985316",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-29T17:30:00.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/MixCollage-28-Dec-2026-04-04-PM-4007.jpg"
-    },
-    {
-      "id": "45ad766300528afe",
-      "title": "‘Yellowstone’ Actor Marlin ‘Boots’ Southerland’s Cause of Death Revealed",
-      "excerpt": "The cause of death for Marlin “Boots” Southerland, an actor who appeared in “Yellowstone,” “No Country for Old Men” and more films and TV shows, has been revealed after he died on Christmas Day at 80 years old. His",
-      "url": "https://variety.com/2026/tv/news/marlin-boots-southerland-cause-of-death-yellowstone-1236985533",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-29T17:26:34.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/MCDDEOF_EC209_a08176.jpg"
-    },
-    {
       "id": "6efe24f99d31fb92",
       "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
       "excerpt": "Aptiv’s stock selloff this year just got it booted from the S&P 500 — it is going all the way down to the S&P SmallCap 600.",
@@ -480,26 +587,6 @@
       "category": "Finance",
       "publishedAt": "2026-12-29T17:26:00.000Z",
       "imageUrl": "https://images.mktw.net/im-22117393"
-    },
-    {
-      "id": "34bf707617bf4e98",
-      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-      "excerpt": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-      "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-29T17:04:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-55163284"
-    },
-    {
-      "id": "19b3eae19c534266",
-      "title": "Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes.",
-      "excerpt": "“I have a $700,000 investment account.”",
-      "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-29T16:35:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-82315530"
     },
     {
       "id": "403870212f3c7980",
@@ -538,16 +625,6 @@
       "source": "TechCrunch",
       "category": "Technology",
       "publishedAt": "2026-12-29T16:17:00.000Z"
-    },
-    {
-      "id": "84387ba2656793a6",
-      "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
-      "excerpt": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
-      "url": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-29T16:12:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-70958720"
     },
     {
       "id": "1b541ee49c9594c2",
@@ -818,16 +895,6 @@
       "source": "CNBC",
       "category": "Business",
       "publishedAt": "2026-12-29T11:19:30.000Z"
-    },
-    {
-      "id": "5f7be6b405c87c77",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "excerpt": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-29T11:11:29.000Z",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "id": "a7955194c77c9dec",
@@ -1176,15 +1243,6 @@
       "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg?w=2048"
     },
     {
-      "id": "20ef8f16fc8bf761",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "excerpt": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
-      "source": "TechCrunch",
-      "category": "Technology",
-      "publishedAt": "2026-12-28T20:33:01.000Z"
-    },
-    {
       "id": "dd908bac0486a16e",
       "title": "Sir Tony Robinson to join EastEnders for special appearance",
       "excerpt": "The actor and broadcaster said he \"felt completely at home\" on the set of the BBC soap.",
@@ -1193,15 +1251,6 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-28T20:00:02.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/541b/live/9195c460-035d-11f2-9be6-b5cb8e75fff2.png"
-    },
-    {
-      "id": "6d90b30de4f3f385",
-      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
-      "excerpt": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
-      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year",
-      "source": "TechCrunch",
-      "category": "Technology",
-      "publishedAt": "2026-12-28T19:41:10.000Z"
     },
     {
       "id": "3b483c9d0e744e98",
@@ -1221,16 +1270,6 @@
       "source": "CNBC",
       "category": "Finance",
       "publishedAt": "2026-12-28T17:31:11.000Z"
-    },
-    {
-      "id": "0f4cfdbe161125f0",
-      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-      "excerpt": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the",
-      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-28T17:16:06.000Z",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.webp?quality=90&strip=all&crop=0,0,100,100"
     },
     {
       "id": "a677e679c707deb4",
@@ -1328,46 +1367,6 @@
       "category": "Lifestyle",
       "publishedAt": "2026-12-28T13:00:00.000Z",
       "imageUrl": "https://media.architecturaldigest.com/photos/6a1f3d02653d9152351ba269/master/pass/GettyImages-541072683.jpg"
-    },
-    {
-      "id": "7a0b5bd1defc459b",
-      "title": "Grant for charity's pen pal befriending service",
-      "excerpt": "Omega, which is based in Shrewsbury, has been awarded £3,000.",
-      "url": "https://www.bbc.co.uk/news/articles/cq744mgx0v0do",
-      "source": "BBC News",
-      "category": "Health",
-      "publishedAt": "2026-12-28T12:45:17.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b8c3/live/25c317f0-02dc-11f2-93fb-ad5532332e86.jpg"
-    },
-    {
-      "id": "ee7b8d94bb70fdf4",
-      "title": "The Best Greens Powders That Genuinely Taste Good (2026)",
-      "excerpt": "It doesn’t matter whether it’s good for you if you’re not going to drink it.",
-      "url": "https://www.bonappetit.com/story/best-greens-powder",
-      "source": "Bon Appétit",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-28T12:33:00.000Z",
-      "imageUrl": "https://assets.bonappetit.com/photos/696a816bdcafd4b03f48bddd/master/pass/01.15_BA_Best%20Greens%20Powders_v2.jpg"
-    },
-    {
-      "id": "7baa2738d71be3d4",
-      "title": "TV Technica: Our picks for best 2026 shows",
-      "excerpt": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
-      "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows",
-      "source": "Ars Technica",
-      "category": "Technology",
-      "publishedAt": "2026-12-28T12:00:05.000Z",
-      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-tv-2026-1152x648.jpg"
-    },
-    {
-      "id": "33f466ed622e7a88",
-      "title": "The Restaurant Trends Chefs Love (and Hate) for 2027",
-      "excerpt": "Enough with the caviar already.",
-      "url": "https://www.bonappetit.com/story/restaurant-trends-2027-chefs-predictions",
-      "source": "Bon Appétit",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-28T12:00:00.000Z",
-      "imageUrl": "https://assets.bonappetit.com/photos/6b241a0fd16cfa40f9f21687/master/pass/olmos_agnes-and-sherman-1472.jpg"
     }
   ]
 }
