@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2027-01-01T01:17:08.480Z",
+  "updatedAt": "2027-01-01T12:21:35.839Z",
   "feedCount": 21,
   "itemCount": 140,
   "items": [
+    {
+      "id": "0073c1fe3245be18",
+      "title": "Chanel Spring 1999 Ready-to-Wear",
+      "excerpt": "Chanel Spring 1999 Ready-to-Wear",
+      "url": "https://www.vogue.com/fashion-shows/spring-1999-ready-to-wear/chanel",
+      "source": "Vogue",
+      "category": "Lifestyle",
+      "publishedAt": "2027-01-01T12:18:29.000Z",
+      "imageUrl": "https://assets.vogue.com/photos/6b227ac58a84fd150f7cff15/master/pass/00001-chanel-spring-1999-ready-to-wear-CN10007461-zora-star.jpg"
+    },
     {
       "id": "aa1f394c50ef13e1",
       "title": "Balenciaga Fall 1999 Ready-to-Wear",
@@ -10,7 +20,7 @@
       "url": "https://www.vogue.com/fashion-shows/fall-1999-ready-to-wear/balenciaga",
       "source": "Vogue",
       "category": "Lifestyle",
-      "publishedAt": "2027-01-01T01:12:16.000Z",
+      "publishedAt": "2027-01-01T12:18:29.000Z",
       "imageUrl": "https://assets.vogue.com/photos/6b29030501590cc99007d668/master/pass/00012-balenciaga-fall-1999-ready-to-wear-CN10078409-anne-catherine-lacroix.jpg"
     },
     {
@@ -20,54 +30,608 @@
       "url": "https://www.vogue.com/fashion-shows/fall-1999-ready-to-wear/ralph-lauren",
       "source": "Vogue",
       "category": "Lifestyle",
-      "publishedAt": "2027-01-01T01:12:16.000Z",
+      "publishedAt": "2027-01-01T12:18:29.000Z",
       "imageUrl": "https://assets.vogue.com/photos/6b23cbeea22d6b50aec40e8f/master/pass/00044-ralph-lauren-fall-1999-ready-to-wear-CN10074348-teresa-lourenco.jpg"
     },
     {
-      "id": "93ecd01aa04614a2",
-      "title": "Seabridge Gold KSM joint venture talks collapse, loan extended",
-      "excerpt": "Seabridge Gold KSM joint venture talks collapse, loan extended",
-      "url": "https://www.investing.com/news/company-news/seabridge-gold-ksm-joint-venture-talks-collapse-loan-extended-93CH-5109596",
-      "source": "Investing.com",
+      "id": "298e64536b5baa6d",
+      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "excerpt": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
+      "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+      "source": "MarketWatch",
       "category": "Finance",
-      "publishedAt": "2027-01-01T01:08:35.000Z",
-      "imageUrl": "https://content-media.investing.com/news/gold_4_M_1440048044.jpg"
+      "publishedAt": "2027-01-01T12:16:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-17085806"
     },
     {
-      "id": "48b8753124fb5e79",
-      "title": "South Korea exports post best year in more than half a century on AI boom",
-      "excerpt": "South Korea exports post best year in more than half a century on AI boom",
-      "url": "https://www.investing.com/news/economic-indicators/south-korea-exports-post-best-year-in-more-than-half-a-century-on-ai-boom-5109595",
-      "source": "Investing.com",
+      "id": "d1ebee0fde80d535",
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "excerpt": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "source": "MarketWatch",
       "category": "Finance",
-      "publishedAt": "2027-01-01T01:06:21.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEN0011B_L.jpg"
+      "publishedAt": "2027-01-01T12:15:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-88436405"
     },
     {
-      "id": "ebd53fe00223fc9a",
-      "title": "US stocks stumble to end 2026, down for fourth straight day",
-      "excerpt": "US stocks stumble to end 2026, down for fourth straight day",
-      "url": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2027-01-01T00:48:24.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBU0IS_L.jpg"
+      "id": "2e1d2af3602328b6",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "excerpt": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
+      "source": "Ars Technica",
+      "category": "Technology",
+      "publishedAt": "2027-01-01T12:00:59.000Z",
+      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg"
     },
     {
-      "id": "581220ece4498d57",
-      "title": "Nirmal Bastola buys $20,000 in SRX Global stock",
-      "excerpt": "Nirmal Bastola buys $20,000 in SRX Global stock",
-      "url": "https://www.investing.com/news/insider-trading-news/nirmal-bastola-buys-20000-in-srx-global-stock-93CH-5109590",
+      "id": "6229e6feeead2467",
+      "title": "Binance Wallet suspends crypto relay services after security incident",
+      "excerpt": "Binance Wallet suspends crypto relay services after security incident",
+      "url": "https://www.investing.com/news/economy-news/binance-wallet-suspends-crypto-relay-services-after-security-incident-5109676",
       "source": "Investing.com",
       "category": "Finance",
-      "publishedAt": "2027-01-01T00:45:51.000Z",
+      "publishedAt": "2027-01-01T12:00:54.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEN0019H_L.jpg"
+    },
+    {
+      "id": "b58037efbf3a2a10",
+      "title": "Celebrity Style From 2007 Proves That Some Things Never Change",
+      "excerpt": "It’s been two decades since the first iPhone launched, the final Harry Potter novel came out, and Rihanna released “Umbrella.” But some things aren’t so different!",
+      "url": "https://www.vogue.com/slideshow/celebrity-style-2007-look-back",
+      "source": "Vogue",
+      "category": "Lifestyle",
+      "publishedAt": "2027-01-01T12:00:00.000Z",
+      "imageUrl": "https://assets.vogue.com/photos/6b11e50000e8bfe23438f9b7/master/pass/2231102182"
+    },
+    {
+      "id": "c312c4a81af75a5e",
+      "title": "13 Vogue Editors Share Their 2027 Fashion Resolutions",
+      "excerpt": "In 2027, the Vogue staff hopes to focus on wardrobe building blocks, adopt a uniform, and plan their outfits ahead of time.",
+      "url": "https://www.vogue.com/article/vogue-editors-share-2027-fashion-resolutions",
+      "source": "Vogue",
+      "category": "Lifestyle",
+      "publishedAt": "2027-01-01T12:00:00.000Z",
+      "imageUrl": "https://assets.vogue.com/photos/6b219b288a84fd150f7ce6e0/master/pass/VO0526_Pajama_01.jpg"
+    },
+    {
+      "id": "87296f79a4293fed",
+      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+      "excerpt": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+      "source": "BBC News",
+      "category": "Science",
+      "publishedAt": "2027-01-01T11:53:42.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "id": "8dd2c1013b53ff02",
+      "title": "BYD posts weakest sales growth in six years as competition intensifies",
+      "excerpt": "BYD posts weakest sales growth in six years as competition intensifies",
+      "url": "https://www.investing.com/news/stock-market-news/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-5109669",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2027-01-01T11:36:19.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEN00176_L.jpg"
+    },
+    {
+      "id": "9e418442a522bdb0",
+      "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+      "excerpt": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+      "url": "https://www.investing.com/news/stock-market-news/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-5109675",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2027-01-01T11:30:21.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEN0018R_L.jpg"
+    },
+    {
+      "id": "6a725e6030866b51",
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "excerpt": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2027-01-01T11:30:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-88436405"
+    },
+    {
+      "id": "d19fc2b7989407aa",
+      "title": "Tecnoglass soared 62% after InvestingPro’s fair value signal",
+      "excerpt": "Tecnoglass soared 62% after InvestingPro’s fair value signal",
+      "url": "https://www.investing.com/news/investment-ideas/tecnoglass-soared-62-after-investingpros-fair-value-signal-93CH-5109674",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2027-01-01T11:10:25.000Z",
+      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM40318_1200_L.jpg"
+    },
+    {
+      "id": "9c53144aeb47a873",
+      "title": "InvestingPro flagged Vicor as overvalued before its 50% stock decline",
+      "excerpt": "InvestingPro flagged Vicor as overvalued before its 50% stock decline",
+      "url": "https://www.investing.com/news/investment-ideas/investingpro-flagged-vicor-as-overvalued-before-its-50-stock-decline-93CH-5109673",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2027-01-01T11:02:55.000Z",
       "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg"
     },
     {
-      "id": "b9e628703d785d96",
-      "title": "Los Lobos Cofounder Louis Pérez Dies at 73",
-      "excerpt": "Louis Pérez, drummer, singer and multi-instrumentalist with the long-running multi-genre Los Angeles group Los Lobos, died on Thursday, the group announced on its social media platforms. No cause of death was cited; he",
-      "url": "https://variety.com/2026/music/news/los-lobos-louis-perez-dead-1236987295",
+      "id": "3d3e49c6798af1c6",
+      "title": "NEW YEAR SALE: January’s AI stock picks are LIVE. Unlock them with 55% off",
+      "excerpt": "NEW YEAR SALE: January’s AI stock picks are LIVE. Unlock them with 55% off",
+      "url": "https://www.investing.com/news/stock-market-news/new-year-sale-januarys-ai-stock-picks-are-live-unlock-them-with-55-off-5109672",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2027-01-01T11:00:16.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXMPEM5F17R_1200_L.jpg"
+    },
+    {
+      "id": "152e210f112e24a3",
+      "title": "BA Bake Club’s January Recipe Is a Wholesome Loaf of Bread",
+      "excerpt": "Packed with oats and seeds, our Danish-style rye bread comes together in just a few hours.",
+      "url": "https://www.bonappetit.com/story/bake-club",
+      "source": "Bon Appétit",
+      "category": "Lifestyle",
+      "publishedAt": "2027-01-01T11:00:00.000Z",
+      "imageUrl": "https://assets.bonappetit.com/photos/6af4d213887e0b05fc3c4233/master/pass/danish-rye-bread_LEDE_V1_110926_0193_VOG_Badge_final.jpg"
+    },
+    {
+      "id": "24f234071ed5cae1",
+      "title": "Danish-Style Rye Bread",
+      "excerpt": "A quicker, easier way to rugbrød.",
+      "url": "https://www.bonappetit.com/recipe/danish-style-rye-bread",
+      "source": "Bon Appétit",
+      "category": "Lifestyle",
+      "publishedAt": "2027-01-01T11:00:00.000Z",
+      "imageUrl": "https://assets.bonappetit.com/photos/6af4d21cb86c51b293c12dd4/master/pass/danish-rye-bread_RECIPE_V4_110926_0178_VOG_Badge_final.jpg"
+    },
+    {
+      "id": "70c0011559a07614",
+      "title": "A New Wave of Hotels Is Opening (Intricately Carved) Doors to China’s Yunnan Province",
+      "excerpt": "From Kunming’s lakeside retreats to Shangri-La’s 10,500-foot peaks, here’s where to stay—and what to see—across southern China’s cultural crossroads.",
+      "url": "https://www.vogue.com/article/yunnan-china-hotels",
+      "source": "Vogue",
+      "category": "Lifestyle",
+      "publishedAt": "2027-01-01T11:00:00.000Z",
+      "imageUrl": "https://assets.vogue.com/photos/6b37832ddbcc52a0f1b84cc5/master/pass/Shangri-La%20Kunming_28.jpeg"
+    },
+    {
+      "id": "4feddfb71e6b0613",
+      "title": "What Vogue Editors Bought and Loved in 2026",
+      "excerpt": "Curious what Vogue editors actually spend their money on? These are the items that you’ll actually find in our closets this fall.",
+      "url": "https://www.vogue.com/article/what-vogue-editors-purchased",
+      "source": "Vogue",
+      "category": "Lifestyle",
+      "publishedAt": "2027-01-01T11:00:00.000Z",
+      "imageUrl": "https://assets.vogue.com/photos/6b2c38b77fac8a09ec00aaf1/master/pass/122326_final_buyersrejoice.jpg"
+    },
+    {
+      "id": "7a7612514769cf6d",
+      "title": "From Longchamp To Chanel, These Are The 2027 It-Bags To Know",
+      "excerpt": "Discover the best bags – both vintage and new – from the likes of Chanel, Longchamp, Gucci, Loewe and more.",
+      "url": "https://www.vogue.com/article/vogue-editors-it-bags-2027",
+      "source": "Vogue",
+      "category": "Lifestyle",
+      "publishedAt": "2027-01-01T11:00:00.000Z",
+      "imageUrl": "https://assets.vogue.com/photos/6b2418785d253df961da7aac/master/pass/50820813"
+    },
+    {
+      "id": "01254e823491e7db",
+      "title": "30+ Best Sweatshirts That Channel Off-Duty Ease",
+      "excerpt": "There’s no denying the appeal of effortless style. Here are our picks for the best sweatshirts and hoodies to get the look.",
+      "url": "https://www.vogue.com/article/best-hoodies-and-sweatshirts",
+      "source": "Vogue",
+      "category": "Lifestyle",
+      "publishedAt": "2027-01-01T11:00:00.000Z",
+      "imageUrl": "https://assets.vogue.com/photos/6b22bfef30a8bef3e7f9507c/master/pass/121626_hoodies%20and%20sweatshirts%20blended_collage.jpg"
+    },
+    {
+      "id": "48c9ef69301179f7",
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "excerpt": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+      "source": "BBC News",
+      "category": "Business",
+      "publishedAt": "2027-01-01T10:43:50.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg"
+    },
+    {
+      "id": "a789835b3a45dc79",
+      "title": "Storm Eric brings snow and strong wind warnings for parts of UK",
+      "excerpt": "The start of 2027 has seen snowfall for some in the UK, including the west of England, the Midlands and south Wales.",
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo",
+      "source": "BBC News",
+      "category": "Science",
+      "publishedAt": "2027-01-01T10:15:18.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1741/live/bf419110-05c8-11f2-a0fd-d55129ceb920.jpg"
+    },
+    {
+      "id": "4c6d529fc0458ed5",
+      "title": "US raises tariff on Canadian autos, intensifying trade war",
+      "excerpt": "US raises tariff on Canadian autos, intensifying trade war",
+      "url": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2027-01-01T09:48:36.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBU0YK_L.jpg"
+    },
+    {
+      "id": "989142d43ec27794",
+      "title": "Ian Charleson: Who was the man who inspired acclaimed new film Elsinore?",
+      "excerpt": "Andrew Scott is gaining Oscar-buzz for his performance as the Edinburgh-born actor who died from a complication of Aids in 1990.",
+      "url": "https://www.bbc.co.uk/news/articles/cmrly355k56ko",
+      "source": "BBC News",
+      "category": "Entertainment",
+      "publishedAt": "2027-01-01T09:22:34.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a0c/live/89193430-c301-11f1-9955-5d2e13ff2bea.jpg"
+    },
+    {
+      "id": "95abd8a1869bac7d",
+      "title": "Energy bills are soaring - here are four things you can do",
+      "excerpt": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o",
+      "source": "BBC News",
+      "category": "Business",
+      "publishedAt": "2027-01-01T09:15:44.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f2/live/8b22ea40-ecab-11f1-aefe-a973a49fb758.jpg"
+    },
+    {
+      "id": "51f8578784379c9e",
+      "title": "How is AI adoption impacting jobs?",
+      "excerpt": "Adoption of AI hasn't led to a lot of job losses yet, only a slowdown in hiring for younger workers. Still, uncertainty about the future is driving a lot of anxiety.",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6060149/how-is-ai-adoption-impacting-jobs",
+      "source": "NPR",
+      "category": "Business",
+      "publishedAt": "2027-01-01T09:12:44.000Z",
+      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6060149"
+    },
+    {
+      "id": "cdb64ad7b9b723f1",
+      "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+      "excerpt": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo",
+      "source": "BBC News",
+      "category": "Science",
+      "publishedAt": "2027-01-01T09:03:55.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "id": "3c82c2d8e91d4acc",
+      "title": "TotalEnergies to invest $166 mln more in Adani Green JV",
+      "excerpt": "TotalEnergies to invest $166 mln more in Adani Green JV",
+      "url": "https://www.investing.com/news/stock-market-news/totalenergies-to-invest-166-mln-more-in-adani-green-jv-93CH-5109644",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2027-01-01T09:03:53.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXNPEC0Q1B5_M.jpg"
+    },
+    {
+      "id": "47e686c68ac3942b",
+      "title": "Elon Musk Misses His Own Deadline to Release a Full-Length AI ‘Odyssey’ Movie",
+      "excerpt": "We were supposed to get a full-length \"historically accurate\" and anti-woke version of 'The Odyssey.' This is what we lost in 2026.",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/elon-musk-grok-ai-odyssey-movie-missed-deadline-1236786742",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2027-01-01T09:00:07.000Z"
+    },
+    {
+      "id": "ca4f91ef595fbc6a",
+      "title": "It's now easier to end a subscription - here's how to do it",
+      "excerpt": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+      "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo",
+      "source": "BBC News",
+      "category": "Business",
+      "publishedAt": "2027-01-01T08:59:50.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cab8/live/33a6f690-fa6f-11f1-840a-f72beed61013.jpg"
+    },
+    {
+      "id": "1271fbe56be5f0e2",
+      "title": "Bitcoin pinned below $50k as 2027 heralds more rate pain",
+      "excerpt": "Bitcoin pinned below $50k as 2027 heralds more rate pain",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2027-01-01T08:52:26.000Z",
+      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEI850WX_L.jpg"
+    },
+    {
+      "id": "61173f4743029dd4",
+      "title": "China vows countermeasures over U.S. car ban",
+      "excerpt": "China vows countermeasures over U.S. car ban",
+      "url": "https://www.investing.com/news/economy-news/china-vows-countermeasures-over-us-car-ban-5109641",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2027-01-01T08:18:42.000Z",
+      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM67141_L.jpg"
+    },
+    {
+      "id": "76355f066b3cb008",
+      "title": "Competing in Miss Universe was 'life-changing'",
+      "excerpt": "Angela Aumonier, who represents Great Britain, says the experience has given her a stronger voice.",
+      "url": "https://www.bbc.co.uk/news/articles/cmvgg80nzdwyo",
+      "source": "BBC News",
+      "category": "Health",
+      "publishedAt": "2027-01-01T07:42:39.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cf8/live/19eb0700-0537-11f2-99bc-6bc8f8b395ce.jpg"
+    },
+    {
+      "id": "2c4df5dc3c3097d3",
+      "title": "Trust hopes to return wild beavers to county in 2027",
+      "excerpt": "The Nottinghamshire Wildlife Trust says the project is moving forward thanks to crucial funding.",
+      "url": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o",
+      "source": "BBC News",
+      "category": "Science",
+      "publishedAt": "2027-01-01T07:14:50.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0af5/live/b2c33940-fad6-11f1-9a3b-5d1eca5dc5f4.png"
+    },
+    {
+      "id": "3aa5b12d315d2199",
+      "title": "Closed community hub premises could be sold",
+      "excerpt": "Administrators explore options for the sale and future use of Romney Marsh Community Hub in Kent.",
+      "url": "https://www.bbc.co.uk/news/articles/ckx22wp10z0jo",
+      "source": "BBC News",
+      "category": "Health",
+      "publishedAt": "2027-01-01T07:04:26.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1634/live/70ca3440-0502-11f2-b979-8da7a3a83feb.png"
+    },
+    {
+      "id": "5d8ff180a2b29ade",
+      "title": "Nile Style: A Star-Studded Journey on Egypt’s Most Luxurious New River Cruise",
+      "excerpt": "With ancient-inspired feasts, rooftop cocktails, and after-hours access to the Valley of the Kings, Abercrombie & Kent’s Nile Seray brings golden-age elegance back to Upper Egypt.",
+      "url": "https://www.vogue.com/article/abercrombie-and-kent-nile-seray-egypt-river-cruise",
+      "source": "Vogue",
+      "category": "Lifestyle",
+      "publishedAt": "2027-01-01T07:00:00.000Z",
+      "imageUrl": "https://assets.vogue.com/photos/6b377a7daf824d5697eb9ea8/master/pass/Display%202k-CROP_261031_SERAY_Shot9_SUN%20DECK_1335%20AMENDED.jpg"
+    },
+    {
+      "id": "bb4778008df2eb44",
+      "title": "Why it's getting easier to end your subscriptions",
+      "excerpt": "Why it's getting easier to end your subscriptions",
+      "url": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo",
+      "source": "BBC News",
+      "category": "Business",
+      "publishedAt": "2027-01-01T06:41:47.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99da/live/bd630560-faf9-11f1-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "id": "715ff12c77afefb1",
+      "title": "Meteor shower to light up sky",
+      "excerpt": "Meteor shower lights up sky",
+      "url": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o",
+      "source": "BBC News",
+      "category": "Science",
+      "publishedAt": "2027-01-01T06:39:03.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3351/live/c060e380-f7c1-11f1-8195-9b194497d3ab.jpg"
+    },
+    {
+      "id": "8d5197bc0fa25746",
+      "title": "What do teens think about UK plan for smoke-free generation",
+      "excerpt": "What do teens think about UK plan for smoke-free generation",
+      "url": "https://www.bbc.co.uk/news/videos/c6vg22dqe8eyo",
+      "source": "BBC News",
+      "category": "Health",
+      "publishedAt": "2027-01-01T06:26:05.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c49b/live/05531290-fa3f-11f1-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "id": "1fd779f9d135ae98",
+      "title": "Could you be entitled to a £100 energy payment?",
+      "excerpt": "Up to 20 million households in England will get a £100 payment to help with their energy bills this month. From January, a typical energy bill is will rise by 26%. Therefore many people will still feel worse off despite",
+      "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo",
+      "source": "BBC News",
+      "category": "Business",
+      "publishedAt": "2027-01-01T06:18:08.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ddd/live/7e6e02f0-f87f-11f1-a177-cdd300155b36.jpg"
+    },
+    {
+      "id": "41596f58f1cb9b56",
+      "title": "‘Pendulum’ Review: Joseph Gordon-Levitt and Phoebe Dynevor in a Sincere if Schlocky New Age Horror Flick",
+      "excerpt": "Darren Aronofsky produced the directorial debut of 'Black Swan' screenwriter Mark Heyman, which follows a grieving couple caught in a creepy spiritual retreat.",
+      "url": "https://www.hollywoodreporter.com/movies/movie-reviews/pendulum-review-joseph-gordon-levitt-phoebe-dynevor-1236787724",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2027-01-01T06:04:14.000Z"
+    },
+    {
+      "id": "8f98e98a6501d06b",
+      "title": "Airelles Palladio Is the Dazzling New Crown Jewel of the Venice Hotel Scene",
+      "excerpt": "With its very own Palladio church, the largest spa in the city, and a late-night piano bar dreamed up with Elton John, the boutique French hotel group has made a showstopping Venetian debut.",
+      "url": "https://www.vogue.com/article/airelles-palladio-venice-hotel",
+      "source": "Vogue",
+      "category": "Lifestyle",
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "imageUrl": "https://assets.vogue.com/photos/6b3615e2dbcc52a0f1b840a8/master/pass/Grand-VNZ%20-%20Lobby%20-%20@Vincent%20Leroux.jpg"
+    },
+    {
+      "id": "83926e91056d2dd3",
+      "title": "Dave Chappelle Makes Homophobic Joke About Andy Cohen’s Engagement During ‘New Year’s Eve Live’: ‘I Thought You Was a Wife!’",
+      "excerpt": "Andy Cohen and Anderson Cooper were interviewing comedian Dave Chappelle during the Dec. 31 “New Year’s Eve Live” on CNN when the comedian hit a sour note while asking Cohen about his recent engagement. “Andy, I heard",
+      "url": "https://variety.com/2026/tv/news/dave-chappelle-homophobic-joke-andy-cohen-engagement-1236987354",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2027-01-01T05:55:27.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/CNN-New-Years-Eve-Live-with-Anderson-Cooper-and-Andy-Cohen-11_46_30-pm-2026-12-31.jpg"
+    },
+    {
+      "id": "2b13f56968bf27f7",
+      "title": "Alicia Keys to Return as Host of the 2027 Grammys",
+      "excerpt": "The 17-time Grammy winner served as the host of music's biggest night in 2019 and 2020.",
+      "url": "https://www.hollywoodreporter.com/music/music-news/grammys-2027-host-alicia-keys-1236788483",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2027-01-01T05:21:24.000Z"
+    },
+    {
+      "id": "ed98b709525ccb91",
+      "title": "Alicia Keys Set to Return as Grammys Host for First Time Since 2020",
+      "excerpt": "Alicia Keys, who hosted the Grammys twice previously, will return for a third stint as host for the 2027 ceremony, as the show makes its return to ABC for the first time in decades. Keys’ prior hosting gigs were in 2019",
+      "url": "https://variety.com/2026/music/news/alicia-keys-grammys-host-2027-return-1236987254",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2027-01-01T05:20:00.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/184507_1838_v4-e1798756394765.jpg"
+    },
+    {
+      "id": "1982679080b8dfe5",
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "excerpt": "APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our",
+      "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky",
+      "source": "NASA",
+      "category": "Science",
+      "publishedAt": "2027-01-01T05:05:00.000Z",
+      "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/atlas1.jpg?w=2900&h=1813&fit=clip"
+    },
+    {
+      "id": "2cc5d95b9a7bd581",
+      "title": "Ryan Seacrest Rings in 2027 on ‘Dick Clark’s New Year’s Rockin’ Eve’",
+      "excerpt": "A tuxedoed Ryan Seacrest once again counted down the seconds to the start of 2027 on ABC’s “Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest 2027” — alongside a packed roster of celebs, musical guests and more on",
+      "url": "https://variety.com/2026/tv/news/ryan-seacrest-2027-dick-clarks-new-years-rockin-eve-1236987187",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2027-01-01T05:02:00.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Ryan-Seacrest-Times-Square.jpg"
+    },
+    {
+      "id": "cea1751e1e30aead",
+      "title": "2027 and Still Counting",
+      "excerpt": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+      "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting",
+      "source": "NASA",
+      "category": "Science",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306.jpg?w=1440&h=600&fit=clip"
+    },
+    {
+      "id": "7014bdb2d0481d4d",
+      "title": "Taylor Swift Delivers Surprise Message to Fans on ‘Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest’",
+      "excerpt": "Taylor Swift stayed home, but she still took part in ABC’s “Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest” special this time around. Swift delivered a prerecorded message for the annual ABC broadcast that rings",
+      "url": "https://variety.com/2026/music/news/taylor-swift-dick-clarks-new-years-rockin-eve-seacrest-1236987136",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2027-01-01T04:41:15.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Screenshot-2026-12-31-at-9.12.53-PM.png"
+    },
+    {
+      "id": "6b68004cc3af767d",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "excerpt": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+      "source": "BBC News",
+      "category": "Business",
+      "publishedAt": "2027-01-01T04:10:27.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg"
+    },
+    {
+      "id": "2df2c10ef3c50833",
+      "title": "Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: “Not Our Friend”",
+      "excerpt": "The Bravo mainstay had the journalist laughing again on CNN's holiday special, 'New Year’s Eve Live.'",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/anderson-cooper-laughs-andy-cohen-suggests-sparring-ai-nye-1236788424",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2027-01-01T04:05:55.000Z"
+    },
+    {
+      "id": "af33bf8fe525840e",
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "excerpt": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation",
+      "url": "https://www.nasa.gov/news-release/nasa",
+      "source": "NASA",
+      "category": "Science",
+      "publishedAt": "2027-01-01T03:02:03.000Z",
+      "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080"
+    },
+    {
+      "id": "4dc60b23c982852c",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "excerpt": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+      "source": "BBC News",
+      "category": "Science",
+      "publishedAt": "2027-01-01T02:52:11.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg"
+    },
+    {
+      "id": "2683f407a23943c2",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "excerpt": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+      "source": "BBC News",
+      "category": "Science",
+      "publishedAt": "2027-01-01T02:43:08.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
+    },
+    {
+      "id": "cfee42c11e25ec54",
+      "title": "Sri Ramakrishna Two-Part Biopic in the Works From ‘Avijatrik’ Director Subhrajit Mitra (EXCLUSIVE)",
+      "excerpt": "The life of Sri Ramakrishna Paramahamsa, the 19th-century Bengali mystic whose followers carried his teachings well beyond India, is headed to the big screen in a two-part feature from Subhrajit Mitra, director of the",
+      "url": "https://variety.com/2026/film/news/sri-ramakrishna-biopic-subhrajit-mitra-1236985996",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2027-01-01T02:30:00.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Ramakrishna-collage.jpg"
+    },
+    {
+      "id": "dbabbcfb8e17f74f",
+      "title": "With the Winter Classic, Hockey’s Ready for Its Fashion Moment",
+      "excerpt": "Inside the Utah Mammoth's après-ski-inspired looks ahead of the 2026 NHL Winter Classic.",
+      "url": "https://www.hollywoodreporter.com/lifestyle/style/winter-classic-style-utah-mammoth-arrival-outfits-1236787841",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2027-01-01T02:18:22.000Z"
+    },
+    {
+      "id": "634b8328761b40b4",
+      "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
+      "excerpt": "The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo",
+      "source": "BBC News",
+      "category": "Entertainment",
+      "publishedAt": "2027-01-01T02:07:11.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9509/live/bf008420-053e-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "id": "791ea51626558705",
+      "title": "Critic Pulls ‘Harry Potter’ Rotten Tomatoes Review Following Backlash for Not Watching Show",
+      "excerpt": "According to screenshots, Jessie Earl wrote of the HBO series, \"Should not be watched, not only for being a vapid simulacrum that lacks a reason for existing outside the financial, but for the real-life harm that it is",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/critic-pulls-harry-potter-rotten-tomatoes-review-jk-rowling-1236788378",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2027-01-01T01:50:09.000Z"
+    },
+    {
+      "id": "e741f52c03f54828",
+      "title": "Why your hangover might feel especially bad - and food swaps to try today",
+      "excerpt": "Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.",
+      "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo",
+      "source": "BBC News",
+      "category": "Health",
+      "publishedAt": "2027-01-01T01:43:13.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6047/live/4a9a2dd0-051f-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "id": "bf786e4a24ed6858",
+      "title": "Kiefer Sutherland Charged With Battery and Assault by L.A. City Attorney",
+      "excerpt": "Kiefer Sutherland has been charged by the Los Angeles City Attorney with three misdemeanor counts of criminal threats, battery and assault likely to produce great bodily injury. The charges stem from Sutherland’s arrest",
+      "url": "https://variety.com/2026/tv/news/kiefer-sutherland-charged-battery-assault-misdemeanors-1236987268",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2027-01-01T01:17:36.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/2293629398.jpg"
+    },
+    {
+      "id": "54d0bb1d53008028",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "excerpt": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo",
+      "source": "BBC News",
+      "category": "Entertainment",
+      "publishedAt": "2027-01-01T01:08:55.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg"
+    },
+    {
+      "id": "16bccc7488b30627",
+      "title": "Los Lobos Co-Founder Louis Pérez Dies at 73",
+      "excerpt": "Louie Pérez, the songwriter, guitarist, acoustic multi-instrumentalist and original drummer who led the East Los Angeles band Los Lobos to international prominence over the course of 53 years, died Thursday after",
+      "url": "https://variety.com/2026/music/obituaries-people-news/los-lobos-louis-perez-dead-1236987295",
       "source": "Variety",
       "category": "Entertainment",
       "publishedAt": "2027-01-01T00:45:33.000Z",
@@ -92,16 +656,6 @@
       "publishedAt": "2027-01-01T00:36:36.000Z"
     },
     {
-      "id": "4c6d529fc0458ed5",
-      "title": "US raises tariff on Canadian autos, intensifying trade war",
-      "excerpt": "US raises tariff on Canadian autos, intensifying trade war",
-      "url": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2027-01-01T00:36:20.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEMBU0YK_L.jpg"
-    },
-    {
       "id": "1b8c5ced9b3e87c5",
       "title": "The government squeezes in one more startup stake before 2027",
       "excerpt": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
@@ -109,36 +663,6 @@
       "source": "TechCrunch",
       "category": "Technology",
       "publishedAt": "2027-01-01T00:27:13.000Z"
-    },
-    {
-      "id": "ca4f91ef595fbc6a",
-      "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
-      "excerpt": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
-      "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo",
-      "source": "BBC News",
-      "category": "Business",
-      "publishedAt": "2027-01-01T00:15:13.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cab8/live/33a6f690-fa6f-11f1-840a-f72beed61013.jpg"
-    },
-    {
-      "id": "33e13e48ca7acdd0",
-      "title": "South Korea trade surplus hits record high in Dec on strong exports",
-      "excerpt": "South Korea trade surplus hits record high in Dec on strong exports",
-      "url": "https://www.investing.com/news/economic-indicators/south-korea-trade-surplus-hits-record-high-in-dec-on-strong-exports-5109581",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2027-01-01T00:09:49.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM241CW_L.jpg"
-    },
-    {
-      "id": "d2c9fc0f1cbfb672",
-      "title": "Sovereign funds cut US investments as Asia and AI attract more capital",
-      "excerpt": "Sovereign funds cut US investments as Asia and AI attract more capital",
-      "url": "https://www.investing.com/news/economy-news/sovereign-funds-cut-us-investments-as-asia-and-ai-attract-more-capital-5109580",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2027-01-01T00:06:22.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEN0010J_L.jpg"
     },
     {
       "id": "0a2e2768de09bef8",
@@ -151,26 +675,6 @@
       "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Screenshot-2026-12-31-at-3.40.37-PM.png"
     },
     {
-      "id": "85c08879c1f2581f",
-      "title": "MedX Health proposes C$6.35M convertible note private placement",
-      "excerpt": "MedX Health proposes C$6.35M convertible note private placement",
-      "url": "https://www.investing.com/news/company-news/medx-health-proposes-c635m-convertible-note-private-placement-93CH-5109579",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2027-01-01T00:04:40.000Z",
-      "imageUrl": "https://content-media.investing.com/news/LYNXMPEM1J0WY_1200_L.jpg"
-    },
-    {
-      "id": "48c9ef69301179f7",
-      "title": "Energy bills rise for millions as new price cap kicks in",
-      "excerpt": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
-      "source": "BBC News",
-      "category": "Business",
-      "publishedAt": "2027-01-01T00:03:35.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26a8/live/2dec95f0-0449-11f2-b2f2-99ab563de293.jpg"
-    },
-    {
       "id": "6d4d4f64aa8488c5",
       "title": "Lifelong smoking ban for under-18s starts in UK",
       "excerpt": "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.",
@@ -179,26 +683,6 @@
       "category": "Health",
       "publishedAt": "2027-01-01T00:03:29.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e723/live/6b5bc150-03c6-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "52d6277ed1b1d0cb",
-      "title": "Aon announces executive assignment changes and compensation updates",
-      "excerpt": "Aon announces executive assignment changes and compensation updates",
-      "url": "https://www.investing.com/news/sec-filings/aon-announces-executive-assignment-changes-and-compensation-updates-93CH-5109570",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-31T23:59:10.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM3Q0WG_1200_L.jpg"
-    },
-    {
-      "id": "32040d33d55d6c9a",
-      "title": "Intel appoints Vishnu Venkatesh as chief accounting officer, effective February",
-      "excerpt": "Intel appoints Vishnu Venkatesh as chief accounting officer, effective February",
-      "url": "https://www.investing.com/news/sec-filings/intel-appoints-vishnu-venkatesh-as-chief-accounting-officer-effective-february-93CH-5109569",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2026-12-31T23:55:03.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEM431A2_1200_L.jpg"
     },
     {
       "id": "1c5d9ba66e668318",
@@ -220,26 +704,6 @@
       "publishedAt": "2026-12-31T23:48:22.000Z"
     },
     {
-      "id": "6a725e6030866b51",
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "excerpt": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-31T23:45:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-88436405"
-    },
-    {
-      "id": "d1ebee0fde80d535",
-      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "excerpt": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-31T23:31:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-88436405"
-    },
-    {
       "id": "bb1f341d3f99c321",
       "title": "Parke Rings in 2027 by Relaunching Classics: Shop OG Varsity Mockneck, Vintage Denim and More",
       "excerpt": "When the first of the month doubles as the first of the year, it calls for a return to your roots.",
@@ -247,16 +711,6 @@
       "source": "The Hollywood Reporter",
       "category": "Entertainment",
       "publishedAt": "2026-12-31T23:18:16.000Z"
-    },
-    {
-      "id": "298e64536b5baa6d",
-      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-      "excerpt": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
-      "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2026-12-31T23:15:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-17085806"
     },
     {
       "id": "e9f470d7e6f55746",
@@ -299,34 +753,6 @@
       "imageUrl": "https://media.architecturaldigest.com/photos/6b29d84757dd9c5093c0c960/master/pass/HrubyStudio-St-Moritz-003-Web%20.jpg"
     },
     {
-      "id": "1a2f325ca71bac54",
-      "title": "Netflix Stock Fell 33 Percent This Year as It Looks to Regain Momentum",
-      "excerpt": "As the king of streamers plots new strategic moves, Wall Street is asking whether lost growth can be restored in the post-streaming wars era, including with an accelerated push into live sports.",
-      "url": "https://www.hollywoodreporter.com/business/business-news/netflixs-spending-blitz-boost-stagnant-share-1236788004",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-31T21:55:10.000Z"
-    },
-    {
-      "id": "780208cce4e76d61",
-      "title": "Lana Del Rey Announces Double Album Release in April",
-      "excerpt": "'Stove' and 'You’ve Got a Friend' will both come out on April 16, 2027.",
-      "url": "https://www.hollywoodreporter.com/music/music-news/lana-del-rey-double-album-release-april-stove-youve-got-friend-1236788041",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-31T21:43:42.000Z"
-    },
-    {
-      "id": "d44fe436b225d473",
-      "title": "How to Watch New Year’s Eve Times Square Ball Drop Live Online for Free",
-      "excerpt": "Here’s how to watch the livestream of the Times Square New Year’s Eve celebration in New York City for free online, including the iconic ball drop from One Times Square. The Times Square New Year’s Eve commercial-free",
-      "url": "https://variety.com/2026/tv/news/watch-new-years-eve-ball-drop-live-online-1236985519",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-31T21:30:00.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Times-Square-New-Years-Eve-2027-Ball-Drop.jpg"
-    },
-    {
       "id": "e42f96e58d3534c3",
       "title": "A Pennsylvania butcher shop gets creative to deal with high costs",
       "excerpt": "NPR makes a visit to Urbaniak Brothers Meats in Erie, Penn., to talk about the costs of feeding a family in 2026.",
@@ -346,24 +772,6 @@
       "publishedAt": "2026-12-31T21:18:13.000Z"
     },
     {
-      "id": "37474742f6a251a6",
-      "title": "Stuart Pollok, Producer on ‘One of the Hollywood Ten’ and ‘A Quiet Passion,’ Dies at 63",
-      "excerpt": "A native of Scotland, he worked in film finance and production for more than 30 years.",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/stuart-pollok-dead-quiet-passion-hollywood-ten-1236788026",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-31T21:10:32.000Z"
-    },
-    {
-      "id": "c139246a7bbb371d",
-      "title": "Where to Stream NBC’s New Year’s Eve Specials Online: ‘NBC100: The Countdown’ and ‘A Toast to 2026!’",
-      "excerpt": "Savannah Guthrie, Craig Melvin, Hoda Kotb and Jenna Bush Hager are ringing in the new year with back-to-back TV specials. Here's how to livestream the celebrations online, including for free.",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/stream-nbc-new-years-eve-specials-free-toast-to-2026-nbc100-1236787606",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-31T21:05:00.000Z"
-    },
-    {
       "id": "e8732951c04209fc",
       "title": "BBC Inside Science",
       "excerpt": "What does 2027 have in store for science?",
@@ -372,16 +780,6 @@
       "category": "Science",
       "publishedAt": "2026-12-31T21:00:00.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0m1ww2j.jpg"
-    },
-    {
-      "id": "81d7b5bdf377f2bd",
-      "title": "Anderson Cooper and Andy Cohen’s New Year’s Eve Special: How to Watch the CNN Countdown Live Online",
-      "excerpt": "Anderson Cooper and Andy Cohen will ring in 2027 together from Times Square on Thursday night, marking their 10th consecutive year co-hosting CNN’s annual New Year’s Eve broadcast. “New Year’s Eve Live With Anderson",
-      "url": "https://variety.com/2026/shopping/news/andy-cohen-anderson-cooper-new-years-special-stream-live-1236987191",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-31T21:00:00.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/1453557774-e1797272252282.jpg"
     },
     {
       "id": "2a4d31fb1bd442c7",
@@ -394,15 +792,6 @@
       "imageUrl": "https://images.mktw.net/im-79525034"
     },
     {
-      "id": "878b5efa3a1d2bc0",
-      "title": "The Year of Pangram and the Researcher Who Made It So",
-      "excerpt": "Tuhin Chakrabarty led some groundbreaking research on AI writing in 2026. Where does he think it’s all going?",
-      "url": "https://www.hollywoodreporter.com/news/general-news/pangram-ai-tool-race-tuhin-chakrabarty-roxane-gay-1236787991",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-31T20:49:23.000Z"
-    },
-    {
       "id": "5c061c9988ce4eee",
       "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
       "excerpt": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
@@ -411,55 +800,6 @@
       "category": "Finance",
       "publishedAt": "2026-12-31T20:35:00.000Z",
       "imageUrl": "https://images.mktw.net/im-65317343"
-    },
-    {
-      "id": "856a67e980d20f52",
-      "title": "New Year’s Eve Streaming Guide: Where to Watch Tonight’s Best Specials and Countdowns Live Online",
-      "excerpt": "Ryan Seacrest, Anderson Cooper, Andy Cohen and some of the biggest names in music will help ring in 2027 on Thursday night, as the major broadcast and cable networks roll out their annual New Year’s Eve programming.",
-      "url": "https://variety.com/2026/shopping/news/new-years-eve-specials-2027-how-to-stream-live-online-1236987177",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-31T20:26:00.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Times-Square-New-Years-Eve-2027-Ball-Drop.jpg"
-    },
-    {
-      "id": "51d46ee404f39ecc",
-      "title": "What to Watch on Disney+ in January 2027",
-      "excerpt": "New year, new titles. What better way to ring in 2027 than to hunker down with a new television show, podcast or movie? Disney+ has a slew of new choices to celebrate. One anticipated series includes Season 2 of the",
-      "url": "https://variety.com/feature/whats-on-disney-plus-new-shows-movies-1203517920",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-31T20:20:00.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2025/06/Dragon-Striker.jpg"
-    },
-    {
-      "id": "8bc93e5b72174be8",
-      "title": "How to Watch the Times Square New Year’s Eve Celebration and 2027 Ball Drop Live",
-      "excerpt": "Jonathan Bennett and Jeremy Hassell return to host the free webcast Thursday night.",
-      "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-times-square-ball-drop-new-years-eve-2027-1236787792",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-31T20:19:07.000Z"
-    },
-    {
-      "id": "5116c783426ce429",
-      "title": "Palm Springs Film Awards: Emily Blunt to Present ‘The Odyssey’ Ensemble Performance Award to Elliot Page, Jon Bernthal and More (EXCLUSIVE)",
-      "excerpt": "Jon Bernthal, Lupita Nyong’o, Elliot Page and Himesh Patel will attend the Palm Springs International Film Awards on Jan. 7 to receive the Ensemble Performance Award for Christopher Nolan’s “The Odyssey.” They will join",
-      "url": "https://variety.com/2026/film/news/the-odyssey-ensemble-performance-award-palm-springs-1236987060",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-31T20:00:00.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/CT-K020-18_CROP.jpg"
-    },
-    {
-      "id": "cf54e74679bdb555",
-      "title": "Peter Walker, Marlboro Man and ‘Somerset’ Actor, Dies at 99",
-      "excerpt": "Peter Walker, the actor and face of the 1950s “Marlboro Man” advertisement, died Dec. 12 at the West Haven VA Medical Center in Connecticut. He was 99. Walker’s niece, Susan Thomas Walker, confirmed his death to",
-      "url": "https://variety.com/2026/film/people-news/peter-walker-dead-marlboro-man-actor-1236986749",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-31T19:40:45.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/Uncle-Peter.jpg"
     },
     {
       "id": "0a9da094656c9387",
@@ -499,16 +839,6 @@
       "category": "Science",
       "publishedAt": "2026-12-31T19:11:20.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f73c/live/c5b714b0-054c-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "2683f407a23943c2",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "excerpt": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
-      "source": "BBC News",
-      "category": "Science",
-      "publishedAt": "2026-12-31T18:59:27.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg"
     },
     {
       "id": "0e70171f9ece583d",
@@ -607,16 +937,6 @@
       "category": "Science",
       "publishedAt": "2026-12-31T17:00:05.000Z",
       "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/Quadrantid%20fireball_New%20Mexico_20200103_Mike%20Lewinski%20via%20Flickr_CC%20BY.jpg?w=2048&h=2048&fit=clip"
-    },
-    {
-      "id": "c3e08da2157e4434",
-      "title": "Wildcats breed in England for first time in a century",
-      "excerpt": "The critically endangered species has been spotted after being released in Somerset in 2025.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo",
-      "source": "BBC News",
-      "category": "Science",
-      "publishedAt": "2026-12-31T16:30:59.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd09/live/092ecb80-030b-11ef-9925-2d623391649b.png"
     },
     {
       "id": "f6cbd15ca35f112e",
@@ -725,56 +1045,6 @@
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ART.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "cda067d573a2ec6e",
-      "title": "The Most Memorable Celebrity Couple Style From 2026",
-      "excerpt": "What is 2026’s answer to Britney and Justin’s matching denim or Posh and Becks’ purple wedding get-ups?",
-      "url": "https://www.vogue.com/slideshow/memorable-celebrity-couple-style-2026",
-      "source": "Vogue",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-31T13:00:00.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/6b11d3a2a27b0b463452a9bc/master/pass/2283020171"
-    },
-    {
-      "id": "dd2cb9fab5721b4a",
-      "title": "1111 Angel Number, The Meaning Explained",
-      "excerpt": "From making wishes at 11:11 to manifesting new beginnings, here's what numerologists and spiritual experts say 1111 angel number really means.",
-      "url": "https://www.vogue.com/article/angel-number-1111",
-      "source": "Vogue",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-31T13:00:00.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/6b257ded6188402522aa51df/master/pass/DTS_TASTE_DTS_Studio_Photos_ID4626.jpg"
-    },
-    {
-      "id": "7bdacab80179661a",
-      "title": "Our Favorite Celebrity Runway Cameos of 2026",
-      "excerpt": "our favorite celebrity runway cameos of the year.",
-      "url": "https://www.vogue.com/article/2026-best-celebrity-runway-cameos",
-      "source": "Vogue",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-31T13:00:00.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/6b244e72a3d3ed12ba1c044a/master/pass/Alex_12.17.jpg"
-    },
-    {
-      "id": "8248c561cbb02521",
-      "title": "“It Was for Real Life, but With Some Drama”—Michael Kors on His Favorite Fashion Collection",
-      "excerpt": "Michael Kors on why this 1975 collection by Halston remains a touchstone.",
-      "url": "https://www.vogue.com/article/michael-kors-favorite-fashion-collection",
-      "source": "Vogue",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-31T13:00:00.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/6b29607f3de0cf7793507137/master/pass/GettyImages-1939562970.jpg"
-    },
-    {
-      "id": "cdb64ad7b9b723f1",
-      "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-      "excerpt": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
-      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo",
-      "source": "BBC News",
-      "category": "Science",
-      "publishedAt": "2026-12-31T12:34:04.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg"
-    },
-    {
       "id": "bec50eb79ae4b863",
       "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
       "excerpt": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
@@ -813,56 +1083,6 @@
       "category": "Technology",
       "publishedAt": "2026-12-31T12:00:00.000Z",
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mercedes-amg-gt-63-4-door-coupe-manufaktur-sunny-lime-magno-european-model-shown-22.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "752e7168a67215f1",
-      "title": "Yellow weather warning for icy surfaces across NI on NYE",
-      "excerpt": "The warning comes into force at 18:00 GMT on Thursday and is valid until 11:00 on Friday.",
-      "url": "https://www.bbc.co.uk/news/articles/cw622g3z2mggo",
-      "source": "BBC News",
-      "category": "Science",
-      "publishedAt": "2026-12-31T11:20:21.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3105/live/06aa3820-08ce-11f1-bed4-8368e91e11b3.jpg"
-    },
-    {
-      "id": "aef9715dace96bb2",
-      "title": "In Defense of Dressing Up For New Year’s (Even If You Hate It)",
-      "excerpt": "“It feels almost ceremonial, auspicious,” writes Laura Antonia Jordan of getting all dressed up on New Year’s Eve with nowhere to go. “Both the year ahead, and we ourselves, deserve more respect than a ratty old knit",
-      "url": "https://www.vogue.com/article/in-defense-of-dressing-up-for-new-years",
-      "source": "Vogue",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-31T11:00:00.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/6b27feb2a9f3411ee932e6f3/master/pass/DR-171226-100_677_F4_EXT_cmyk-production_digital.jpg"
-    },
-    {
-      "id": "de9bc8b46f5c6938",
-      "title": "2027 Was Hunter Schafer’s Best Red Carpet Year Yet",
-      "excerpt": "The star’s 'Blade Runner' press tour delivered one of the best celebrity wardrobes of the year.",
-      "url": "https://www.vogue.com/slideshow/hunter-schafer-best-looks-of-the-year",
-      "source": "Vogue",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-31T11:00:00.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/6b201cf59da4090a3ccbeb88/master/pass/GettyImages-2305936573-1.jpg"
-    },
-    {
-      "id": "a6245d6e42816ab6",
-      "title": "What the Vogue Beauty Board Bought and Loved This Year",
-      "excerpt": "What were the Vogue Beauty Board’s top beauty purchases of the year? From a red light panel and depuffing roller to a peptide serum, these were our favorite beauty buys of 2026.",
-      "url": "https://www.vogue.com/article/vogue-beauty-board-favorite-purchase-2026",
-      "source": "Vogue",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-31T11:00:00.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/6b2acf611238ef8480182baa/master/pass/v1_favbeautypurchases_tape3across_beautyholding.jpg"
-    },
-    {
-      "id": "3f88282c123b25a2",
-      "title": "30+ Best Pajama Brands for Slumbering in Style",
-      "excerpt": "Shop Vogue’s edit of the best pajama brands, including popular styles from Lunya, Eberjey, Cuyana, Lake, J. Crew, Olivia Von Halle, and more.",
-      "url": "https://www.vogue.com/article/best-sleepwear-brands",
-      "source": "Vogue",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-31T11:00:00.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/66f712b7a8ff4de794a9290b/master/pass/image%20(2).png"
     },
     {
       "id": "0d8cc765ef0cac21",
@@ -953,26 +1173,6 @@
       "publishedAt": "2026-12-31T09:07:41.000Z"
     },
     {
-      "id": "cf2044fca7f1f62a",
-      "title": "Bet365 boss gets £276m payout but profits fall",
-      "excerpt": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
-      "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo",
-      "source": "BBC News",
-      "category": "Business",
-      "publishedAt": "2026-12-31T08:11:04.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82f4/live/80bd9dd0-04ec-11f2-9514-49a7f04c362c.jpg"
-    },
-    {
-      "id": "45d8dcee1d33def2",
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "excerpt": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
-      "source": "BBC News",
-      "category": "Business",
-      "publishedAt": "2026-12-31T07:20:23.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg"
-    },
-    {
       "id": "bb8ab54af1546cc3",
       "title": "Explosive cosmic winds could solve one of James Webb’s biggest mysteries",
       "excerpt": "Powerful ultraviolet radiation from young stars may explain why the James Webb Space Telescope has discovered so many unexpectedly bright galaxies in the early universe. The radiation generates explosive winds that",
@@ -980,16 +1180,6 @@
       "source": "ScienceDaily",
       "category": "Science",
       "publishedAt": "2026-12-31T07:19:32.000Z"
-    },
-    {
-      "id": "58e9aba620657caf",
-      "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
-      "excerpt": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland.",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o",
-      "source": "BBC News",
-      "category": "Science",
-      "publishedAt": "2026-12-31T06:52:41.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12f0/live/9fc321c0-fadc-11f0-8c49-a7c41488f50e.jpg"
     },
     {
       "id": "758dde9bc2dc1271",
@@ -1000,36 +1190,6 @@
       "category": "Health",
       "publishedAt": "2026-12-31T06:31:45.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11aa/live/087904b0-0445-11f2-b2f2-99ab563de293.jpg"
-    },
-    {
-      "id": "46b6083f55b95bda",
-      "title": "Astronaut wants to inspire more girls into space",
-      "excerpt": "Dr Rosemary Coogan, who was raised in Brighton, is set for a space mission by 2030.",
-      "url": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo",
-      "source": "BBC News",
-      "category": "Science",
-      "publishedAt": "2026-12-31T06:14:43.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2f4/live/cc0233c0-045e-11f2-b858-7d969661e661.jpg"
-    },
-    {
-      "id": "ae187f4bbac24354",
-      "title": "What hit the headlines in Sussex this year?",
-      "excerpt": "Forgotten what happened this year? Here are some of Sussex's biggest stories of 2026.",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1np9qpqwo",
-      "source": "BBC News",
-      "category": "Science",
-      "publishedAt": "2026-12-31T06:13:34.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aaa6/live/7750f470-f45f-11f0-9d3e-19fc3cce7a2f.jpg"
-    },
-    {
-      "id": "9ccb4340b7afc0b1",
-      "title": "How heatwaves are causing mass fish deaths",
-      "excerpt": "More than half of fish deaths incidents are over the summer: what might more heat mean for them?",
-      "url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo",
-      "source": "BBC News",
-      "category": "Science",
-      "publishedAt": "2026-12-31T06:10:39.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/34af/live/3b7e9070-fd4f-11f1-857b-116d6e26972c.png"
     },
     {
       "id": "cb4d67b84fd2ba3e",
@@ -1081,16 +1241,6 @@
       "publishedAt": "2026-12-31T04:05:50.000Z"
     },
     {
-      "id": "e741f52c03f54828",
-      "title": "What to line your stomach with if you're drinking tonight - from a hangover scientist",
-      "excerpt": "Dr Andrew Scholey, a member of the Alcohol Hangover Research Group, gives his advice on what to eat before a heavy night.",
-      "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo",
-      "source": "BBC News",
-      "category": "Health",
-      "publishedAt": "2026-12-31T02:10:25.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa53/live/1ea5d200-045d-11f2-857b-116d6e26972c.jpg"
-    },
-    {
       "id": "301ddd409b69bd39",
       "title": "Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players",
       "excerpt": "The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.",
@@ -1101,26 +1251,6 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d302/live/23a952f0-053d-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
-      "id": "80430f636bc1b6d4",
-      "title": "In New York, Indie Music Lovers Are Ditching the Algorithm and Getting Into Gunk",
-      "excerpt": "In a time of streaming and AI music, an artist-run magazine offers a return to the analog.",
-      "url": "https://www.vogue.com/article/you-really-should-have-read-gunk-music-zine",
-      "source": "Vogue",
-      "category": "Lifestyle",
-      "publishedAt": "2026-12-31T01:54:15.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/6aa05b243783063163ecff88/master/pass/260815_Gunk_Anniversary_party_secret_riso_club%20417.jpeg"
-    },
-    {
-      "id": "9103a0e01db3ed0c",
-      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-      "excerpt": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
-      "source": "BBC News",
-      "category": "Business",
-      "publishedAt": "2026-12-31T01:52:39.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg"
-    },
-    {
       "id": "8c56914dfe3a2329",
       "title": "Can the food we eat boost our mood?",
       "excerpt": "There is a deep connection between our mind and our gut - so could the right foods boost our mental health?",
@@ -1129,16 +1259,6 @@
       "category": "Health",
       "publishedAt": "2026-12-31T01:18:06.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d330/live/cd42ec20-fd42-11f1-846a-eb263a05727a.jpg"
-    },
-    {
-      "id": "69001daaf0cd9bb8",
-      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-      "excerpt": "Questions are being raised about Britain's energy security and the system's increasing cost.",
-      "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo",
-      "source": "BBC News",
-      "category": "Business",
-      "publishedAt": "2026-12-31T00:07:05.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41e2/live/2e0bedd0-fdf3-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
       "id": "3cc6976382785a73",
@@ -1256,120 +1376,6 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-30T19:39:41.000Z",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c2a/live/8b692a40-03d1-11f2-9789-d34d7df2383c.jpg"
-    },
-    {
-      "id": "b399d951cfdba3ab",
-      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
-      "excerpt": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth",
-      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained",
-      "source": "NASA",
-      "category": "Science",
-      "publishedAt": "2026-12-30T19:21:39.000Z",
-      "imageUrl": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint"
-    },
-    {
-      "id": "7740538aa82959d0",
-      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
-      "excerpt": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in",
-      "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment",
-      "source": "NASA",
-      "category": "Science",
-      "publishedAt": "2026-12-30T19:07:59.000Z",
-      "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/tb-26-11-table.png?w=490"
-    },
-    {
-      "id": "3f0ce73a63cb448a",
-      "title": "Is Kalshi stacked against the little guy?",
-      "excerpt": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
-      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy",
-      "source": "TechCrunch",
-      "category": "Technology",
-      "publishedAt": "2026-12-30T18:49:46.000Z"
-    },
-    {
-      "id": "222bf6488e27452e",
-      "title": "Trump signs ban on prediction market gambling involving war and death",
-      "excerpt": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and",
-      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-      "source": "The Verge",
-      "category": "Technology",
-      "publishedAt": "2026-12-30T18:25:25.000Z",
-      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "947e0ad768b523f7",
-      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-      "excerpt": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
-      "source": "BBC News",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-30T17:50:01.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1f1/live/a5541d50-0473-11f2-922a-7dfd0ce134df.jpg"
-    },
-    {
-      "id": "7491145333cb9853",
-      "title": "Restaurant bankruptcies hit record high in 2026",
-      "excerpt": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
-      "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
-      "source": "CNBC",
-      "category": "Business",
-      "publishedAt": "2026-12-30T17:39:28.000Z"
-    },
-    {
-      "id": "f356e9c9ed6aded3",
-      "title": "The worst hacks, breaches, and cyberattacks of 2026",
-      "excerpt": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
-      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026",
-      "source": "TechCrunch",
-      "category": "Technology",
-      "publishedAt": "2026-12-30T17:05:00.000Z"
-    },
-    {
-      "id": "abb9696488cc3fd7",
-      "title": "Geothermal promises to start reshaping the grid in 2027",
-      "excerpt": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
-      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027",
-      "source": "TechCrunch",
-      "category": "Technology",
-      "publishedAt": "2026-12-30T16:45:00.000Z"
-    },
-    {
-      "id": "9ff151d0f20d988b",
-      "title": "Snowy Chicago",
-      "excerpt": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little",
-      "url": "https://www.nasa.gov/image-article/snowy-chicago",
-      "source": "NASA",
-      "category": "Science",
-      "publishedAt": "2026-12-30T16:33:12.000Z",
-      "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg?w=2048"
-    },
-    {
-      "id": "0e090af50ffdc63e",
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "excerpt": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
-      "source": "BBC News",
-      "category": "Business",
-      "publishedAt": "2026-12-30T16:27:31.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "id": "7331437dcb60c833",
-      "title": "Life on Mars could be hiding just millimeters beneath the surface",
-      "excerpt": ", drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
-      "source": "ScienceDaily",
-      "category": "Science",
-      "publishedAt": "2026-12-30T15:49:22.000Z"
-    },
-    {
-      "id": "7ecdc5aed4902d32",
-      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
-      "excerpt": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
-      "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare",
-      "source": "TechCrunch",
-      "category": "Technology",
-      "publishedAt": "2026-12-30T15:43:18.000Z"
     }
   ]
 }
