@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:01:36.992Z",
+  "updatedAt": "2027-01-02T05:29:28.421Z",
   "feedCount": 21,
   "itemCount": 140,
   "items": [
@@ -10,7 +10,7 @@
       "url": "https://www.vogue.com/fashion-shows/spring-1999-ready-to-wear/chanel",
       "source": "Vogue",
       "category": "Lifestyle",
-      "publishedAt": "2027-01-01T21:58:06.000Z",
+      "publishedAt": "2027-01-02T05:25:28.000Z",
       "imageUrl": "https://assets.vogue.com/photos/6b227ac58a84fd150f7cff15/master/pass/00001-chanel-spring-1999-ready-to-wear-CN10007461-zora-star.jpg"
     },
     {
@@ -20,18 +20,146 @@
       "url": "https://www.vogue.com/fashion-shows/fall-1999-ready-to-wear/balenciaga",
       "source": "Vogue",
       "category": "Lifestyle",
-      "publishedAt": "2027-01-01T21:58:06.000Z",
+      "publishedAt": "2027-01-02T05:25:28.000Z",
       "imageUrl": "https://assets.vogue.com/photos/6b29030501590cc99007d668/master/pass/00012-balenciaga-fall-1999-ready-to-wear-CN10078409-anne-catherine-lacroix.jpg"
     },
     {
-      "id": "addcfc504dac5015",
-      "title": "Homebuilder sentiment about the housing market has reached a 15 year low",
-      "excerpt": "Homebuilders are feeling the most pessimistic about the housing market since the Great Recession. That includes those building custom luxury houses as well as the ones making smaller homes for rent.",
-      "url": "https://www.npr.org/2027/01/01/nx-s1-6082812/homebuilder-sentiment-about-the-housing-market-has-reached-a-15-year-low",
-      "source": "NPR",
-      "category": "Business",
-      "publishedAt": "2027-01-01T21:52:35.000Z",
-      "imageUrl": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6082812"
+      "id": "d10a9289232fbdd1",
+      "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+      "excerpt": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+      "url": "https://www.investing.com/news/commodities-news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices-5109730",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2027-01-02T04:42:17.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEN0105W_L.jpg"
+    },
+    {
+      "id": "83dff77199dd7df7",
+      "title": "When and Where to Watch the 2027 Rose Parade and Rose Bowl Game After Historic Weather Delay",
+      "excerpt": "For the first time since the inaugural 1890 parade and 1902 game, both events were postponed due to weather.",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-rose-parade-rose-bowl-game-2027-free-saturday-jan-2-1236788285",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2027-01-02T04:27:53.000Z"
+    },
+    {
+      "id": "a789835b3a45dc79",
+      "title": "Storm Eric brings snow and ice for parts of the UK",
+      "excerpt": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo",
+      "source": "BBC News",
+      "category": "Science",
+      "publishedAt": "2027-01-02T03:28:08.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/160e/live/2adea0d0-0645-11f2-ab40-6b219c82c6e6.jpg"
+    },
+    {
+      "id": "8204c72b11c4f728",
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "excerpt": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+      "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "Finance",
+      "publishedAt": "2027-01-02T02:26:00.000Z",
+      "imageUrl": "https://images.mktw.net/im-46905603"
+    },
+    {
+      "id": "3f65857369e8376d",
+      "title": "North Korean economy supported by Russia and China ties, but gains are uneven",
+      "excerpt": "North Korean economy supported by Russia and China ties, but gains are uneven",
+      "url": "https://www.investing.com/news/economy-news/north-korean-economy-supported-by-russia-and-china-ties-but-gains-are-uneven-5109729",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2027-01-02T01:18:42.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEN0101T_L.jpg"
+    },
+    {
+      "id": "e40f9077a5d96a04",
+      "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+      "excerpt": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
+      "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo",
+      "source": "BBC News",
+      "category": "Science",
+      "publishedAt": "2027-01-02T01:17:07.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e46/live/5c0a22c0-f7b7-11f1-be2c-e9bf5c9acdce.jpg"
+    },
+    {
+      "id": "e8bcd52cb3e28bd1",
+      "title": "JetBlue flight lands in Florida with nose gear up",
+      "excerpt": "JetBlue flight lands in Florida with nose gear up",
+      "url": "https://www.investing.com/news/stock-market-news/jetblue-flight-lands-in-florida-with-nose-gear-up-5109725",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2027-01-01T23:54:05.000Z",
+      "imageUrl": "https://content-media.investing.com/news/LYNXMPEB5F0HP_M.jpg"
+    },
+    {
+      "id": "9a66bb7272f358b8",
+      "title": "The Most Anticipated Horror Movies of 2027",
+      "excerpt": "From major studio releases and reimagined classics to original projects from rising indie filmmakers, The Hollywood Reporter rounds up scary films debuting this year.",
+      "url": "https://www.hollywoodreporter.com/lists/2027-new-horror-movie-releases",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2027-01-01T23:00:16.000Z"
+    },
+    {
+      "id": "1271fbe56be5f0e2",
+      "title": "Bitcoin kicks off 2027 with losses as new year heralds more rate pain",
+      "excerpt": "Bitcoin kicks off 2027 with losses as new year heralds more rate pain",
+      "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2027-01-01T22:47:16.000Z",
+      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEI850WX_L.jpg"
+    },
+    {
+      "id": "8b2fcfae8203c520",
+      "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+      "excerpt": "US chip curbs on China set to become law, risking renewed trade tensions",
+      "url": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2027-01-01T22:36:19.000Z",
+      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEN001BT_L.jpg"
+    },
+    {
+      "id": "47192db5cb9eac8c",
+      "title": "I Tried Intermittent Fasting—Here’s What Happened",
+      "excerpt": "Does intermittent fasting really work? Here are the potential benefits, drawbacks, and what it’s really like to try different methods for yourself.",
+      "url": "https://www.vogue.com/article/intermittent-fasting",
+      "source": "Vogue",
+      "category": "Lifestyle",
+      "publishedAt": "2027-01-01T22:30:00.000Z",
+      "imageUrl": "https://assets.vogue.com/photos/6b2b1f3c7f229f9d3578a0b8/master/pass/2247953178"
+    },
+    {
+      "id": "8c8c54f259cef2d0",
+      "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+      "excerpt": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
+      "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o",
+      "source": "BBC News",
+      "category": "Science",
+      "publishedAt": "2027-01-01T22:23:24.000Z",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7867/live/5b3e4890-04ef-11f2-b114-f7f97bf34b2c.jpg"
+    },
+    {
+      "id": "3cdbba5e193daccf",
+      "title": "20 Best Movies New to Streaming in January: ‘Primetime,’ ‘Fjord,’ ‘Hope,’ ‘Buddy,’ ‘Frankenstein: The Reborn Cut’ and More",
+      "excerpt": "The new year in streaming kicks off with a double dose of Robert Pattinson. What could be better? HBO Max will be the streaming home for “Primetime,” Pattinson’s buzzy A24 drama about “To Catch a Predator” host Chris",
+      "url": "https://variety.com/lists/best-movies-streaming-january-2027",
+      "source": "Variety",
+      "category": "Entertainment",
+      "publishedAt": "2027-01-01T22:10:00.000Z",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/MCDFJOR-EC005-MCDPRIM-EC083-MCDHOPE-EC060-1000.jpg"
+    },
+    {
+      "id": "c26c618138c08a76",
+      "title": "Citi’s top U.S. multi-industry and engineering and construction stock picks",
+      "excerpt": "Citi’s top U.S. multi-industry and engineering and construction stock picks",
+      "url": "https://www.investing.com/news/analyst-ratings/citis-top-us-multiindustry-and-engineering-and-construction-stock-picks-5109719",
+      "source": "Investing.com",
+      "category": "Finance",
+      "publishedAt": "2027-01-01T21:54:27.000Z",
+      "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEKBA00C_L.jpg"
     },
     {
       "id": "d54cb1340a548290",
@@ -64,16 +192,6 @@
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "8b2fcfae8203c520",
-      "title": "US chip curbs on China set to become law, risking renewed trade tensions",
-      "excerpt": "US chip curbs on China set to become law, risking renewed trade tensions",
-      "url": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2027-01-01T20:42:21.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEN001BT_L.jpg"
-    },
-    {
       "id": "d01791882ab39cae",
       "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
       "excerpt": "“After we married, we both started saving for retirement.”",
@@ -101,16 +219,6 @@
       "source": "The Hollywood Reporter",
       "category": "Entertainment",
       "publishedAt": "2027-01-01T19:33:53.000Z"
-    },
-    {
-      "id": "a789835b3a45dc79",
-      "title": "Storm Eric brings snow and ice for parts of the UK",
-      "excerpt": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
-      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo",
-      "source": "BBC News",
-      "category": "Science",
-      "publishedAt": "2027-01-01T19:31:21.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb3b/live/1c4d96f0-061a-11f2-9cac-438565e350c9.jpg"
     },
     {
       "id": "1e54adcfd43cf041",
@@ -399,26 +507,6 @@
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100"
     },
     {
-      "id": "a4693c25f79e2be9",
-      "title": "BYD ends 2026 as Brazil’s fourth-largest automaker, nearly doubling market share",
-      "excerpt": "BYD ends 2026 as Brazil’s fourth-largest automaker, nearly doubling market share",
-      "url": "https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2027-01-01T16:42:19.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEN001EL_L.jpg"
-    },
-    {
-      "id": "b75180f2fff44ac5",
-      "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
-      "excerpt": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
-      "url": "https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2027-01-01T16:36:14.000Z",
-      "imageUrl": "https://content-media.investing.com/news/LYNXMPEM5L0YH_1200_L.jpg"
-    },
-    {
       "id": "38cf3dadcbeb7820",
       "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
       "excerpt": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
@@ -459,26 +547,6 @@
       "imageUrl": "https://images.mktw.net/im-81259084"
     },
     {
-      "id": "7a81ca8d032a9599",
-      "title": "Israel stocks lower at close of trade; TA 35 down 0.09%",
-      "excerpt": "Israel stocks lower at close of trade; TA 35 down 0.09%",
-      "url": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-009-5109703",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2027-01-01T15:55:02.000Z",
-      "imageUrl": "https://content-media.investing.com/news/TelAvivStockExchange_800x533_L_1644239116.jpg"
-    },
-    {
-      "id": "6a725e6030866b51",
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "excerpt": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "Finance",
-      "publishedAt": "2027-01-01T15:45:00.000Z",
-      "imageUrl": "https://images.mktw.net/im-88436405"
-    },
-    {
       "id": "cdb64ad7b9b723f1",
       "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
       "excerpt": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
@@ -498,29 +566,19 @@
       "publishedAt": "2027-01-01T15:30:00.000Z"
     },
     {
-      "id": "3df1b0208f918c52",
-      "title": "Nvidia sale by Cleo Fields tops reported stock transactions",
-      "excerpt": "Nvidia sale by Cleo Fields tops reported stock transactions",
-      "url": "https://www.investing.com/news/company-news/nvidia-sale-by-cleo-fields-tops-reported-stock-transactions-93CH-5109701",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2027-01-01T15:07:34.000Z",
-      "imageUrl": "https://content-media.investing.com/news/moved_LYNXNPEK1L01K_L.jpg"
+      "id": "b1eba598c3a691a2",
+      "title": "The Most Anticipated Movies of 2027",
+      "excerpt": "Sequels, prequels, threequels and even some originals are coming up, with audiences expecting new ‘Lord of the Rings,' ‘The Mummy,' 'Star Wars' and Superman films.",
+      "url": "https://www.hollywoodreporter.com/lists/most-anticipated-movies-films-2027",
+      "source": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "publishedAt": "2027-01-01T15:00:00.000Z"
     },
     {
       "id": "1fb50702f13b0b18",
       "title": "The Great Authors We’ve Lost to Social Media",
       "excerpt": "Stephen King, J.K. Rowling, Joyce Carol Oates and the unwritten stories we might have gotten if not for the lure of X.",
       "url": "https://www.hollywoodreporter.com/news/general-news/stephen-king-jk-rowling-joyce-carol-oates-authors-social-media-1236787417",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2027-01-01T15:00:00.000Z"
-    },
-    {
-      "id": "b1eba598c3a691a2",
-      "title": "The Most Anticipated Movies of 2027",
-      "excerpt": "Sequels, prequels, threequels and even some originals are coming up, with audiences expecting new ‘Lord of the Rings,' ‘The Mummy,' 'Star Wars' and Superman films.",
-      "url": "https://www.hollywoodreporter.com/lists/most-anticipated-movies-films-2027",
       "source": "The Hollywood Reporter",
       "category": "Entertainment",
       "publishedAt": "2027-01-01T15:00:00.000Z"
@@ -534,16 +592,6 @@
       "category": "Lifestyle",
       "publishedAt": "2027-01-01T15:00:00.000Z",
       "imageUrl": "https://media.architecturaldigest.com/photos/6b22dfd322913327ae445fc9/master/pass/AD100_vintage.jpg"
-    },
-    {
-      "id": "e00aa47c40dd6b99",
-      "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
-      "excerpt": "Anthropic to audit data practices, vendor ties after privacy incidents",
-      "url": "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
-      "source": "Investing.com",
-      "category": "Finance",
-      "publishedAt": "2027-01-01T14:12:21.000Z",
-      "imageUrl": "https://content-media.investing.com/trkd-images/LYNXMPEN0012U_L.jpg"
     },
     {
       "id": "2ba741122e35697a",
@@ -752,16 +800,6 @@
       "imageUrl": "https://assets.vogue.com/photos/6b22bfef30a8bef3e7f9507c/master/pass/121626_hoodies%20and%20sweatshirts%20blended_collage.jpg"
     },
     {
-      "id": "7a7612514769cf6d",
-      "title": "From Longchamp To Chanel, These Are The 2027 It-Bags To Know",
-      "excerpt": "Discover the best bags – both vintage and new – from the likes of Chanel, Longchamp, Gucci, Loewe and more.",
-      "url": "https://www.vogue.com/article/vogue-editors-it-bags-2027",
-      "source": "Vogue",
-      "category": "Lifestyle",
-      "publishedAt": "2027-01-01T11:00:00.000Z",
-      "imageUrl": "https://assets.vogue.com/photos/6b2418785d253df961da7aac/master/pass/50820813"
-    },
-    {
       "id": "48c9ef69301179f7",
       "title": "Energy bills rise for millions as price cap jumps by 26%",
       "excerpt": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
@@ -901,15 +939,6 @@
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ddd/live/7e6e02f0-f87f-11f1-a177-cdd300155b36.jpg"
     },
     {
-      "id": "41596f58f1cb9b56",
-      "title": "‘Pendulum’ Review: Joseph Gordon-Levitt and Phoebe Dynevor in a Sincere if Schlocky New Age Horror Flick",
-      "excerpt": "Darren Aronofsky produced the directorial debut of 'Black Swan' screenwriter Mark Heyman, which follows a grieving couple caught in a creepy spiritual retreat.",
-      "url": "https://www.hollywoodreporter.com/movies/movie-reviews/pendulum-review-joseph-gordon-levitt-phoebe-dynevor-1236787724",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2027-01-01T06:04:14.000Z"
-    },
-    {
       "id": "83926e91056d2dd3",
       "title": "Dave Chappelle Makes Homophobic Joke About Andy Cohen’s Engagement During ‘New Year’s Eve Live’: ‘I Thought You Was a Wife!’",
       "excerpt": "Andy Cohen and Anderson Cooper were interviewing comedian Dave Chappelle during the Dec. 31 “New Year’s Eve Live” on CNN when the comedian hit a sour note while asking Cohen about his recent engagement. “Andy, I heard",
@@ -918,25 +947,6 @@
       "category": "Entertainment",
       "publishedAt": "2027-01-01T05:55:27.000Z",
       "imageUrl": "https://variety.com/wp-content/uploads/2026/12/CNN-New-Years-Eve-Live-with-Anderson-Cooper-and-Andy-Cohen-11_46_30-pm-2026-12-31.jpg"
-    },
-    {
-      "id": "2b13f56968bf27f7",
-      "title": "Alicia Keys to Return as Host of the 2027 Grammys",
-      "excerpt": "The 17-time Grammy winner emceed music's biggest night in 2019 and 2020.",
-      "url": "https://www.hollywoodreporter.com/music/music-news/grammys-2027-host-alicia-keys-1236788483",
-      "source": "The Hollywood Reporter",
-      "category": "Entertainment",
-      "publishedAt": "2027-01-01T05:21:24.000Z"
-    },
-    {
-      "id": "ed98b709525ccb91",
-      "title": "Alicia Keys Set to Return as Grammys Host for First Time Since 2020",
-      "excerpt": "Alicia Keys, who hosted the Grammys twice previously, will return for a third stint as host for the 2027 ceremony, as the show makes its return to ABC for the first time in decades. Keys’ prior hosting gigs were in 2019",
-      "url": "https://variety.com/2026/music/news/alicia-keys-grammys-host-2027-return-1236987254",
-      "source": "Variety",
-      "category": "Entertainment",
-      "publishedAt": "2027-01-01T05:20:00.000Z",
-      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/184507_1838_v4-e1798756394765.jpg"
     },
     {
       "id": "1982679080b8dfe5",
@@ -1077,16 +1087,6 @@
       "publishedAt": "2026-12-31T21:18:13.000Z"
     },
     {
-      "id": "e8732951c04209fc",
-      "title": "BBC Inside Science",
-      "excerpt": "What does 2027 have in store for science?",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct978t",
-      "source": "BBC News",
-      "category": "Science",
-      "publishedAt": "2026-12-31T21:00:00.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0m1ww2j.jpg"
-    },
-    {
       "id": "0a9da094656c9387",
       "title": "AI is coming up with math that even experts find strange",
       "excerpt": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
@@ -1104,16 +1104,6 @@
       "category": "Technology",
       "publishedAt": "2026-12-31T19:24:54.000Z",
       "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-      "id": "2c3c4d8465cf36b9",
-      "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
-      "excerpt": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
-      "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o",
-      "source": "BBC News",
-      "category": "Science",
-      "publishedAt": "2026-12-31T19:11:20.000Z",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f73c/live/c5b714b0-054c-11f2-857b-116d6e26972c.jpg"
     },
     {
       "id": "34c9f6034f0eee03",
@@ -1377,6 +1367,16 @@
       "category": "Health",
       "publishedAt": "2026-12-31T09:30:00.000Z",
       "imageUrl": "https://www.statnews.com/wp-content/uploads/2026/07/GettyImages-1230308380-1024x576.jpg"
+    },
+    {
+      "id": "e4ca9193a0d70a5c",
+      "title": "3 trends to watch in trust in science",
+      "excerpt": "The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off",
+      "url": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues",
+      "source": "STAT",
+      "category": "Health",
+      "publishedAt": "2026-12-31T09:30:00.000Z",
+      "imageUrl": "https://www.statnews.com/wp-content/uploads/2026/12/3towatch-trust-1-1024x576.jpg"
     }
   ]
 }
